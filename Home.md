@@ -10,7 +10,7 @@ Something isn't working properly?
 * [[Frequently Asked Questions (FAQ)]]
 
 Looking to extend your Tautulli functionality?
-* [[Custom Scripts for PlexPy]]
+* [[Custom Scripts]]
 
 ## Tautulli Remote Wiki
 
