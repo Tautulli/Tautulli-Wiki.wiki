@@ -41,15 +41,16 @@
 ## Notifications
 
 * [I can't get Notifications working! Is there a magic trick?](#notifications-q1)
-* [My tests say they are successful, but the notification isn't sent and there's nothing in the logs.](#notifications-q10)
-* [Can I disable notifications for a specific user/library?](#notifications-q2)
-* [Can I disable recently added notifications for TV Shows/Movies?](#notifications-q3)
-* [All my recently added notifications are showing `S00E01`.](#notifications-q4)
-* [I can't seem to setup Gmail notifications. Help?](#notifications-q5)
-* [Why are posters not showing up in my notifications?](#notifications-q6)
-* [How do I set up Imgur for notification posters?](#notifications-q7)
-* [Facebook notifications are telling me "Insufficient permission to post to target on behalf of the viewer".](#notifications-q8)
-* [Facebook notifications are telling me "Some of the aliases you requested do not exist".](#notifications-q9)
+* [My tests say they are successful, but the notification isn't sent and there's nothing in the logs.](#notifications-q2)
+* [Can I disable notifications for a specific user/library?](#notifications-q3)
+* [Can I disable recently added notifications for TV Shows/Movies?](#notifications-q4)
+* [All my recently added notifications are showing `S00E01`.](#notifications-q5)
+* [I can't seem to setup Gmail notifications. Help?](#notifications-q6)
+* [Why are posters not showing up in my notifications?](#notifications-q7)
+* [How do I set up Imgur for notification posters?](#notifications-q8)
+* [Facebook notifications are telling me "Insufficient permission to post to target on behalf of the viewer".](#notifications-q9)
+* [Facebook notifications are telling me "Some of the aliases you requested do not exist".](#notifications-q10)
+* [I'm seeing a "The PyCryptodome library is missing." message!](#notifications-q11)
 
 ## Windows
 * [I enabled HTTPS but received a warning that the pyOpenSSL module is missing. How do I fix this?](#windows-q1)
@@ -296,19 +297,19 @@ The only solution at the moment is to disable Settings > Activity Monitoring > U
 #### <a id="notifications-q1">Q:</a> I can't get Notifications working! Is there a magic trick?
 **A:** To be honest: Yes. To be very honest: No. You probably forgot to click on the gray bell icon next to the Notification Agent. On the popup you have to check for which notification the selected agent should be used for. After you checked at least one notification type and clicked on Close the bell turns satisfying orange-ish. Also, make sure the "Global Notification Toggles" are enabled under Settings > Notifications.
 
-#### <a id="notifications-q10">Q:</a> My tests say they are successful, but the notification isn't sent and there's nothing in the logs.
+#### <a id="notifications-q2">Q:</a> My tests say they are successful, but the notification isn't sent and there's nothing in the logs.
 **A:** Sometimes the browser cache will cause problems with the test notifications. Do a force refresh on the settings page (<kbd>CTRL</kbd>+<kbd>F5</kbd> or <kbd>OPTION</kbd>+<kbd>Reload</kbd> on Mac/Safari), then try sending a test notification again.
 
-#### <a id="notifications-q2">Q:</a> Can I disable notifications for a specific user/library?
+#### <a id="notifications-q3">Q:</a> Can I disable notifications for a specific user/library?
 **A:** You can control which users/libraries will trigger notifications by going to  Users/Libraries > Edit mode > Toggle Notifications.
 
-#### <a id="notifications-q3">Q:</a> Can I disable recently added notifications for TV Shows/Movies?
+#### <a id="notifications-q4">Q:</a> Can I disable recently added notifications for TV Shows/Movies?
 **A:** You can control which libraries are included in recently added notifications by going to Libraries > Edit mode > Toggle Recently Added.
 
-#### <a id="notifications-q4">Q:</a> All my recently added notifications are showing `S00E01`.
+#### <a id="notifications-q5">Q:</a> All my recently added notifications are showing `S00E01`.
 **A:** You probably have "Group notifications for recently added TV Shows or Music" checked in the notification settings. No Season/Episode or Album/Track metadata will be available with this setting enabled.
 
-#### <a id="notifications-q5">Q:</a> I can't seem to setup Gmail notifications. Help?
+#### <a id="notifications-q6">Q:</a> I can't seem to setup Gmail notifications. Help?
 **A:** Here are the settings for Gmail. If you don't use 2-factor authentication, you may need to allow less secure apps to access your account. (See Option 2 [here](https://support.google.com/accounts/answer/6010255?hl=en&ref_topic=2401957)).
 
 ```
@@ -319,17 +320,20 @@ SMTP Password:   Your Gmail password or app password if you use 2-factor authent
 TLS:             checked
 ```
 
-#### <a id="notifications-q6">Q:</a> Why are posters not showing up in my notifications?
+#### <a id="notifications-q7">Q:</a> Why are posters not showing up in my notifications?
 **A:** Posters are only available for notification agents which have the "[Include Poster Image](https://i.imgur.com/enP0tsP.png)" option in the settings, with the exception of Email. If you are using any of those agents, make sure you have Imgur upload setup (see the next question), and the poster will automatically be included with notification. For Email, make sure you have "[Enable HTML Support](https://i.imgur.com/Rk6FU5p.png)" checked in the Email settings, then you may use an HTML image tag to add the poster to body of your notification, for example: `<img src="{poster_url}" height="225" width="150">`
 
-#### <a id="notifications-q7">Q:</a> How do I set up Imgur for notification posters?
+#### <a id="notifications-q8">Q:</a> How do I set up Imgur for notification posters?
 **A:** First you must create an [Imgur account](https://imgur.com/register), then register a new application [here](https://imgur.com/account/settings/apps). Enter an Application Name, Email, and Description, and select the option "OAuth 2 authorization without a callback URL". You will receive a new `client_id` for your application. Enter this value for the "Imgur Client ID" in the Tautulli settings.
 
-#### <a id="notifications-q8">Q:</a> Facebook notifications are telling me "Insufficient permission to post to target on behalf of the viewer".
+#### <a id="notifications-q9">Q:</a> Facebook notifications are telling me "Insufficient permission to post to target on behalf of the viewer".
 **A:** When allowing Tautulli to access your Facebook account, you must select `Public` or `Friends` for the app visibility permissions. Selecting `Only Me` will not work.
 
-#### <a id="notifications-q9">Q:</a> Facebook notifications are telling me "Some of the aliases you requested do not exist".
+#### <a id="notifications-q10">Q:</a> Facebook notifications are telling me "Some of the aliases you requested do not exist".
 **A:** Your Facebook Group ID is incorrect. If your group has a named URL, you'll need to find the ID number using a tool like [lookup-id.com](https://lookup-id.com). Your group will need to be open in order for that tool to work. You can change the group back to closed/secret once you have the group ID number.
+
+#### <a id="notifications-q11">Q:</a> I'm seeing a "The PyCryptodome library is missing." message!
+**A:** The PyCryptodome library is required to encrypt notifications sent to your Remote Android App. Installation instructions can be found in [their documentation](http://pycryptodome.readthedocs.io/en/latest/src/installation.html#installation).
 
 ---
 
