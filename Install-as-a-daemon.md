@@ -86,6 +86,7 @@ This assumes PlexPy is installed to `/usr/local/share/` as per installation inst
 * Make sure PlexPy is shutdown. `PlexPy > Settings > Shutdown`
 * Ensure user permissions are correct: `sudo chown -R _sabnzbd:_sabnzbd /usr/local/share/plexpy`
 * Copy init script: `sudo cp /usr/local/share/plexpy/init-scripts/init.freebsd /usr/local/etc/rc.d/plexpy`
+* Set user to run: `sudo sysrc plexpy_user="_sabnzbd"`
 * Enable at boot: `sudo sysrc plexpy_enable="YES"`
 * To start `sudo service plexpy start`
 
