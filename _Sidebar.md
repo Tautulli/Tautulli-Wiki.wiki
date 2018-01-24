@@ -1,5 +1,5 @@
 * [[Home]]
 * [[Installation]]
 * [[Install as a Daemon]]
-* [[Frequently Asked Questions (FAQ)]]
+* [[Frequently Asked Questions]]
 * [[Custom Scripts]]
