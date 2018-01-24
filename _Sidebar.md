@@ -2,4 +2,4 @@
 * [[Installation]]
 * [[Install as a Daemon]]
 * [[Frequently Asked Questions (FAQ)]]
-* [[Custom Scripts for PlexPy]]
+* [[Custom Scripts]]
