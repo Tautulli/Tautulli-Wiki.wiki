@@ -4,7 +4,7 @@
 
 ## Windows
 
-Very well done [video installation guide by Byte My Bits](https://youtu.be/G2m5UJqHYRs) for method 2.
+Very well done [video installation guide by Byte My Bits](https://youtu.be/G2m5UJqHYRs) for Method 2.
 
 * Method 1 (easy):
   * Download PlexPy from GitHub: https://github.com/JonnyWong16/plexpy/zipball/master
@@ -13,7 +13,7 @@ Very well done [video installation guide by Byte My Bits](https://youtu.be/G2m5U
   * PlexPy will be loaded in your browser or listening @ http://localhost:8181.
   * Create a shortcut to `PlexPy.py` and copy that to your startup folder (`C:\Documents and Settings\<Username>\Start Menu\Programs\Startup` or `C:\Users\<Username>\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup`) to startup PlexPy when Windows starts. 
 
-* Method 2 (preferred)
+* Method 2 (preferred):
   > **NOTE**: This will install extra shell extensions and make adjustments to your path environment.
  
   * Go to http://msysgit.github.io and download git.
@@ -21,11 +21,13 @@ Very well done [video installation guide by Byte My Bits](https://youtu.be/G2m5U
   * Complete the rest of the install with the default options.
   * Right click on your desktop and select "Git Gui".
   * Select "Clone Existing Repository".
-  * In the "Source Location" enter: https://github.com/JonnyWong16/plexpy.git
+  * In the "Source Location" enter: `https://github.com/JonnyWong16/plexpy.git`
   * In "Target Directory" create a new folder where you want to install PlexPy to.
   * Click "Clone".
   * When it's finished a Git Gui windows will appear, just close this Window.
   * Browse to where you cloned the PlexPy repository and double click PlexPy.
+
+To run as a daemon on Windows refer to [Install as a daemon](Install-as-a-daemon#windows).
 
 ## Linux
 PlexPy will be installed to `/opt/plexpy`.
@@ -39,7 +41,7 @@ PlexPy will be installed to `/opt/plexpy`.
 * Type: `cd plexpy`
 * Type: `python PlexPy.py`
 * PlexPy will be loaded in your browser or listening on http://localhost:8181
-* To start PlexPy on startup, refer to [[Install as a daemon]]
+* To start PlexPy on startup, refer to [Install as a daemon](Install-as-a-daemon#linux-systemd)
 
 
 ## FreeBSD
@@ -59,7 +61,7 @@ PlexPy will be installed to `/usr/local/share/plexpy`.
 * Type: `cd plexpy`
 * Type: `python2 PlexPy.py`
 * PlexPy will be loaded in your browser or listening on http://localhost:8181
-* To start PlexPy on startup, refer to [[Install as a daemon]]
+* To start PlexPy on startup, refer to [Install as a daemon](Install-as-a-daemon#freebsd)
 
 
 ## FreeNAS
@@ -80,7 +82,7 @@ PlexPy will be installed to `/usr/local/share/plexpy`.
 * Type: `cd plexpy`
 * Type: `python2 PlexPy.py`
 * PlexPy will be loaded in your browser or listening on http://localhost:8181 (http://[JAIL-IP]:8181)
-* To start PlexPy on startup, refer to [[Install as a daemon]]
+* To start PlexPy on startup, refer to [Install as a daemon](Install-as-a-daemon#freenas)
 
 
 ## Mac OSX
@@ -100,7 +102,7 @@ PlexPy will be installed to `/Applications/PlexPy`
   * Type: `cd PlexPy`
 * Type: `python PlexPy.py`
 * PlexPy will be loaded in your browser or listening on http://localhost:8181.  
-* To start PlexPy on startup, refer to [[Install as a daemon]]
+* To start PlexPy on startup, refer to [Install as a daemon](Install-as-a-daemon#mac-os-x)
 
 
 ## Docker
