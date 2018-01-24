@@ -1,4 +1,4 @@
-**If you can't find a solution here, please ask on [Discord](https://discord.gg/36ggawe), [Gitter](https://gitter.im/plexpy/general), or the [Forums](https://forums.plex.tv/discussion/169591/plexpy-another-plex-monitoring-program). Don't post questions on the GitHub issues tracker.**
+**If you can't find a solution here, please ask on [Discord](https://discord.gg/36ggawe) or the [Forums](https://forums.plex.tv/discussion/169591/plexpy-another-plex-monitoring-program). Don't post questions on the GitHub issues tracker.**
 
 ## General
 * [When will v2 be released?](#general-v2)
