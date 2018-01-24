@@ -7,7 +7,7 @@ Want to run Tautulli in the background?
 * [[Install as a Daemon]]
 
 Something isn't working properly?
-* [[Frequently Asked Questions (FAQ)]]
+* [[Frequently Asked Questions]]
 
 Looking to extend your Tautulli functionality?
 * [[Custom Scripts]]
