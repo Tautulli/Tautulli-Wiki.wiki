@@ -286,7 +286,7 @@ If the item can't be found then you can flush the temporary sessions database in
 The only solution at the moment is to disable Settings > Activity Monitoring > Use Websockets and manually delete those history entries from the History tab.
 
 #### <a id="history-q12">Q:</a> Why does the bandwidth show as higher than the quality?
-**A:** The bandwidth shown at the bottom of a current activity item is Plex's Streaming Brain _estimate_ for the current required bandwidth for streaming the item. This can get quite a bit higher than the average for the entire item due to the way that video compression works. You can read more detail on the subject and how Plex handles it in the _Bitrates and How They Matter_ section of [this support article](https://support.plex.tv/articles/227715247-server-settings-bandwidth-and-transcoding-limits/).
+**A:** The bandwidth shown at the bottom of an activity item is Plex's Streaming Brain _estimate_ of required bandwidth to stream the item. This is not necessarily the same as how much bandwidth will actually be _used_, but instead is what will be needed on average at the user's chosen bandwidth. This can get quite a bit higher than the average bandwidth of the entire item due to the way that video compression works. You can read more detail on the subject and how Plex handles it in the _Bitrates and How They Matter_ section of [this support article](https://support.plex.tv/articles/227715247-server-settings-bandwidth-and-transcoding-limits/).
 
 
 ---
