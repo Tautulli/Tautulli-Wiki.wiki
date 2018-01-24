@@ -36,6 +36,7 @@
 * [Can I see which items in my libraries are the *least watched*?](#history-q9)
 * [My concurrent streams statistic is showing an insane number!](#history-q10)
 * [I am seeing history entries with very long duration times.](#history-q11)
+* [Why does the bandwidth show as higher than the quality?](#history-q12)
 
 ## Notifications
 
@@ -283,6 +284,9 @@ If the item can't be found then you can flush the temporary sessions database in
 **A:** There's a websocket bug in the recent PMS versions where streams don't send a "stop" event. Once you restart Tautulli, a stop event is triggered, and the duration is calculated from when the stream started to when Tautulli was restarted.
 
 The only solution at the moment is to disable Settings > Activity Monitoring > Use Websockets and manually delete those history entries from the History tab.
+
+#### <a id="history-q12">Q:</a> Why does the bandwidth show as higher than the quality?
+**A:** The bandwidth shown at the bottom of a current activity item is Plex's Streaming Brain _estimate_ for the current required bandwidth for streaming the item. This can get quite a bit higher than the average for the entire item due to the way that video compression works. You can read more detail on the subject and how Plex handles it in the _Bitrates and How They Matter_ section of [this support article](https://support.plex.tv/articles/227715247-server-settings-bandwidth-and-transcoding-limits/).
 
 
 ---
