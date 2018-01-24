@@ -6,32 +6,32 @@
 * [I am receiving some weird datatable warnings.](#general-q2)
 * [I forgot my username and/or password!](#general-q3)
 * [I can't reach the web interface!](#general-q4)
-* [When I try to update PlexPy, it keeps telling me that "A newer version is available. You're XX commits behind."](#general-q5)
-* [When I try to update PlexPy, it keeps telling me "Please, commit your changes or stash them before you can merge."](#general-q6)
+* [When I try to update Tautulli, it keeps telling me that "A newer version is available. You're XX commits behind."](#general-q5)
+* [When I try to update Tautulli, it keeps telling me "Please, commit your changes or stash them before you can merge."](#general-q6)
 * [What does the warning "Unable to retrieve data" mean? Is this a problem?](#general-q7)
 * [My libraries are duplicated! How do I remove them?](#general-q8)
-* [How can I access PlexPy outside my home network?](#general-q9)
-* [Why does PlexPy not work with my reverse proxy setup?](#general-q10)
-* [I need to reinstall PlexPy. Can I keep my history and statistics?](#general-q11)
+* [How can I access Tautulli outside my home network?](#general-q9)
+* [Why does Tautulli not work with my reverse proxy setup?](#general-q10)
+* [I need to reinstall Tautulli. Can I keep my history and statistics?](#general-q11)
 * [Help! I accidentally deleted a user/library! How can I add it back?](#general-q12)
 * [Can I import my history from PlexWatch/Plexivity?](#general-q13)
-* [Where can I find my PlexPy logs?](#general-q14)
+* [Where can I find my Tautulli logs?](#general-q14)
 * [When trying to install the GeoLite2 database, I get the error "Uncaught ReferenceError: confirmAjaxCall is not defined."](#general-q15)
-* [PlexPy says "There was an error communicating with your Plex Server", and the logs say "Status code 401".](#general-q16)
+* [Tautulli says "There was an error communicating with your Plex Server", and the logs say "Status code 401".](#general-q16)
 * [I can't connect to my Plex server with "Use SSL" checked.](#general-q17)
-* [My PlexPy database got corrupted: "DatabaseError: database disk image is malformed."](#general-q18)
-* [PlexPy cannot read my Plex log file.](#general-q19)
-* [PlexPy won't start with the error: "configobj.ParseError".](#general-q20)
+* [My Tautulli database got corrupted: "DatabaseError: database disk image is malformed."](#general-q18)
+* [Tautulli cannot read my Plex log file.](#general-q19)
+* [Tautulli won't start with the error: "configobj.ParseError".](#general-q20)
 
 ## Activity and History Logging
 
 * [How do I enable displaying of bitrates in the Activity pane?](#history-q1)
 * [What is the grey progress bar under the current activity?](#history-q2)
 * [I can see the streams on the homepage, but nothing is being logged.](#history-q3)
-* [Do I need to keep PlexPy running to record history?](#history-q4)
-* [Can PlexPy import history from before it was installed?](#history-q5)
+* [Do I need to keep Tautulli running to record history?](#history-q4)
+* [Can Tautulli import history from before it was installed?](#history-q5)
 * [Watch history isn't showing up under "Last Watched" on the homepage.](#history-q6)
-* [After resuming a media item, it shows up as two plays in PlexPy.](#history-q7)
+* [After resuming a media item, it shows up as two plays in Tautulli.](#history-q7)
 * [The logs keep telling me "Failed to write sessionKey XX ratingKey YY to the database. Will try again on the next pass."](#history-q8)
 * [Can I see which items in my libraries are the *least watched*?](#history-q9)
 * [My concurrent streams statistic is showing an insane number!](#history-q10)
@@ -52,11 +52,11 @@
 
 ## Windows
 * [I enabled HTTPS but received a warning that the pyOpenSSL module is missing. How do I fix this?](#windows-q1)
-* [PlexPy keeps telling me "You're running an unknown version of PlexPy."](#windows-q2)
+* [Tautulli keeps telling me "You're running an unknown version of Tautulli."](#windows-q2)
 * [When trying to update, the logs say "Invalid update data, update failed."](#windows-q3)
 * [I am getting a "DatabaseError: file is encrypted of is not a database"!](#windows-q4)
-* [How can I run PlexPy without the command prompt staying open?](#windows-q5)
-* [The command prompt just flashes open then closes immediately when starting PlexPy.](#windows-q6)
+* [How can I run Tautulli without the command prompt staying open?](#windows-q5)
+* [The command prompt just flashes open then closes immediately when starting Tautulli.](#windows-q6)
 
 ## OSX
 * [When trying to update, the logs say "Agreeing to the Xcode/iOS license requires admin privileges, please re-run as root via sudo."](#osx-q1)
@@ -73,22 +73,22 @@
 **A:** I add an extra week every time someone asks. You just asked.
 
 #### <a name="general-q1">Q:</a> I have some weird Python errors!
-**A:** Please make sure you have the latest version of Python 2.7.x installed. Python 3.x is not supported by PlexPy.
+**A:** Please make sure you have the latest version of Python 2.7.x installed. Python 3.x is not supported by Tautulli.
 
 #### <a name="general-q2">Q:</a> I am receiving some weird datatable warnings.
 **A:** Most datatable warnings can be solved by doing a force refresh in your browser (<kbd>CTRL</kbd>+<kbd>F5</kbd> or <kbd>OPTION</kbd>+<kbd>Reload</kbd> on Mac/Safari). If that doesn't work, try clearing your browser's cache.
 
 #### <a name="general-q3">Q:</a> I forgot my username and/or password!
-**A:** Open the PlexPy config.ini file with your preferred text editor, search for `http_username` and `http_password` and the values after the equal signs are the username and password. You can also delete both lines from the file to disable authentication. Note: If your password is encrypted in the config file, you will have to delete the entire line to disable authentication and reset your password in the PlexPy settings.
+**A:** Open the Tautulli config.ini file with your preferred text editor, search for `http_username` and `http_password` and the values after the equal signs are the username and password. You can also delete both lines from the file to disable authentication. Note: If your password is encrypted in the config file, you will have to delete the entire line to disable authentication and reset your password in the Tautulli settings.
 
 #### <a name="general-q4">Q:</a> I can't reach the web interface!
-**A:** Open the PlexPy config.ini file with your preferred text editor, search for `http_host` and `http_port` and delete both lines from the file. Restart PlexPy and it will listen on the default IP address and port (`http://localhost:8181`).
+**A:** Open the Tautulli config.ini file with your preferred text editor, search for `http_host` and `http_port` and delete both lines from the file. Restart Tautulli and it will listen on the default IP address and port (`http://localhost:8181`).
 
-#### <a name="general-q5">Q:</a> When I try to update PlexPy, it keeps telling me that "A newer version is available. You're XX commits behind."
-**A:** The following only applies if you installed PlexPy using `git`. Stop PlexPy, then run the following commands from the command line/shell in the PlexPy folder.
+#### <a name="general-q5">Q:</a> When I try to update Tautulli, it keeps telling me that "A newer version is available. You're XX commits behind."
+**A:** The following only applies if you installed Tautulli using `git`. Stop Tautulli, then run the following commands from the command line/shell in the Tautulli folder.
 
 ```
-git remote set-url origin https://github.com/JonnyWong16/plexpy.git
+git remote set-url origin https://github.com/Tautulli/Tautulli.git
 git fetch origin
 git checkout master
 git branch -u origin/master
@@ -96,14 +96,14 @@ git reset --hard origin/master
 git pull
 ```
 
-#### <a name="general-q6">Q:</a> When I try to update PlexPy, it keeps telling me "Please, commit your changes or stash them before you can merge."
+#### <a name="general-q6">Q:</a> When I try to update Tautulli, it keeps telling me "Please, commit your changes or stash them before you can merge."
 **A:** See the answer to the previous question.
 
 #### <a name="general-q7">Q:</a> What does the warning "Unable to retrieve data" mean? Is this a problem?
 **A:** No, not necessarily. It means that you requested data that is not available, for example when you view the profile of a user who hasn't watched anything yet or view synced items when there is nothing synced.
 
 #### <a name="general-q8">Q:</a> My libraries are duplicated! How do I remove them?
-**A:** This usually happens when you try to reinstall or switch your Plex Media Server. You can visit the following url to remove all libraries not associated with the current Plex server connected to PlexPy.
+**A:** This usually happens when you try to reinstall or switch your Plex Media Server. You can visit the following URL to remove all libraries not associated with the current Plex server connected to Tautulli.
 
 ```
 http://localhost:8181/delete_duplicate_libraries
@@ -111,11 +111,11 @@ http://localhost:8181/delete_duplicate_libraries
 
 If the libraries are duplicated on the homepage, toggle the Library Statistic cards under Settings > Homepage and click Save.
 
-#### <a name="general-q9">Q:</a> How can I access PlexPy outside my home network?
-**A:** The easy method is to forward an external port (`8181`) on your router to the internal port used by PlexPy (default is `8181`). Visit [Port Forward](http://portforward.com/) for instructions for your particular router. You will then be able to access PlexPy via `http://EXTERNAL-IP-ADDRESS:8181`. The more advanced method (and more secure if you use SSL) is to setup a web server with Nginx/Apache, and use a reverse proxy to access PlexPy. You can lookup many guides on the internet to find out how to do this.
+#### <a name="general-q9">Q:</a> How can I access Tautulli outside my home network?
+**A:** The easy method is to forward an external port (`8181`) on your router to the internal port used by Tautulli (default is `8181`). Visit [Port Forward](http://portforward.com/) for instructions for your particular router. You will then be able to access Tautulli via `http://EXTERNAL-IP-ADDRESS:8181`. The more advanced method (and more secure if you use SSL) is to setup a web server with NGINX/Apache, and use a reverse proxy to access Tautulli. You can lookup many guides on the internet to find out how to do this.
 
-#### <a name="general-q10">Q:</a> Why does PlexPy not work with my reverse proxy setup?
-**A:** PlexPy uses CherryPy as it's web server, and it includes support for reverse proxies. You must ensure that your proxy web server (e.g. nginx or apache) is sending the standard `X-` headers to CherryPy. For **nginx**, the configuration would look like this:
+#### <a name="general-q10">Q:</a> Why does Tautulli not work with my reverse proxy setup?
+**A:** Tautulli uses CherryPy as it's web server, and it includes support for reverse proxies. You must ensure that your proxy web server (e.g. NGINX or Apache) is sending the standard `X-` headers to CherryPy. For **NGINX**, the configuration would look like this:
 
 ```
 # Standard proxying headers
@@ -135,7 +135,7 @@ proxy_set_header    X-Forwarded-Ssl     on;
 
 As an alternative, the following configuration will automatically work for both HTTP and HTTPS.
 ```
-location /plexpy/ {
+location /tautulli/ {
     proxy_pass http://127.0.0.1:8181;
     proxy_set_header Host $host;
     proxy_set_header X-Forwarded-Host $server_name;
@@ -154,8 +154,8 @@ location /plexpy/ {
 
 Don't forget to clear your web browser's cache *every* time you update your web server configuration.
 
-#### <a name="general-q11">Q:</a> I need to reinstall PlexPy. Can I keep my history and statistics?
-**A:** Yes, all you need to do is copy your `plexpy.db` database file somewhere safe (make sure PlexPy is shut down when doing this). Then after reinstalling, place the file back inside the PlexPy folder before starting up PlexPy again. This will work on between any OS.
+#### <a name="general-q11">Q:</a> I need to reinstall Tautulli. Can I keep my history and statistics?
+**A:** Yes, all you need to do is copy your `plexpy.db` database file somewhere safe (make sure Tautulli is shut down when doing this). Then after reinstalling, place the file back inside the Tautulli folder before starting up Tautulli again. This will work on between any OS.
 
 #### <a name="general-q12">Q:</a> Help! I accidentally deleted a user/library! How can I add it back?
 **A:** First, you need to find the `user_id` for the user ([here](https://plex.tv/api/users)) or `section_id` for the library (the last number in the URL of the library in Plex Web). (This will also work with the `section_name` or `username` but will be less accurate). Once you have the correct data, visit the corresponding address below:
@@ -175,32 +175,32 @@ Don't forget to clear your web browser's cache *every* time you update your web 
     ```
 
 #### <a name="general-q13">Q:</a> Can I import my history from PlexWatch/Plexivity?
-**A:** You can import your PlexWatch/Plexivity history into PlexPy by going to Settings > Extra Settings > Database Import Tool.
+**A:** You can import your PlexWatch/Plexivity history into Tautulli by going to Settings > Extra Settings > Database Import Tool.
 
-#### <a name="general-q14">Q:</a> Where can I find my PlexPy logs?
-**A:** You can view the PlexPy logs from the web interface by clicking on "View Logs" in the settings menu. Clicking on the "Download logs" button on this page will allow you to save a copy of the log file. Alternatively, you can also click on the log file link on the "Help & Info" page in the settings to view the entire file in preformatted text. When reporting an issue, please provide a link to this log file by pasting it on [Gist](http://gist.github.com) or [Pastebin](http://pastebin.com/).
+#### <a name="general-q14">Q:</a> Where can I find my Tautulli logs?
+**A:** You can view the Tautulli logs from the web interface by clicking on "View Logs" in the settings menu. Clicking on the "Download logs" button on this page will allow you to save a copy of the log file. Alternatively, you can also click on the log file link on the "Help & Info" page in the settings to view the entire file in preformatted text. When reporting an issue, please provide a link to this log file by pasting it on [Gist](http://gist.github.com) or [Pastebin](http://pastebin.com/).
 
 #### <a name="general-q15">Q:</a> When trying to install the GeoLite2 database, I get the error "Uncaught ReferenceError: confirmAjaxCall is not defined."?
 **A:** You need to clear your browser cache or force refresh using <kbd>CTRL</kbd>+<kbd>F5</kbd> (<kbd>OPTION</kbd>+<kbd>Reload</kbd> on Mac/Safari).
 
-#### <a name="general-q16">Q:</a> PlexPy says "There was an error communicating with your Plex Server", and the logs say "Status code 401".
-**A:** Go into the PlexPy Settings > Plex.tv Account and fetch a new Plex.tv token.
+#### <a name="general-q16">Q:</a> Tautulli says "There was an error communicating with your Plex Server", and the logs say "Status code 401".
+**A:** Go into the Tautulli Settings > Plex.tv Account and fetch a new Plex.tv token.
 
-#### <a name="general-q17">Q:</a> PlexPy can't connect to my Plex server locally with "Use SSL" checked.
-**A:** First check that you can access your server locally with SSL. Login to [Plex.tv](https://plex.tv), then go [here](https://plex.tv/api/resources?includeHttps=1) and find your *local* `*.plex.direct` address. Try to visit that address with `/web` at the end and it should load up your Plex Web interface. The url should look like this:
+#### <a name="general-q17">Q:</a> Tautulli can't connect to my Plex server locally with "Use SSL" checked.
+**A:** First check that you can access your server locally with SSL. Login to [Plex.tv](https://plex.tv), then go [here](https://plex.tv/api/resources?includeHttps=1) and find your *local* `*.plex.direct` address. Try to visit that address with `/web` at the end and it should load up your Plex Web interface. The URL should look like this:
 
 ```
 https://LOCAL-IP-ADDRESS.SERVER-HASH.plex.direct:32400/web
 ```
 
-If you cannot load the Plex Web interface, then you may have a DNS rebinding issue for `*.plex.direct` addresses. Try changing your system to use a public DNS server, such as [Google Public DNS](https://developers.google.com/speed/public-dns/docs/using). If you are using a pfsense firewall, see this comment in [Issue #528](https://github.com/JonnyWong16/plexpy/issues/528#issuecomment-181134403).
+If you cannot load the Plex Web interface, then you may have a DNS rebinding issue for `*.plex.direct` addresses. Try changing your system to use a public DNS server, such as [Google Public DNS](https://developers.google.com/speed/public-dns/docs/using). If you are using a pfSense firewall, see this comment in [Issue #528](https://github.com/Tautulli/Tautulli/issues/528#issuecomment-181134403).
 
-Otherwise, you may have to set secure connections to "Preferred" in your Plex server settings and uncheck the "Use SSL" box in the PlexPy settings. PlexPy will then connect to your Plex server directly without SSL using the address `http://LOCAL-IP-ADDRESS:32400`.
+Otherwise, you may have to set secure connections to "Preferred" in your Plex server settings and uncheck the "Use SSL" box in the Tautulli settings. Tautulli will then connect to your Plex server directly without SSL using the address `http://LOCAL-IP-ADDRESS:32400`.
 
-#### <a name="general-q18">Q:</a> My PlexPy database got corrupted: "DatabaseError: database disk image is malformed."
+#### <a name="general-q18">Q:</a> My Tautulli database got corrupted: "DatabaseError: database disk image is malformed."
 **A:** The easiest way to fix this would be restoring an older version of the database from the backup directory. If you are using Windows or Mac OS, then you can try to fix it using the steps below. Alternatively, you can try using the [SQLite command line instructions here](http://froebe.net/blog/2015/05/27/error-sqlite-database-is-malformed-solved/).
 
-1. Backup your PlexPy database (`plexpy.db`) by making a copy and saving it somewhere safe.
+1. Backup your Tautulli database (`plexpy.db`) by making a copy and saving it somewhere safe.
 2. Open your database with [DB Browser for SQLite](http://sqlitebrowser.org/).
 3. Go to the "Execute SQL" tab and run `pragma integrity_check;` ([screenshot](http://i.imgur.com/06CBhMc.png)). If it does not say "ok" then you need to repair your database.
 4. Go to "File > Export > Database to SQL file..."
@@ -211,13 +211,13 @@ Otherwise, you may have to set secure connections to "Preferred" in your Plex se
 9. Select the `.sql` file you saved from step 4, and save the new file as `plexpy.db`.
 10. Go to the "Execute SQL" tab and run `pragma integrity_check;` and it should say "ok".
 11. Go to "File > Write Changes" and "File > Close Database".
-12. Replace your PlexPy database (`plexpy.db`) file with this new one.
+12. Replace your Tautulli database (`plexpy.db`) file with this new one.
 
-#### <a name="general-q19">Q:</a> PlexPy cannot read my Plex log file.
-**A:** PlexPy does not require your Plex logs to function. You can add your Plex logs folder to PlexPy in order to use it as a convenient log viewer. If you are installing PlexPy in a docker container or jail, then you will need to mount/share the Plex log folder into the PlexPy container. You must also specify the full path to the Plex logs folder (shortcuts will not work).
+#### <a name="general-q19">Q:</a> Tautulli cannot read my Plex log file.
+**A:** Tautulli does not require your Plex logs to function. You can add your Plex logs folder to Tautulli in order to use it as a convenient log viewer. If you are installing Tautulli in a Docker container or jail, then you will need to mount/share the Plex log folder into the Tautulli container. You must also specify the full path to the Plex logs folder (shortcuts will not work).
 
-#### <a name="general-q20">Q:</a> PlexPy won't start with the error: "configobj.ParseError".
-**A:** Your `config.ini` file is corrupted. Either delete the file (you will have to reconfigure your PlexPy settings) or try restoring a config file from the backups folder.
+#### <a name="general-q20">Q:</a> Tautulli won't start with the error: "configobj.ParseError".
+**A:** Your `config.ini` file is corrupted. Either delete the file (you will have to reconfigure your Tautulli settings) or try restoring a config file from the backups folder.
 
 
 ---
@@ -241,20 +241,21 @@ Otherwise, you may have to set secure connections to "Preferred" in your Plex se
 
 If you have satisfied all the above requirements, but nothing is still being logged, then the sessions might be stuck inside the database. Go to Settings > Extra Settings > Flush Temporary Sessions to flush the database, and history logging should be working again.
 
-#### <a name="history-q4">Q:</a> Do I need to keep PlexPy running to record history?
-**A:** Yes. PlexPy cannot "see" your Plex activity if it isn't running, or retroactively import old history.
+#### <a name="history-q4">Q:</a> Do I need to keep Tautulli running to record history?
+**A:** Yes. Tautulli cannot "see" your Plex activity if it isn't running, or retroactively import old history.
 
-#### <a name="history-q5">Q:</a> Can PlexPy import history from before it was installed?
-**A:** No, unless you had PlexWatch or Plexivity installed previously and import the database, PlexPy can only start logging history after it is installed.
+#### <a name="history-q5">Q:</a> Can Tautulli import history from before it was installed?
+**A:** No, unless you had PlexWatch or Plexivity installed previously and import the database, Tautulli can only start logging history after it is installed.
 
 #### <a name="history-q6">Q:</a> Watch history isn't showing up under "Last Watched" on the homepage.
 **A:** "Last Watched" only shows history that is considered as "watched" (exceed the watched percent that you specify in the settings).
 
-#### <a name="history-q7">Q:</a> After resuming a media item, it shows up as two plays in PlexPy.
+#### <a name="history-q7">Q:</a> After resuming a media item, it shows up as two plays in Tautulli.
 **A:** Enable "Group Table and Watch Statistics History" in Settings > General.
 
 #### <a name="history-q8">Q:</a> The logs keep telling me "Failed to write sessionKey XX ratingKey YY to the database. Will try again on the next pass."
-**A:** PlexPy can't find your library item `YY`. You can double check if that item exists by using PlexPy and going to 
+**A:** Tautulli can't find your library item `YY`. You can double check if that item exists by using Tautulli and going to
+
 ```
 http://localhost:8181/info?rating_key=YY
 ```
@@ -267,8 +268,8 @@ If the item can't be found then you can flush the temporary sessions database in
 #### <a name="history-q10">Q:</a> My concurrent streams statistic is showing an insane number!
 **A:** You can try fixing your database by following the steps below:
 
-1. Create a backup of your PlexPy database (`plexpy.db`) by going to Settings > General > Backup Database
-2. Shutdown PlexPy.
+1. Create a backup of your Tautulli database (`plexpy.db`) by going to Settings > General > Backup Database
+2. Shutdown Tautulli.
 3. Open your database with [DB Browser for SQLite](http://sqlitebrowser.org/).
 4. Go to the "Execute SQL" tab and run the following SQL:
 
@@ -276,10 +277,10 @@ If the item can't be found then you can flush the temporary sessions database in
         DELETE FROM session_history_media_info WHERE id NOT IN (SELECT id FROM session_history_metadata);
 
 5. Go to "File > Write Changes" and "File > Close Database".
-6. Restart PlexPy.
+6. Restart Tautulli.
 
 #### <a name="history-q11">Q:</a> I am seeing history entries with very long duration times.
-**A:** There's a websocket bug in the recent PMS versions where streams don't send a "stop" event. Once you restart PlexPy, a stop event is triggered, and the duration is calculated from when the stream started to when PlexPy was restarted.
+**A:** There's a websocket bug in the recent PMS versions where streams don't send a "stop" event. Once you restart Tautulli, a stop event is triggered, and the duration is calculated from when the stream started to when Tautulli was restarted.
 
 The only solution at the moment is to disable Settings > Activity Monitoring > Use Websockets and manually delete those history entries from the History tab.
 
@@ -318,10 +319,10 @@ TLS:             checked
 **A:** Posters are only available for notification agents which have the "[Include Poster Image](https://i.imgur.com/enP0tsP.png)" option in the settings, with the exception of Email. If you are using any of those agents, make sure you have Imgur upload setup (see the next question), and the poster will automatically be included with notification. For Email, make sure you have "[Enable HTML Support](https://i.imgur.com/Rk6FU5p.png)" checked in the Email settings, then you may use an HTML image tag to add the poster to body of your notification, for example: `<img src="{poster_url}" height="225" width="150">`
 
 #### <a name="notifications-q7">Q:</a> How do I set up Imgur for notification posters?
-**A:** First you must create an [Imgur account](https://imgur.com/register), then register a new application [here](https://imgur.com/account/settings/apps). Enter an Application Name, Email, and Description, and select the option "OAuth 2 authorization without a callback URL". You will receive a new `client_id` for your application. Enter this value for the "Imgur Client ID" in the PlexPy settings.
+**A:** First you must create an [Imgur account](https://imgur.com/register), then register a new application [here](https://imgur.com/account/settings/apps). Enter an Application Name, Email, and Description, and select the option "OAuth 2 authorization without a callback URL". You will receive a new `client_id` for your application. Enter this value for the "Imgur Client ID" in the Tautulli settings.
 
 #### <a name="notifications-q8">Q:</a> Facebook notifications are telling me "Insufficient permission to post to target on behalf of the viewer".
-**A:** When allowing PlexPy to access your Facebook account, you must select `Public` or `Friends` for the app visibility permissions. Selecting `Only Me` will not work.
+**A:** When allowing Tautulli to access your Facebook account, you must select `Public` or `Friends` for the app visibility permissions. Selecting `Only Me` will not work.
 
 #### <a name="notifications-q9">Q:</a> Facebook notifications are telling me "Some of the aliases you requested do not exist".
 **A:** Your Facebook Group ID is incorrect. If your group has a named URL, you'll need to find the ID number using a tool like [lookup-id.com](https://lookup-id.com). Your group will need to be open in order for that tool to work. You can change the group back to closed/secret once you have the group ID number.
@@ -344,25 +345,25 @@ If that doesn't work:
 
 If you have installed Python into a different directory or saved pyOpenSSL to somewhere else, you have to modify the above command in step 2 accordingly.
 
-#### <a name="windows-q2">Q:</a> PlexPy keeps telling me "You're running an unknown version of PlexPy."
+#### <a name="windows-q2">Q:</a> Tautulli keeps telling me "You're running an unknown version of Tautulli."
 **A:** You most likely forgot the following step when installing Git for  Windows. Run the Git installer again, making sure you include the step below.
 
 > Run the installer, select all the defaults except for the section called "Adjusting your PATH environment" - here select **"Use Git from the Windows command prompt"**
 
 #### <a name="windows-q3">Q:</a> When trying to update, the logs say "Invalid update data, update failed."
-**A:** Delete the `update` folder inside the PlexPy directory and try updating again.
+**A:** Delete the `update` folder inside the Tautulli directory and try updating again.
 
 #### <a name="windows-q4">Q:</a> I am getting a "DatabaseError: file is encrypted of is not a database"!
 **A:** This seems to be a version mismatch with the packaged Python sqlite3 libraries. Download the latest "Precompiled Binaries for Windows" from [here](https://www.sqlite.org/download.html) and place the extracted `sqlite3.dll`s file in `C:\Python27\DLLs`.
 
-#### <a name="windows-q5">Q:</a> How can I run PlexPy without the command prompt staying open?
-**A:** Please refer to the instructions under the [Installation as a Daemon](https://github.com/JonnyWong16/plexpy/wiki/Install-as-a-daemon#windows) wiki.
+#### <a name="windows-q5">Q:</a> How can I run Tautulli without the command prompt staying open?
+**A:** Please refer to the instructions under the [Install as a daemon](Install-as-a-daemon#windows) wiki.
 
-#### <a name="windows-q6">Q:</a> The command prompt just flashes open then closes immediately when starting PlexPy.
-**A:** Start PlexPy manually from the command prompt to view the error. Open the Windows command prompt then running the following command. Fill in `C:\path\to\plexpy` to match the path where PlexPy is installed.
+#### <a name="windows-q6">Q:</a> The command prompt just flashes open then closes immediately when starting Tautulli.
+**A:** Start Tautulli manually from the command prompt to view the error. Open the Windows command prompt then running the following command. Fill in `C:\path\to\tautulli` to match the path where Tautulli is installed.
 
 ```
-C:\Python27\python.exe C:\path\to\plexpy\PlexPy.py
+C:\Python27\python.exe C:\path\to\tautulli\PlexPy.py
 ```
 
 Then refer to [this FAQ](#general-q1) above.
@@ -385,7 +386,7 @@ sudo xcodebuild -license
 ### QNAP
 
 #### <a name="qnap-q1">Q:</a> How do I set the Plex Logs Folder on QNAP?
-**A:** When running a Plex Media Server on a QNAP, Plex writes logs into a non-shared location with the `/share/.qpkg` path. PlexPy cannot be pointed to this location and you need to create a symbolic link.
+**A:** When running a Plex Media Server on a QNAP, Plex writes logs into a non-shared location with the `/share/.qpkg` path. Tautulli cannot be pointed to this location and you need to create a symbolic link.
 
 1. SSH into your QNAP device.
 2. Create a directory in a shared folder that will be accessible:
