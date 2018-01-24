@@ -1,15 +1,15 @@
-## Welcome to the PlexPy Wiki!
+## Welcome to the Tautulli Wiki!
 
-Need to know how to install PlexPy?
+Need to know how to install Tautulli?
 * [[Installation]]
 
-Want to run PlexPy in the background?
+Want to run Tautulli in the background?
 * [[Install as a Daemon]]
 
 Something isn't working properly?
 * [[Frequently Asked Questions (FAQ)]]
 
-Looking to extend your PlexPy functionality?
+Looking to extend your Tautulli functionality?
 * [[Custom Scripts for PlexPy]]
 
 ## Tautulli Remote Wiki
