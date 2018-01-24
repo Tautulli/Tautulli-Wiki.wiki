@@ -1,5 +1,5 @@
-* [Home](https://github.com/JonnyWong16/plexpy/wiki)
-* [Installation](https://github.com/JonnyWong16/plexpy/wiki/Installation)
-* [Install as a Daemon](https://github.com/JonnyWong16/plexpy/wiki/Install-as-a-daemon)
-* [Frequently Asked Questions (FAQ)](https://github.com/JonnyWong16/plexpy/wiki/Frequently-Asked-Questions-(FAQ))
-* [Custom Scripts for PlexPy](https://github.com/JonnyWong16/plexpy/wiki/Custom-Scripts-for-PlexPy)
+* [[Home]]
+* [[Installation]]
+* [[Install as a Daemon]]
+* [[Frequently Asked Questions (FAQ)]]
+* [[Custom Scripts for PlexPy]]
