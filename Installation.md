@@ -16,9 +16,9 @@ Very well done [video installation guide by Byte My Bits](https://youtu.be/G2m5U
 * Method 2 (preferred):
   > **NOTE**: This will install extra shell extensions and make adjustments to your path environment.
  
-  * Go to http://msysgit.github.io and download git.
+  * Go to https://gitforwindows.org/ and download `git`.
   * Run the installer, select all the defaults except for the section called "Adjusting your PATH environment" - here select **"Use Git from the Windows command prompt"**
-  * Complete the rest of the install with the default options.
+  * Complete the rest of the installation with the default options.
   * Right click on your desktop and select "Git Gui".
   * Select "Clone Existing Repository".
   * In the "Source Location" enter: `https://github.com/Tautulli/Tautulli.git`
