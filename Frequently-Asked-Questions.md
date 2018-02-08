@@ -37,6 +37,7 @@
 * [My concurrent streams statistic is showing an insane number!](#history-q10)
 * [I am seeing history entries with very long duration times.](#history-q11)
 * [Why does the bandwidth show as higher than the quality?](#history-q12)
+* [Why don't Live TV or Channels show in history?](#history-q13)
 
 ## Notifications
 
@@ -288,6 +289,9 @@ The only solution at the moment is to disable Settings > Activity Monitoring > U
 
 #### <a id="history-q12">Q:</a> Why does the bandwidth show as higher than the quality?
 **A:** The bandwidth shown at the bottom of an activity item is Plex's Streaming Brain _estimate_ of required bandwidth to stream the item. This is not necessarily the same as how much bandwidth will actually be _used_, but instead is the maximum required at the user's chosen bitrate. This can get quite a bit higher than the average bandwidth of the entire item due to the way that video compression works. You can read more detail on the subject and how Plex handles it in the _Bitrates and How They Matter_ section of [this support article](https://support.plex.tv/articles/227715247-server-settings-bandwidth-and-transcoding-limits/).
+
+#### <a id="history-q13">Q:</a> Why don't Live TV or Channels show in history?
+**A:** The data returned from Plex for these type of items doesn't contain enough information to save a history entry for them. They are shown in the current activity but can't be saved in the database.
 
 
 ---
