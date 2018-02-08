@@ -195,7 +195,7 @@ Don't forget to clear your web browser's cache *every* time you update your web 
 https://LOCAL-IP-ADDRESS.SERVER-HASH.plex.direct:32400/web
 ```
 
-If you cannot load the Plex Web interface, then you may have a DNS rebinding issue for `*.plex.direct` addresses. Try changing your system to use a public DNS server, such as [Google Public DNS](https://developers.google.com/speed/public-dns/docs/using). If you are using a pfSense firewall, see this comment in [Issue #528](https://github.com/Tautulli/Tautulli/issues/528#issuecomment-181134403).
+If you cannot load the Plex Web interface, then you may have a DNS rebinding issue for `*.plex.direct` addresses. Try changing your system to use a public DNS server, such as [Google Public DNS](https://developers.google.com/speed/public-dns/docs/using). If you are using a custom DNS server such as on a pfSense firewall, see the "DNS Rebinding" section of this Plex support article on [How to use Secure Server Connections](https://support.plex.tv/articles/206225077-how-to-use-secure-server-connections/).
 
 Otherwise, you may have to set secure connections to "Preferred" in your Plex server settings and uncheck the "Use SSL" box in the Tautulli settings. Tautulli will then connect to your Plex server directly without SSL using the address `http://LOCAL-IP-ADDRESS:32400`.
 
