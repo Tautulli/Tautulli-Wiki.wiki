@@ -51,7 +51,7 @@
 * [How do I set up Imgur for notification posters?](#notifications-q8)
 * [Facebook notifications are telling me "Insufficient permission to post to target on behalf of the viewer".](#notifications-q9)
 * [Facebook notifications are telling me "Some of the aliases you requested do not exist".](#notifications-q10)
-* [I'm seeing a "The PyCryptodome library is missing." message!](#notifications-q11)
+* [I'm seeing a "The PyCryptodome library is missing." message!](#notifications-pycryptodome)
 
 ## Windows
 * [I enabled HTTPS but received a warning that the pyOpenSSL module is missing. How do I fix this?](#windows-q1)
@@ -336,7 +336,7 @@ TLS:             checked
 #### <a id="notifications-q10">Q:</a> Facebook notifications are telling me "Some of the aliases you requested do not exist".
 **A:** Your Facebook Group ID is incorrect. If your group has a named URL, you'll need to find the ID number using a tool like [lookup-id.com](https://lookup-id.com). Your group will need to be open in order for that tool to work. You can change the group back to closed/secret once you have the group ID number.
 
-#### <a id="notifications-q11">Q:</a> I'm seeing a "The PyCryptodome library is missing." message!
+#### <a id="notifications-pycryptodome">Q:</a> I'm seeing a "The PyCryptodome library is missing." message!
 **A:** The PyCryptodome library is required to encrypt notifications sent to your Remote Android App. Installation instructions can be found in [their documentation](http://pycryptodome.readthedocs.io/en/latest/src/installation.html#installation).
 
 ---
