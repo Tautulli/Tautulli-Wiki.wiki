@@ -34,7 +34,7 @@
 | [Run a SSH command using Python](https://gist.github.com/JonnyWong16/e140f546b09950829685f000b7cf98bc) | Python | [JonnyWong16](https://gist.github.com/JonnyWong16) |
 | [Kill Plex video transcoding streams only. All audio streams are left alone.](https://github.com/blacktwin/JBOPS/blob/master/killstream/kill_trans_exp_audio.py) | Python | [Blacktwin](https://gist.github.com/Blacktwin) |
 | [Kill stream if user is outside of local network.](https://github.com/blacktwin/JBOPS/blob/master/killstream/kill_outsider_stream.py) | Python | [Blacktwin](https://gist.github.com/Blacktwin) |
-| [Kill transcode if paused for more than X time.](https://github.com/blacktwin/JBOPS/blob/master/killstream/create_wait_kill_all.py) | Python | [Blacktwin](https://gist.github.com/Blacktwin) |
+| Kill stream if paused for more than X time. [Main](https://github.com/blacktwin/JBOPS/blob/master/killstream/wait_kill_pause_notify_main.py) [Sub](https://github.com/blacktwin/JBOPS/blob/master/killstream/wait_kill_pause_notify_sub.py) | Python | [Blacktwin](https://gist.github.com/Blacktwin) |
 | [Send an email with what was added to Plex in the past week.](https://github.com/blacktwin/JBOPS/blob/master/notify/notify_added_custom.py) | Python | [Blacktwin](https://gist.github.com/Blacktwin) |
 | [Automatically add a label to recently added items](https://gist.github.com/JonnyWong16/4cfcf8ea50dab1b720b4d30e9a01835c) | Python | [JonnyWong16](https://gist.github.com/JonnyWong16) |
 | [Updates all metadata in the Tautulli database after moving Plex libraries](https://gist.github.com/JonnyWong16/f554f407832076919dc6864a78432db2) | Python | [JonnyWong16](https://gist.github.com/JonnyWong16) |
