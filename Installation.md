@@ -30,7 +30,7 @@ Very well done [video installation guide by Byte My Bits](https://youtu.be/G2m5U
 To run as a daemon on Windows refer to [Install as a daemon](Install-as-a-daemon#windows).
 
 ## Linux
-Tautulli will be installed to `/opt/tautulli`.
+Tautulli will be installed to `/opt/Tautulli`.
 
 * Open a terminal
 * Install Git
@@ -57,7 +57,7 @@ Tautulli will be installed to `/usr/local/share/tautulli`.
     _OR_
     * Allow only a certain user to run: `sudo chown -R _sabnzbd:_sabnzbd tautulli`
     _OR_
-    * If using the pkg version of plexmediaserver use: `sudo chown -R plex:plex /usr/local/share/tautulli`
+    * If using the pkg version of plexmediaserver use: `sudo chown -R plex:plex /usr/local/share/Tautulli`
 * Type: `cd tautulli`
 * Type: `python2 PlexPy.py`
 * Tautulli will be loaded in your browser or listening on http://localhost:8181
@@ -67,7 +67,7 @@ Tautulli will be installed to `/usr/local/share/tautulli`.
 ## FreeNAS
 Instructions by [Supa on the FreeNAS forums](https://forums.freenas.org/index.php?threads/how-to-install-plexpy-in-a-freenas-9-3-jail.38589/#post-234202).
 
-Tautulli will be installed to `/usr/local/share/tautulli`.
+Tautulli will be installed to `/usr/local/share/Tautulli`.
 
 * Create a new jail for Tautulli (you can also install it within the PMS jail if you wish)
 * Open the jail shell.
