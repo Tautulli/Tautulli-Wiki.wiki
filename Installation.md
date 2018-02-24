@@ -38,7 +38,7 @@ Tautulli will be installed to `/opt/Tautulli`.
   * Fedora: `sudo yum install git`
 * Type: `cd /opt`
 * Type: `git clone https://github.com/Tautulli/Tautulli.git`
-* Type: `cd tautulli`
+* Type: `cd Tautulli`
 * Type: `python PlexPy.py`
 * Tautulli will be loaded in your browser or listening on http://localhost:8181
 * To start Tautulli on startup, refer to [Install as a daemon](Install-as-a-daemon#linux-systemd)
@@ -58,7 +58,7 @@ Tautulli will be installed to `/usr/local/share/tautulli`.
     * Allow only a certain user to run: `sudo chown -R _sabnzbd:_sabnzbd tautulli`
     _OR_
     * If using the pkg version of plexmediaserver use: `sudo chown -R plex:plex /usr/local/share/Tautulli`
-* Type: `cd tautulli`
+* Type: `cd Tautulli`
 * Type: `python2 PlexPy.py`
 * Tautulli will be loaded in your browser or listening on http://localhost:8181
 * To start Tautulli on startup, refer to [Install as a daemon](Install-as-a-daemon#freebsd)
@@ -79,7 +79,7 @@ Tautulli will be installed to `/usr/local/share/Tautulli`.
     * Allow all users to run: `chmod 777 tautulli`
     _OR_
     * Allow only a certain user to run: `chown -R user:group tautulli`
-* Type: `cd tautulli`
+* Type: `cd Tautulli`
 * Type: `python2 PlexPy.py`
 * Tautulli will be loaded in your browser or listening on http://localhost:8181 (http://[JAIL-IP]:8181)
 * To start Tautulli on startup, refer to [Install as a daemon](Install-as-a-daemon#freenas)
