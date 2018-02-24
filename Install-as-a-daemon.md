@@ -53,18 +53,18 @@ Use the following service script for CentOS, Fedora, openSUSE, Ubuntu, etc. that
 
 
 ## Ubuntu (<15.10)
-This installation assumes Tautulli is installed to `/opt/tautulli`. Make sure all paths are correct and accessible. A common mistake is that a daemon user has no read and/or write permissions.
+This installation assumes Tautulli is installed to `/opt/Tautulli`. Make sure all paths are correct and accessible. A common mistake is that a daemon user has no read and/or write permissions.
 
 For other versions of Ubuntu:
 * Make sure Tautulli is shutdown. `Tautulli > Settings > Shutdown`
-* `cd /opt/tautulli`
-* `sudo touch /etc/default/tautulli`
+* `cd /opt/Tautulli`
+* `sudo touch /etc/default/Tautulli`
 * Optional:
   * `sudo adduser --system --no-create-home tautulli`
-  * `sudo chown plexpy:nogroup -R /opt/tautulli`
-* Adjust settings in `/etc/default/tautulli`. See the comments in [`/opt/tautulli/init-scripts/init.ubuntu`](https://github.com/Tautulli/Tautulli/blob/master/init-scripts/init.ubuntu) for the list of parameters.
-* `sudo chmod +x /opt/tautulli/init-scripts/init.ubuntu`
-* `sudo ln -s /opt/tautulli/init-scripts/init.ubuntu /etc/init.d/plexpy`
+  * `sudo chown plexpy:nogroup -R /opt/Tautulli`
+* Adjust settings in `/etc/default/Tautulli`. See the comments in [`/opt/Tautulli/init-scripts/init.ubuntu`](https://github.com/Tautulli/Tautulli/blob/master/init-scripts/init.ubuntu) for the list of parameters.
+* `sudo chmod +x /opt/Tautulli/init-scripts/init.ubuntu`
+* `sudo ln -s /opt/Tautulli/init-scripts/init.ubuntu /etc/init.d/plexpy`
 * `sudo update-rc.d plexpy defaults`
 * `sudo service plexpy [start | stop | reload | restart]`
 
@@ -84,15 +84,15 @@ If you need to specify a version of Python, edit `com.JonnyWong16.plexpy.plist`
 This assumes Tautulli is installed to `/usr/local/share/` as per installation instructions, and user is `_sabnzbd`. You can make your own user too: `sudo adduser`
 
 * Make sure Tautulli is shutdown. `Tautulli > Settings > Shutdown`
-* Ensure user permissions are correct: `sudo chown -R _sabnzbd:_sabnzbd /usr/local/share/tautulli`
-* Copy init script: `sudo cp /usr/local/share/tautulli/init-scripts/init.freebsd /usr/local/etc/rc.d/plexpy`
+* Ensure user permissions are correct: `sudo chown -R _sabnzbd:_sabnzbd /usr/local/share/Tautulli`
+* Copy init script: `sudo cp /usr/local/share/Tautulli/init-scripts/init.freebsd /usr/local/etc/rc.d/plexpy`
 * Set user to run: `sudo sysrc plexpy_user="_sabnzbd"`
 * Enable at boot: `sudo sysrc plexpy_enable="YES"`
 * To start `sudo service plexpy start`
 
 Optional:
 * If you need to change user: `sudo sysrc plexpy_user="USERNAME"`
-  * Set user permissions for the Tautulli directory: `chown -R USERNAME:GROUPNAME /usr/local/share/tautulli`
+  * Set user permissions for the Tautulli directory: `chown -R USERNAME:GROUPNAME /usr/local/share/Tautulli`
 * Run from another directory: `sudo sysrc plexpy_dir="DIRECTORY"`
 
 
@@ -103,8 +103,8 @@ This assumes Tautulli is installed to `/usr/local/share/` as per installation in
 
 To automate the Tautulli script just do this in the jail shell (in root directory):
 * Make sure Tautulli is shutdown. `Tautulli > Settings > Shutdown`
-* Ensure user permissions are correct: `chown -R root:wheel /usr/local/share/tautulli`
-* Copy init script: `cp /usr/local/share/tautulli/init-scripts/init.freenas /usr/local/etc/rc.d/plexpy`
+* Ensure user permissions are correct: `chown -R root:wheel /usr/local/share/Tautulli`
+* Copy init script: `cp /usr/local/share/Tautulli/init-scripts/init.freenas /usr/local/etc/rc.d/plexpy`
 * Set user to run: `sysrc plexpy_user="root"`
 * Enable at boot: `sysrc plexpy_enable="YES"`
 * To start `service plexpy start`
@@ -112,5 +112,5 @@ To automate the Tautulli script just do this in the jail shell (in root director
 
 Optional:
 * If you need to change user: `sysrc plexpy_user="USERNAME"`
-  * Set user permissions for the Tautulli directory: `chown -R USERNAME:GROUPNAME /usr/local/share/tautulli`
+  * Set user permissions for the Tautulli directory: `chown -R USERNAME:GROUPNAME /usr/local/share/Tautulli`
 * Run from another directory: `sysrc plexpy_dir="DIRECTORY"`
