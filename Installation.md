@@ -45,7 +45,7 @@ Tautulli will be installed to `/opt/Tautulli`.
 
 
 ## FreeBSD
-Tautulli will be installed to `/usr/local/share/tautulli`.
+Tautulli will be installed to `/usr/local/share/Tautulli`.
 
 * Open a terminal
 * Install pre-requisites:
