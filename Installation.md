@@ -53,11 +53,11 @@ Tautulli will be installed to `/usr/local/share/Tautulli`.
 * Type: `cd /usr/local/share/`
 * Type: `sudo git clone https://github.com/Tautulli/Tautulli.git`
 * Fix permissions:
-    * Allow all users to run: `sudo chmod 777 tautulli`
+    * Allow _all_ users to run: `sudo chmod -R 777 Tautulli`
     _OR_
-    * Allow only a certain user to run: `sudo chown -R _sabnzbd:_sabnzbd tautulli`
+    * Allow only a certain user to run: `sudo chown -R tautulli:tautulli Tautulli`
     _OR_
-    * If using the pkg version of plexmediaserver use: `sudo chown -R plex:plex /usr/local/share/Tautulli`
+    * If using the pkg version of plexmediaserver use: `sudo chown -R plex:plex Tautulli`
 * Type: `cd Tautulli`
 * Type: `python2 PlexPy.py`
 * Tautulli will be loaded in your browser or listening on http://localhost:8181
@@ -76,9 +76,9 @@ Tautulli will be installed to `/usr/local/share/Tautulli`.
 * Type: `cd /usr/local/share/`
 * Type: `git clone https://github.com/Tautulli/Tautulli.git`
 * Fix permissions:
-    * Allow all users to run: `chmod 777 tautulli`
+    * Allow all users to run: `chmod -R 777 Tautulli`
     _OR_
-    * Allow only a certain user to run: `chown -R user:group tautulli`
+    * Allow only a certain user to run: `chown -R user:group Tautulli`
 * Type: `cd Tautulli`
 * Type: `python2 PlexPy.py`
 * Tautulli will be loaded in your browser or listening on http://localhost:8181 (http://[JAIL-IP]:8181)
@@ -96,9 +96,8 @@ Tautulli will be installed to `/Applications/Tautulli`
 * Method 2 (preferred):
   * Open a terminal
   * Install Git. This can be done via `xcode-select --install`
-  * Type: `mkdir /Applications/Tautulli`
   * Type: `cd /Applications/`
-  * Type: `git clone https://github.com/Tautulli/Tautulli.git Tautulli`
+  * Type: `git clone https://github.com/Tautulli/Tautulli.git`
   * Type: `cd Tautulli`
 * Type: `python PlexPy.py`
 * Tautulli will be loaded in your browser or listening on http://localhost:8181.
