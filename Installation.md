@@ -106,7 +106,7 @@ Tautulli will be installed to `/Applications/Tautulli`
 
 ## Docker
 
-You can install Tautulli on devices that support Docker using the [Docker container by LinuxServer.io](https://hub.docker.com/r/linuxserver/plexpy/).
+You can install Tautulli on devices that support Docker using the [official Docker container](https://hub.docker.com/r/tautulli/tautulli/).
 
 
 ## QNAP
