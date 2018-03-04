@@ -61,56 +61,55 @@ For other versions of Ubuntu:
 * `sudo touch /etc/default/Tautulli`
 * Optional:
   * `sudo adduser --system --no-create-home tautulli`
-  * `sudo chown plexpy:nogroup -R /opt/Tautulli`
+  * `sudo chown tautulli:nogroup -R /opt/Tautulli`
 * Adjust settings in `/etc/default/Tautulli`. See the comments in [`/opt/Tautulli/init-scripts/init.ubuntu`](https://github.com/Tautulli/Tautulli/blob/master/init-scripts/init.ubuntu) for the list of parameters.
 * `sudo chmod +x /opt/Tautulli/init-scripts/init.ubuntu`
-* `sudo ln -s /opt/Tautulli/init-scripts/init.ubuntu /etc/init.d/plexpy`
-* `sudo update-rc.d plexpy defaults`
-* `sudo service plexpy [start | stop | reload | restart]`
+* `sudo ln -s /opt/Tautulli/init-scripts/init.ubuntu /etc/init.d/tautulli`
+* `sudo update-rc.d tautulli defaults`
+* `sudo service tautulli [start | stop | reload | restart]`
 
 
 ## Mac OS X
-Tested on Mac OS X 10.11.3. Assumes Tautulli is installed to `/Applications/Tautulli/`
+Tested on Mac OS X 10.11.3. Assumes Tautulli is installed to `/Applications/Tautulli`
 
-If you need to specify a version of Python, edit `com.JonnyWong16.plexpy.plist`
+If you need to specify a version of Python, edit `com.Tautulli.tautulli.plist`
 
 * Make sure Tautulli is shutdown. `Tautulli > Settings > Shutdown`
-* `cp /Applications/Tautulli/init-scripts/init.osx ~/Library/LaunchAgents/com.JonnyWong16.plexpy.plist`
-* To start Tautulli run `launchctl load ~/Library/LaunchAgents/com.JonnyWong16.plexpy.plist`
-* To stop Tautulli run `launchctl unload ~/Library/LaunchAgents/com.JonnyWong16.plexpy.plist`
+* `cp /Applications/Tautulli/init-scripts/init.osx ~/Library/LaunchAgents/com.Tautulli.tautulli.plist`
+* To start Tautulli run `launchctl load ~/Library/LaunchAgents/com.Tautulli.tautulli.plist`
+* To stop Tautulli run `launchctl unload ~/Library/LaunchAgents/com.Tautulli.tautulli.plist`
 
 
 ## FreeBSD
-This assumes Tautulli is installed to `/usr/local/share/` as per installation instructions, and user is `_sabnzbd`. You can make your own user too: `sudo adduser`
+This assumes Tautulli is installed to `/usr/local/share/Tautulli` as per installation instructions, and user is `tautulli`. You can make your own user using: `sudo adduser`
 
 * Make sure Tautulli is shutdown. `Tautulli > Settings > Shutdown`
-* Ensure user permissions are correct: `sudo chown -R _sabnzbd:_sabnzbd /usr/local/share/Tautulli`
-* Copy init script: `sudo cp /usr/local/share/Tautulli/init-scripts/init.freebsd /usr/local/etc/rc.d/plexpy`
-* Set user to run: `sudo sysrc plexpy_user="_sabnzbd"`
-* Enable at boot: `sudo sysrc plexpy_enable="YES"`
-* To start `sudo service plexpy start`
+* Ensure user permissions are correct: `sudo chown -R tautulli:tautulli /usr/local/share/Tautulli`
+* Copy init script: `sudo cp /usr/local/share/Tautulli/init-scripts/init.freebsd /usr/local/etc/rc.d/tautulli`
+* Enable at boot: `sudo sysrc tautulli_enable="YES"`
+* To start `sudo service tautulli start`
 
 Optional:
-* If you need to change user: `sudo sysrc plexpy_user="USERNAME"`
+* If you need to change user: `sudo sysrc tautulli_user="USERNAME"`
   * Set user permissions for the Tautulli directory: `chown -R USERNAME:GROUPNAME /usr/local/share/Tautulli`
-* Run from another directory: `sudo sysrc plexpy_dir="DIRECTORY"`
+* Run from another directory: `sudo sysrc tautulli_dir="DIRECTORY"`
 
 
 ## FreeNAS
 Instructions by [Supa on the FreeNAS forums](https://forums.freenas.org/index.php?threads/how-to-install-plexpy-in-a-freenas-9-3-jail.38589/#post-234202).
 
-This assumes Tautulli is installed to `/usr/local/share/` as per installation instructions, and user is `root`.
+This assumes Tautulli is installed to `/usr/local/share/Tautulli` as per installation instructions, and user is `root`.
 
 To automate the Tautulli script just do this in the jail shell (in root directory):
 * Make sure Tautulli is shutdown. `Tautulli > Settings > Shutdown`
 * Ensure user permissions are correct: `chown -R root:wheel /usr/local/share/Tautulli`
-* Copy init script: `cp /usr/local/share/Tautulli/init-scripts/init.freenas /usr/local/etc/rc.d/plexpy`
-* Set user to run: `sysrc plexpy_user="root"`
-* Enable at boot: `sysrc plexpy_enable="YES"`
-* To start `service plexpy start`
-  * You can use `service plexpy [start | stop | restart | status]` to start/stop/restart or check the status of the Tautulli service
+* Copy init script: `cp /usr/local/share/Tautulli/init-scripts/init.freenas /usr/local/etc/rc.d/tautulli`
+* Set user to run: `sysrc tautulli_user="root"`
+* Enable at boot: `sysrc tautulli_enable="YES"`
+* To start `service tautulli start`
+  * You can use `service tautulli [start | stop | restart | status]` to start/stop/restart or check the status of the Tautulli service
 
 Optional:
-* If you need to change user: `sysrc plexpy_user="USERNAME"`
+* If you need to change user: `sysrc tautulli_user="USERNAME"`
   * Set user permissions for the Tautulli directory: `chown -R USERNAME:GROUPNAME /usr/local/share/Tautulli`
-* Run from another directory: `sysrc plexpy_dir="DIRECTORY"`
+* Run from another directory: `sysrc tautulli_dir="DIRECTORY"`
