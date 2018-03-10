@@ -239,6 +239,9 @@ Country:           Canada       # Collected by Google Analytics by default
 City:              Vancouver    # Collected by Google Analytics by default
 ```
 
+If you would like to opt-out of data collection, you can set `system_analytics = 0` in the `config.ini` file. Tautulli must be shut down when editing the file.
+
+
 ---
 
 ### Activity and History Logging
