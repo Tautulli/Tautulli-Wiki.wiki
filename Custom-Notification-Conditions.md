@@ -2,6 +2,10 @@
 
 Tautulli allows you to define conditions that determine whether or not your Notifications will actually be sent.
 
+The conditions are used to _**allow**_ notifications through. For example:
+  * Allow notifications through if the `Username` `is` `alice`.
+  * Allow notifications through if the `Library Name` `is not` `4K Movies`
+
 ## Single conditions
 
 The simplest use case is a single condition, allowing you to do things like not show Recently Added notifications for a specific library, or watched notifications for a specific user.
@@ -12,19 +16,6 @@ The simplest use case is a single condition, allowing you to do things like not 
 ### Excluding a specific Library
 
 ![image](https://user-images.githubusercontent.com/427137/35487719-b62c386e-0433-11e8-94c9-171a8daefee8.png)
-
-## Combining conditions
-
-When you want to bring in _multiple_ conditions things get slightly more complex as this may not work as you are expecting.
-
-### ✔️
-This is how you must set up the conditions to exclude multiple users:
-![image](https://user-images.githubusercontent.com/427137/35487768-1c7714c2-0434-11e8-8afa-e4f73049d488.png)
-
-### ❌
-If you attempt to set it up like this, it will _not_ work:
-![image](https://user-images.githubusercontent.com/427137/35487786-518f1e98-0434-11e8-9c79-1586c5b12164.png)
-This is because the sub-conditions are `OR`ed together, meaning if the username is `alice` it fails the first condition, but since it _isn't_ `bob`, the overall check still passes so it will always allow the notification to be sent.
 
 ### Custom Condition Logic
 
