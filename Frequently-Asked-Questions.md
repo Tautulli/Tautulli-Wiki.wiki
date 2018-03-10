@@ -22,6 +22,7 @@
 * [My Tautulli database got corrupted: "DatabaseError: database disk image is malformed."](#general-q18)
 * [Tautulli cannot read my Plex log file.](#general-q19)
 * [Tautulli won't start with the error: "configobj.ParseError".](#general-q20)
+* [What data is being collected using Google Analytics?](#general-q21)
 
 ## Activity and History Logging
 
@@ -222,6 +223,21 @@ Otherwise, you may have to set secure connections to "Preferred" in your Plex se
 #### <a id="general-q20">Q:</a> Tautulli won't start with the error: "configobj.ParseError".
 **A:** Your `config.ini` file is corrupted. Either delete the file (you will have to reconfigure your Tautulli settings) or try restoring a config file from the backups folder.
 
+#### <a id="general-q21">Q:</a> What data is being collected using Google Analytics?
+**A:** Only basic data is being collected, and it is not user identifiable. Here is a sample of the data being collected:
+
+```
+Data Source:       server
+App Name:          Tautulli
+App Version:       v2.0.22
+Install Method:    git
+Git Branch:        master
+Platform:          Windows 10
+Language:          en-US
+Encoding:          UTF-8
+Country:           Canada       # Collected by Google Analytics by default
+City:              Vancouver    # Collected by Google Analytics by default
+```
 
 ---
 
