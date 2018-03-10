@@ -1,7 +1,6 @@
 **If you can't find a solution here, please ask on [Discord](https://discord.gg/36ggawe) or the [Forums](https://forums.plex.tv/discussion/169591/plexpy-another-plex-monitoring-program). Don't post questions on the GitHub issues tracker.**
 
 ## General
-* [When will v2 be released?](#general-v2)
 * [I have some weird Python errors!](#general-q1)
 * [I am receiving some weird datatable warnings.](#general-q2)
 * [I forgot my username and/or password!](#general-q3)
@@ -72,9 +71,6 @@
 ---
 
 ### General
-
-#### <a id="general-v2">Q:</a> When will v2 be released?
-**A:** I add an extra week every time someone asks. You just asked.
 
 #### <a id="general-q1">Q:</a> I have some weird Python errors!
 **A:** Please make sure you have the latest version of Python 2.7.x installed. Python 3.x is not supported by Tautulli.
