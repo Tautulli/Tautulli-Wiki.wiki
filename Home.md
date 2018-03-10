@@ -8,6 +8,7 @@ Want to run Tautulli in the background?
 
 Something isn't working properly?
 * [[Frequently Asked Questions]]
+* [[Custom Notification Conditions]]
 
 Looking to extend your Tautulli functionality?
 * [[Custom Scripts]]
