@@ -125,7 +125,7 @@ proxy_set_header    X-Forwarded-Host    $server_name;
 proxy_set_header    X-Forwarded-For     $proxy_add_x_forwarded_for;
 ```
 
-If you have SSL enabled on your webserver (e.g. `Internet --> https://nginx --> http://plexpy`), make sure HTTP Proxy is checked under Settings > Web Interface. Then ensure that your proxy web server is also including these two SSL specific `X-` headers:
+If you have SSL enabled on your webserver (e.g. `Internet --> https://nginx --> http://plexpy`), make sure HTTP Proxy is checked under Settings > <kbd>Show Advanced</kbd> button > Web Interface. Then ensure that your proxy web server is also including these two SSL specific `X-` headers:
 
 ```
 # SSL proxying headers
@@ -175,7 +175,7 @@ Don't forget to clear your web browser's cache *every* time you update your web 
     ```
 
 #### <a id="general-q13">Q:</a> Can I import my history from PlexWatch/Plexivity?
-**A:** You can import your PlexWatch/Plexivity history into Tautulli by going to Settings > Extra Settings > Database Import Tool.
+**A:** You can import your PlexWatch/Plexivity history into Tautulli by going to Settings > Import & Backups.
 
 #### <a id="general-q14">Q:</a> Where can I find my Tautulli logs?
 **A:** You can view the Tautulli logs from the web interface by clicking on "View Logs" in the settings menu. Clicking on the "Download logs" button on this page will allow you to save a copy of the log file. If Tautulli is unable to start the log file is located at `logs/plexpy.log` in the folder where you have Tautulli installed. When reporting an issue, please provide a link to this log file by pasting it on [Gist](http://gist.github.com).
@@ -184,7 +184,7 @@ Don't forget to clear your web browser's cache *every* time you update your web 
 **A:** You need to clear your browser cache or force refresh using <kbd>CTRL</kbd>+<kbd>F5</kbd> (<kbd>OPTION</kbd>+<kbd>Reload</kbd> on Mac/Safari).
 
 #### <a id="general-q16">Q:</a> Tautulli says "There was an error communicating with your Plex Server", and the logs say "Status code 401".
-**A:** Go into the Tautulli Settings > Plex.tv Account and fetch a new Plex.tv token.
+**A:** Go into the Tautulli Settings > Plex Media Server and fetch a new Plex.tv token.
 
 #### <a id="general-q17">Q:</a> Tautulli can't connect to my Plex server locally with "Use SSL" checked.
 **A:** First check that you can access your server locally with SSL. Login to [Plex.tv](https://plex.tv), then go [here](https://plex.tv/api/resources?includeHttps=1) and find your *local* `*.plex.direct` address. Try to visit that address with `/web` at the end and it should load up your Plex Web interface. The URL should look like this:
@@ -252,12 +252,11 @@ If you would like to opt-out of data collection, you can set `system_analytics =
 **A:** History is only logged if all those following conditions are satisfied:
 
 * After the stream is stopped.
-* If history logging is enabled (Settings > Activity Monitoring > History Logging).
-* If the total stream duration is longer than the "Ignore interval" you set in the settings.
+* If the total stream duration is longer than the "Ignore interval" you set (Settings > General > <kbd>Show Advanced</kbd>).
 * If "Keep History" for the user is enabled (Users > Edit Mode > Toggle Keep History).
-* If "Keep History" for the library is enabled (Libraries > Edit Mode > Toggle Keep History).
+* If "Keep History" for the library is enabled (Libraries > Edit Mode > Toggle History).
 
-If you have satisfied all the above requirements, but nothing is still being logged, then the sessions might be stuck inside the database. Go to Settings > Extra Settings > Flush Temporary Sessions to flush the database, and history logging should be working again.
+If you have satisfied all the above requirements, but nothing is still being logged, then the sessions might be stuck inside the database. Go to Settings > General > <kbd>Show Advanced</kbd> button at the top > Flush Temporary Sessions > Flush to flush the database, and history logging should be working again.
 
 #### <a id="history-q4">Q:</a> Do I need to keep Tautulli running to record history?
 **A:** Yes. Tautulli cannot "see" your Plex activity if it isn't running, or retroactively import old history.
@@ -269,7 +268,7 @@ If you have satisfied all the above requirements, but nothing is still being log
 **A:** "Last Watched" only shows history that is considered as "watched" (exceed the watched percent that you specify in the settings).
 
 #### <a id="history-q7">Q:</a> After resuming a media item, it shows up as two plays in Tautulli.
-**A:** Enable "Group Table and Watch Statistics History" in Settings > General.
+**A:** Re-Enable "Group Successive Play History" in Settings > General > <kbd>Show Advanced</kbd> button.
 
 #### <a id="history-q8">Q:</a> The logs keep telling me "Failed to write sessionKey XX ratingKey YY to the database. Will try again on the next pass."
 **A:** Tautulli can't find your library item `YY`. You can double check if that item exists by using Tautulli and going to
@@ -278,7 +277,7 @@ If you have satisfied all the above requirements, but nothing is still being log
 http://localhost:8181/info?rating_key=YY
 ```
 
-If the item can't be found then you can flush the temporary sessions database in the Settings > Extra Settings.
+If the item can't be found then you can flush the temporary sessions database in Settings > General > <kbd>Show Advanced</kbd> button at the top > Flush Temporary Sessions > Flush.
 
 #### <a id="history-q9">Q:</a> Can I see which items in my libraries are the *least watched*?
 **A:** You can find out which items have not been watched by viewing the Media Info table for the library.
@@ -286,7 +285,7 @@ If the item can't be found then you can flush the temporary sessions database in
 #### <a id="history-q10">Q:</a> My concurrent streams statistic is showing an insane number!
 **A:** You can try fixing your database by following the steps below:
 
-1. Create a backup of your Tautulli database (`plexpy.db`) by going to Settings > General > Backup Database
+1. Create a backup of your Tautulli database (`tautulli.db`) by going to Settings > Import & Backups > Backup Database
 2. Shutdown Tautulli.
 3. Open your database with [DB Browser for SQLite](http://sqlitebrowser.org/).
 4. Go to the "Execute SQL" tab and run the following SQL:
@@ -314,7 +313,7 @@ The only solution at the moment is to manually delete those history entries from
 ### Notifications
 
 #### <a id="notifications-q1">Q:</a> I can't get Notifications working! Is there a magic trick?
-**A:** To be honest: Yes. To be very honest: No. You probably forgot to click on the gray bell icon next to the Notification Agent. On the popup you have to check for which notification the selected agent should be used for. After you checked at least one notification type and clicked on Close the bell turns satisfying orange-ish. Also, make sure the "Global Notification Toggles" are enabled under Settings > Notifications.
+**A:** To be honest: Yes. To be very honest: No. You probably forgot to enable any triggers for your notification agents. If they show with a gray bell in the list then they have no active triggers. Click on the gray bell icon next to the Notification Agent, go to the Triggers tab, and enable any desired triggers for that agent. After you checked at least one trigger and clicked on Save the bell turns satisfying orange-ish.
 
 #### <a id="notifications-q2">Q:</a> My tests say they are successful, but the notification isn't sent and there's nothing in the logs.
 **A:** Sometimes the browser cache will cause problems with the test notifications. Do a force refresh on the settings page (<kbd>CTRL</kbd>+<kbd>F5</kbd> or <kbd>OPTION</kbd>+<kbd>Reload</kbd> on Mac/Safari), then try sending a test notification again.
@@ -340,7 +339,7 @@ TLS:             checked
 ```
 
 #### <a id="notifications-q7">Q:</a> Why are posters not showing up in my notifications?
-**A:** Posters are only available for notification agents which have the "[Include Poster Image](https://i.imgur.com/enP0tsP.png)" option in the settings, with the exception of Email. If you are using any of those agents, make sure you have Imgur upload setup (see the next question), and the poster will automatically be included with notification. For Email, make sure you have "[Enable HTML Support](https://i.imgur.com/Rk6FU5p.png)" checked in the Email settings, then you may use an HTML image tag to add the poster to body of your notification, for example: `<img src="{poster_url}" height="225" width="150">`
+**A:** Posters are only available for notification agents which have the "[Include Poster Image](https://i.imgur.com/enP0tsP.png)" or "[Include Rich Metadata Info](https://i.imgur.com/NDwUEti.png)" options in the settings, with the exception of Email. If you are using any of those agents, make sure you have Imgur upload setup (see the next question), and the poster will automatically be included with notification. For Email, make sure you have "[Enable HTML Support](https://i.imgur.com/Rk6FU5p.png)" checked in the Email settings, then you may use an HTML image tag to add the poster to body of your notification, for example: `<img src="{poster_url}" height="225" width="150">`
 
 #### <a id="notifications-q8">Q:</a> How do I set up Imgur for notification posters?
 **A:** First you must create an [Imgur account](https://imgur.com/register), then register a new application [here](https://imgur.com/account/settings/apps). Enter an Application Name, Email, and Description, and select the option "OAuth 2 authorization without a callback URL". You will receive a new `client_id` for your application. Enter this value for the "Imgur Client ID" in the Tautulli settings.
@@ -428,7 +427,7 @@ sudo xcodebuild -license
     ln -s "/share/MD0_DATA/.qpkg/PlexMediaServer/Library/Plex Media Server/Logs/" "/share/MD0_DATA/PATH/TO/VALID/SHARE/FOLDER/PlexLogs"
     ```
     
-4. Your new location is now usable in Settings > Plex Media Server > Plex Logs > Logs Folder:
+4. Your new location is now usable in Settings > Plex Media Server > <kbd>Show Advanced</kbd> button > Logs Folder:
 
     ```
     \\<ipaddress>\PATH\TO\VALID\SHARE\FOLDER\PlexLogs
