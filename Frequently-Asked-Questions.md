@@ -320,10 +320,10 @@ The only solution at the moment is to manually delete those history entries from
 **A:** Sometimes the browser cache will cause problems with the test notifications. Do a force refresh on the settings page (<kbd>CTRL</kbd>+<kbd>F5</kbd> or <kbd>OPTION</kbd>+<kbd>Reload</kbd> on Mac/Safari), then try sending a test notification again.
 
 #### <a id="notifications-q3">Q:</a> Can I disable notifications for a specific user/library?
-**A:** You can control which users/libraries will trigger notifications by going to  Users/Libraries > Edit mode > Toggle Notifications.
+**A:** You can control which users/libraries will send a notification by setting up a [custom condition](https://github.com/Tautulli/Tautulli-Wiki/wiki/Custom-Notification-Conditions) in your notification agent settings.
 
 #### <a id="notifications-q4">Q:</a> Can I disable recently added notifications for TV Shows/Movies?
-**A:** You can control which libraries are included in recently added notifications by going to Libraries > Edit mode > Toggle Recently Added.
+**A:** See previous answer.
 
 #### <a id="notifications-q5">Q:</a> All my recently added notifications are showing `S00E01`.
 **A:** You probably have "Group notifications for recently added TV Shows or Music" checked in the notification settings. No Season/Episode or Album/Track metadata will be available with this setting enabled.
