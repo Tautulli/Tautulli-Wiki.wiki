@@ -9,9 +9,9 @@ Very well done [video installation guide by Byte My Bits](https://youtu.be/G2m5U
 * Method 1 (easy):
   * Download Tautulli from GitHub: https://github.com/Tautulli/Tautulli/zipball/master
   * Extract the ZIP file.
-  * Double click `PlexPy.py`.
+  * Double click `Tautulli.py`.
   * Tautulli will be loaded in your browser or listening @ http://localhost:8181.
-  * Create a shortcut to `PlexPy.py` and copy that to your startup folder (`C:\Documents and Settings\<Username>\Start Menu\Programs\Startup` or `C:\Users\<Username>\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup`) to startup Tautulli when Windows starts.
+  * Create a shortcut to `Tautulli.py` and copy that to your startup folder (`C:\Documents and Settings\<Username>\Start Menu\Programs\Startup` or `C:\Users\<Username>\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup`) to startup Tautulli when Windows starts.
 
 * Method 2 (preferred):
   > **NOTE**: This will install extra shell extensions and make adjustments to your path environment.
@@ -25,7 +25,7 @@ Very well done [video installation guide by Byte My Bits](https://youtu.be/G2m5U
   * In "Target Directory" create a new folder where you want to install Tautulli to.
   * Click "Clone".
   * When it's finished a Git Gui windows will appear, just close this Window.
-  * Browse to where you cloned the Tautulli repository and double click `PlexPy.py`.
+  * Browse to where you cloned the Tautulli repository and double click `Tautulli.py`.
 
 To run as a daemon on Windows refer to [Install as a daemon](Install-as-a-daemon#windows).
 
@@ -39,7 +39,7 @@ Tautulli will be installed to `/opt/Tautulli`.
 * Type: `cd /opt`
 * Type: `git clone https://github.com/Tautulli/Tautulli.git`
 * Type: `cd Tautulli`
-* Type: `python PlexPy.py`
+* Type: `python Tautulli.py`
 * Tautulli will be loaded in your browser or listening on http://localhost:8181
 * To start Tautulli on startup, refer to [Install as a daemon](Install-as-a-daemon#linux-systemd)
 
@@ -59,7 +59,7 @@ Tautulli will be installed to `/usr/local/share/Tautulli`.
     _OR_
     * If using the pkg version of plexmediaserver use: `sudo chown -R plex:plex Tautulli`
 * Type: `cd Tautulli`
-* Type: `python2 PlexPy.py`
+* Type: `python2 Tautulli.py`
 * Tautulli will be loaded in your browser or listening on http://localhost:8181
 * To start Tautulli on startup, refer to [Install as a daemon](Install-as-a-daemon#freebsd)
 
@@ -80,7 +80,7 @@ Tautulli will be installed to `/usr/local/share/Tautulli`.
     _OR_
     * Allow only a certain user to run: `chown -R user:group Tautulli`
 * Type: `cd Tautulli`
-* Type: `python2 PlexPy.py`
+* Type: `python2 Tautulli.py`
 * Tautulli will be loaded in your browser or listening on http://localhost:8181 (http://[JAIL-IP]:8181)
 * To start Tautulli on startup, refer to [Install as a daemon](Install-as-a-daemon#freenas)
 
@@ -99,7 +99,7 @@ Tautulli will be installed to `/Applications/Tautulli`
   * Type: `cd /Applications/`
   * Type: `git clone https://github.com/Tautulli/Tautulli.git`
   * Type: `cd Tautulli`
-* Type: `python PlexPy.py`
+* Type: `python Tautulli.py`
 * Tautulli will be loaded in your browser or listening on http://localhost:8181.
 * To start Tautulli on startup, refer to [Install as a daemon](Install-as-a-daemon#mac-os-x)
 
