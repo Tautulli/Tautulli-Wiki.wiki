@@ -15,7 +15,7 @@ This will start Tautulli in the background when you login to Windows without the
 This will start Tautulli in the background when your computer starts, regardless of whether you are logged in.
 
 * Make sure Tautulli is shutdown. `Tautulli > Settings > Shutdown`
-* Create a new text file and [enter the following line](https://user-images.githubusercontent.com/9099342/37244464-3b7c2c5c-243e-11e8-9c69-4b29ecb877b3.png): `Start C:\Python27\pythonw.exe C:\Tautulli\PlexPy.py`
+* Create a new text file and [enter the following line](https://user-images.githubusercontent.com/9099342/37244464-3b7c2c5c-243e-11e8-9c69-4b29ecb877b3.png): `Start C:\Python27\pythonw.exe C:\Tautulli\Tautulli.py`
 * Save the file in your Tautulli folder as `Tautulli.cmd` (e.g. `C:\Tautulli\Tautulli.cmd`)
 * Open the "Run" dialog window (<kbd>Win</kbd>+<kbd>R</kbd>) and run `%windir%\system32\taskschd.msc` to open your Windows Task Scheduler.
 * Create a new task with the following settings:
