@@ -1,4 +1,4 @@
-**If you can't find a solution here, please ask on [Discord](https://discord.gg/36ggawe) or the [Forums](https://forums.plex.tv/discussion/169591/plexpy-another-plex-monitoring-program). Don't post questions on the GitHub issues tracker.**
+**If you can't find a solution here, please ask on [Discord](https://discord.gg/tQcWEUp) [Reddit](https://www.reddit.com/r/Tautulli) or the [Plex Forums](https://forums.plex.tv/discussion/307821/tautulli-monitor-your-plex-media-server). Don't post questions on the GitHub issues tracker.**
 
 ## General
 * [I have some weird Python errors!](#general-q1)
@@ -125,7 +125,7 @@ proxy_set_header    X-Forwarded-Host    $server_name;
 proxy_set_header    X-Forwarded-For     $proxy_add_x_forwarded_for;
 ```
 
-If you have SSL enabled on your webserver (e.g. `Internet --> https://nginx --> http://plexpy`), make sure HTTP Proxy is checked under Settings > <kbd>Show Advanced</kbd> button > Web Interface. Then ensure that your proxy web server is also including these two SSL specific `X-` headers:
+If you have SSL enabled on your webserver (e.g. `Internet --> https://nginx --> http://tautulli`), make sure HTTP Proxy is checked under Settings > <kbd>Show Advanced</kbd> button > Web Interface. Then ensure that your proxy web server is also including these two SSL specific `X-` headers:
 
 ```
 # SSL proxying headers
@@ -155,7 +155,7 @@ location /tautulli/ {
 Don't forget to clear your web browser's cache *every* time you update your web server configuration.
 
 #### <a id="general-q11">Q:</a> I need to reinstall Tautulli. Can I keep my history and statistics?
-**A:** Yes, all you need to do is copy your `plexpy.db` database file somewhere safe (make sure Tautulli is shut down when doing this). Then after reinstalling, place the file back inside the Tautulli folder before starting up Tautulli again. This will work on between any OS.
+**A:** Yes, all you need to do is copy your `tautulli.db` database file somewhere safe (make sure Tautulli is shut down when doing this). Then after reinstalling, place the file back inside the Tautulli folder before starting up Tautulli again. This will work on between any OS.
 
 #### <a id="general-q12">Q:</a> Help! I accidentally deleted a user/library! How can I add it back?
 **A:** First, you need to find the `user_id` for the user ([here](https://plex.tv/api/users)) or `section_id` for the library (the last number in the URL of the library in Plex Web). (This will also work with the `section_name` or `username` but will be less accurate). Once you have the correct data, visit the corresponding address below:
@@ -178,7 +178,7 @@ Don't forget to clear your web browser's cache *every* time you update your web 
 **A:** You can import your PlexWatch/Plexivity history into Tautulli by going to Settings > Import & Backups.
 
 #### <a id="general-q14">Q:</a> Where can I find my Tautulli logs?
-**A:** You can view the Tautulli logs from the web interface by clicking on "View Logs" in the settings menu. Clicking on the "Download logs" button on this page will allow you to save a copy of the log file. If Tautulli is unable to start the log file is located at `logs/plexpy.log` in the folder where you have Tautulli installed. When reporting an issue, please provide a link to this log file by pasting it on [Gist](http://gist.github.com).
+**A:** You can view the Tautulli logs from the web interface by clicking on "View Logs" in the settings menu. Clicking on the "Download logs" button on this page will allow you to save a copy of the log file. If Tautulli is unable to start the log file is located at `logs/tautulli.log` in the folder where you have Tautulli installed. When reporting an issue, please provide a link to this log file by pasting it on [Gist](http://gist.github.com).
 
 #### <a id="general-q15">Q:</a> When trying to install the GeoLite2 database, I get the error "Uncaught ReferenceError: confirmAjaxCall is not defined."?
 **A:** You need to clear your browser cache or force refresh using <kbd>CTRL</kbd>+<kbd>F5</kbd> (<kbd>OPTION</kbd>+<kbd>Reload</kbd> on Mac/Safari).
@@ -200,7 +200,7 @@ Otherwise, you may have to set secure connections to "Preferred" in your Plex se
 #### <a id="general-q18">Q:</a> My Tautulli database got corrupted: "DatabaseError: database disk image is malformed."
 **A:** The easiest way to fix this would be restoring an older version of the database from the backup directory. If you are using Windows or Mac OS, then you can try to fix it using the steps below. Alternatively, you can try using the [SQLite command line instructions here](http://froebe.net/blog/2015/05/27/error-sqlite-database-is-malformed-solved/).
 
-1. Backup your Tautulli database (`plexpy.db`) by making a copy and saving it somewhere safe.
+1. Backup your Tautulli database (`tautulli.db`) by making a copy and saving it somewhere safe.
 2. Open your database with [DB Browser for SQLite](http://sqlitebrowser.org/).
 3. Go to the "Execute SQL" tab and run `pragma integrity_check;` ([screenshot](http://i.imgur.com/06CBhMc.png)). If it does not say "ok" then you need to repair your database.
 4. Go to "File > Export > Database to SQL file..."
@@ -208,10 +208,10 @@ Otherwise, you may have to set secure connections to "Preferred" in your Plex se
 6. Click "OK" and save the `.sql` file on your computer.
 7. Go to "File > Close Database".
 8. Go to "File > Import > Database from SQL file..."
-9. Select the `.sql` file you saved from step 4, and save the new file as `plexpy.db`.
+9. Select the `.sql` file you saved from step 4, and save the new file as `tautulli.db`.
 10. Go to the "Execute SQL" tab and run `pragma integrity_check;` and it should say "ok".
 11. Go to "File > Write Changes" and "File > Close Database".
-12. Replace your Tautulli database (`plexpy.db`) file with this new one.
+12. Replace your Tautulli database (`tautulli.db`) file with this new one.
 
 #### <a id="general-q19">Q:</a> Tautulli cannot read my Plex log file.
 **A:** Tautulli does not require your Plex logs to function. You can add your Plex logs folder to Tautulli in order to use it as a convenient log viewer. If you are installing Tautulli in a Docker container or jail, then you will need to mount/share the Plex log folder into the Tautulli container. You must also specify the full path to the Plex logs folder (shortcuts will not work).
