@@ -85,7 +85,7 @@
 **A:** Open the Tautulli config.ini file with your preferred text editor, search for `http_host` and `http_port` and delete both lines from the file. Restart Tautulli and it will listen on the default IP address and port (`http://localhost:8181`).
 
 #### <a id="general-q5">Q:</a> When I try to update Tautulli, it keeps telling me that "A newer version is available. You're XX commits behind."
-**A:** The following only applies if you installed Tautulli using `git`. Stop Tautulli, then run the following commands from the command line/shell in the Tautulli folder.
+**A:** The following only applies if you installed Tautulli using `git`. Shutdown Tautulli, then run the following commands from the command line/shell in the Tautulli folder.
 
 ```
 git remote set-url origin https://github.com/Tautulli/Tautulli.git
