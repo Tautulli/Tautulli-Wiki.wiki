@@ -111,7 +111,9 @@ You can install Tautulli on devices that support Docker using the [official Dock
 
 ## QNAP
 
-You can install Tautulli on QNAP devices using the [`.qpkg` by QNAP_Stephane on the QNAP forums](http://forum.qnap.com/viewtopic.php?f=320&t=119855).
+You can install Tautulli on QNAP devices using the `.qpkg` by QNAP_Stephane:
+* [QNAP Club](https://qnapclub.eu/en/qpkg/557)
+* [QNAP forum thread](https://forum.qnap.com/viewtopic.php?f=320&t=139879)
 
 
 ## ReadyNAS
