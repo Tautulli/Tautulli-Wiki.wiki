@@ -198,7 +198,18 @@ If you cannot load the Plex Web interface, then you may have a DNS rebinding iss
 Otherwise, you may have to set secure connections to "Preferred" in your Plex server settings and uncheck the "Use SSL" box in the Tautulli settings. Tautulli will then connect to your Plex server directly without SSL using the address `http://LOCAL-IP-ADDRESS:32400`.
 
 #### <a id="general-q18">Q:</a> My Tautulli database got corrupted: "DatabaseError: database disk image is malformed."
-**A:** The easiest way to fix this would be restoring an older version of the database from the backup directory. If you are using Windows or Mac OS, then you can try to fix it using the steps below. Alternatively, you can try using the [SQLite command line instructions here](http://froebe.net/blog/2015/05/27/error-sqlite-database-is-malformed-solved/).
+**A:** There are two ways to fix Tautulli when you get this message:
+##### The Easy Way
+
+The easiest way to fix this is to just restore an older version of the database from the backup directory. To do this:
+
+1. Shutdown Tautulli if it is running.
+2. Move or rename the current `tautulli.db`.
+3. Copy the latest `backups/tautulli.backup-YYYYMMDDHHMMSS.sched.db` file to the main folder as `tautulli.db`.
+4. Start Tautulli back up.
+##### The Hard Way
+
+If restoring a backup won't work for you, then your other alternative is to attempt to repair the database that you currently have. If you are using Windows or Mac OS, then you can try the steps below. Alternatively, you can try using the [SQLite command line instructions here](http://froebe.net/blog/2015/05/27/error-sqlite-database-is-malformed-solved/).
 
 1. Backup your Tautulli database (`tautulli.db`) by making a copy and saving it somewhere safe.
 2. Open your database with [DB Browser for SQLite](http://sqlitebrowser.org/).
