@@ -178,7 +178,7 @@ Don't forget to clear your web browser's cache *every* time you update your web 
 **A:** You can import your PlexWatch/Plexivity history into Tautulli by going to Settings > Import & Backups.
 
 #### <a id="general-q14">Q:</a> Where can I find my Tautulli logs?
-**A:** You can view the Tautulli logs from the web interface by clicking on "View Logs" in the settings menu. Clicking on the "Download logs" button on this page will allow you to save a copy of the log file. If Tautulli is unable to start the log file is located at `logs/tautulli.log` in the folder where you have Tautulli installed. When reporting an issue, please provide a link to this log file by pasting it on [Gist](http://gist.github.com).
+**A:** You can view the Tautulli logs from the web interface by clicking on "View Logs" in the settings menu. Clicking on the "Download logs" button on this page will allow you to save a copy of the log file. If Tautulli is unable to start, then the log file is located at `logs/tautulli.log` in the folder where you have Tautulli installed. When reporting an issue, please provide a link to this log file by pasting it on [Gist](http://gist.github.com), *do not* upload the file as an attachment.
 
 #### <a id="general-q15">Q:</a> When trying to install the GeoLite2 database, I get the error "Uncaught ReferenceError: confirmAjaxCall is not defined."?
 **A:** You need to clear your browser cache or force refresh using <kbd>CTRL</kbd>+<kbd>F5</kbd> (<kbd>OPTION</kbd>+<kbd>Reload</kbd> on Mac/Safari).
