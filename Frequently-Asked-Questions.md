@@ -5,7 +5,7 @@
 * [I am receiving some weird datatable warnings.](#general-q2)
 * [I forgot my username and/or password!](#general-q3)
 * [I can't reach the web interface!](#general-q4)
-* [When I try to update Tautulli, it keeps telling me that "A newer version is available. You're XX commits behind."](#general-q5)
+* [When I try to update Tautulli, it just goes back to the main page without updating.](#general-q5)
 * [When I try to update Tautulli, it keeps telling me "Please, commit your changes or stash them before you can merge."](#general-q6)
 * [What does the warning "Unable to retrieve data" mean? Is this a problem?](#general-q7)
 * [My libraries are duplicated! How do I remove them?](#general-q8)
@@ -84,16 +84,21 @@
 #### <a id="general-q4">Q:</a> I can't reach the web interface!
 **A:** Open the Tautulli config.ini file with your preferred text editor, search for `http_host` and `http_port` and delete both lines from the file. Restart Tautulli and it will listen on the default IP address and port (`http://localhost:8181`).
 
-#### <a id="general-q5">Q:</a> When I try to update Tautulli, it keeps telling me that "A newer version is available. You're XX commits behind."
-**A:** The following only applies if you installed Tautulli using `git`. Shutdown Tautulli, then run the following commands from the command line/shell in the Tautulli folder.
-
-```
+#### <a id="general-q5">Q:</a> When I try to update Tautulli, it just goes back to the main page without updating.
+**A:** When you try you Tautulli and you get the message "A newer version (vX.Y.ZZ) is available", but updating doesn't actually apply the update it's possible your local `git` repository has gotten out of sync in a manner that Tautulli can't automatically repair. Note that the following only applies if you installed Tautulli using `git`.
+To fix this first **Shutdown Tautulli**, then run the following commands from the command line/shell in the Tautulli folder.
+```sh
 git remote set-url origin https://github.com/Tautulli/Tautulli.git
 git fetch origin
 git checkout master
 git branch -u origin/master
 git reset --hard origin/master
 git pull
+```
+
+If you are running Tautulli as a dedicated user as is recommended in the [Daemon instructions](Install-as-a-daemon), it's likely the permissions on files will need to be fixed after running the above commands:
+```sh
+sudo chmod -R tautulli:tautulli /path/to/Tautulli
 ```
 
 #### <a id="general-q6">Q:</a> When I try to update Tautulli, it keeps telling me "Please, commit your changes or stash them before you can merge."
