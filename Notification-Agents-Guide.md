@@ -4,19 +4,38 @@
 
 # Notification Agents
 
+* [Boxcar](#boxcar)
+* [Browser](#browser)
 * [Discord](#discord)
 * [Email](#email)
 * [Facebook](#facebook)
 * [GroupMe](#groupme)
+* [Growl](#growl)
 * [Hipchat](#hipchat)
+* [IFTTT](#ifttt)
+* [Join](#join)
+* [MQTT](#mqtt)
+* [Notify My Android](#nma)
+* [Plex Home Theater](#plex)
+* [Prowl](#prowl)
+* [Pushbullet](#pushbullet)
+* [Pushover](#pushover)
+* [Script](#scripts)
+* [Slack](#slack)
+* [Tautulli Remote Android App](#androidapp)
+* [Telegraam](#telegram)
+* [Twitter](#twitter)
+* [XBMC](#xbmc)
+* [Zapier](#zapier)
+* [OSX Notify](#osx)
 
 ---
 
 ### <a id="discord">Discord</a>
 
-1. Click on **Edit Channel** for the channel where you want notifications to be sent.
+1. Click on **Edit Channel** for the channel where you want the notifications to be sent.
 1. Go to the **Webhooks** tab and click on **Create Webhook**.
-1. Give your webhook bot a **Name** and **Icon**. This can be changed in the Tautulli settings if you wish.
+1. Give your webhook bot a **Name** and **Icon**. This can be changed in the Tautulli settings instead if you wish.
 1. Copy the **Webhook URL** and fill in the Tautulli setting.
 
 ---
@@ -56,17 +75,89 @@ TLS:             [✓] checked
 
 ### <a id="groupme">GroupMe</a>
 
-1. Start a new group chat in [GroupMe](https://web.groupme.com).
 1. Go to [GroupMe Developers](https://dev.groupme.com) and click **Access Token** at the top. Copy the token and fill in the Tautulli setting.
 1. Go to the **Bots** tab at the top and click **Create Bot**.
-1. Select the group chat created in step 1, give your bot a **Name** and **Avatar**, and click `Submit`.
+1. Select the group chat where you want the notifications to be sent, give your bot a **Name** and **Avatar**, and click `Submit`.
 1. Copy the **Bot ID** and fill in the Tautulli setting.
 
 ---
 
 ### <a id="hipchat">Hipchat</a>
 
-1. Go to [Hipchat Integrations](https://www.hipchat.com/addons/), select the room where you want notifications to be sent, and click **Build your own integration**.
+1. Go to [Hipchat Integrations](https://www.hipchat.com/addons/), select the room where you want the notifications to be sent, and click **Build your own integration**.
 1. Give your integration a **Name** and click `Create`.
 1. Copy the **Integration URL** and fill in the Tautulli setting.
 
+---
+
+### <a id="ifttt">IFTTT</a>
+
+1. Go to IFTTT and set up your [Webhooks](https://ifttt.com/maker_webhooks) service.
+1. Click on **Documentation** to get your **Webhook Key** and fill in the Tautulli setting.
+1. Create a [New Applet](https://ifttt.com/create), with "this" as Webhooks, and the trigger "Receive a web request".
+1. Fill in the **Event Name** with the the one that matches the Tautulli setting.
+      * **Tip:** You can create different IFTTT events (e.g. `tautulli_play`, `tautulli_stop`, `tautulli_created`, etc.) by adding `{action}` to the Event Name in Tautulli (e.g. `tautulli_{action}`).
+1. Select "that" as whichever service you want.
+1. Fill in the settings of your service with `Value1`, `Value2`, and `Value3`.
+      * `Value1` will be the subject line in your notification text settings.
+      * `Value2` will be the body text in your notification text settings.
+      * (Optional) `Value3` can be anything you select (e.g. Poster URL).
+
+---
+
+### <a id="join">Join</a>
+
+1. Go to [Join App](https://joinjoaomgcd.appspot.com), and click on `Join API`, then `Show`.
+1. Copy the **API Key** and fill in the Tautulli setting.
+
+---
+
+### <a id="pushbullet">Pushbullet</a>
+
+1. Go to [Pushbullet Account Settings](https://www.pushbullet.com/#settings/account), and click `Create Access Token`.
+1. Copy the **Access Token** and fill in the Tautulli Setting.
+
+---
+
+### <a id="pushover">Pushover</a>
+
+1. Go to Pushover, and [Create a New Application](https://pushover.net/apps/build).
+1. Give your application a **Name** and **Icon**, and click `Create Application`.
+1. Go back to the [Pushover homepage](https://pushover.net).
+      * If you want to send notifications to yourself, copy your **User Key** and fill in the Tautulli setting.
+      * If you want to send notifications to a group, go to [Create a New Group](https://pushover.net/groups/build). Copy the **Group Key** and fill in the Tautulli setting.
+
+---
+
+### <a id="slack">Slack</a>
+
+1. Go to Slack, and create a new [Incoming Webhook](https://my.slack.com/services/new/incoming-webhook).
+1. Select the slack channel where you want the notifications to be sent, and click `Add Incoming Webhooks integration`.
+1. Copy your **Webhook URL** and fill in the Tautulli setting.
+1. Scroll down to Integration Settings, and give your integration a **Name** and **Icon**. This can be changed in the Tautulli settings instead if you wish.
+
+---
+
+### <a id="telegram">Telegram</a>
+
+1. Message [`@BotFather`](https://telegram.me/BotFather) on Telegram with the command `/newbot` to create a new bot.
+1. Follow the instructions to give your bot a display name and a bot username.
+1. Copy the **Bot Token** and fill in the Tautulli setting.
+
+**Sending Messages to Yourself**
+
+1. Message [`@IDBot`](https://telegram.me/myidbot) on Telegram with the command `/getid` to get your **Chat ID**.
+1. Copy the **Chat ID** and fill in the Tautulli setting.
+
+**Sending Messages to a Group**
+
+1. Create a new group chat with your bot and [`@IDBot`](https://telegram.me/myidbot).
+1. Message [`@IDBot`](https://telegram.me/myidbot) in the group with the command `/getgroupid` to get your Group ID.
+1. Copy the **Group ID** and fill in the Tautulli setting.
+
+**Sending Messages to a Channel**
+
+1. Create a new Public Channel in Telegram.
+1. Go to Manage Channel and add your bot to the Administrators.
+1. Add a "Link" to your channel. This is your channel username (e.g. `t.me/<CHANNEL_USERNAME>`).
+1. Copy the **Channel Username** and fill in the Tautulli setting.
