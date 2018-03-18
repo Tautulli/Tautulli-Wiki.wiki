@@ -18,6 +18,6 @@
 1. Go to **Settings > Basic** on the left, and fill in a **Privacy Policy URL**.
 1. On the same page, get your **App ID** and **App Secret** and fill in the respective settings in Tautulli.
 1. Go to **App Review** on the left, and toggle your app to toggle "Make Public" to `Yes`.
-1. Click the **Request Authorization** button in Tautulli to allow it to access your Facebook account. Make sure the app visibility is set to "Public" or "Friends" ("Only Me" will not work).
+1. Click the **Request Authorization** button in Tautulli to allow it to access your Facebook account. Make sure the app visibility is set to `Public` or `Friends` (`Only Me` will not work).
 1. Fill in your **Access Token** in Tautulli if it is not filled in automatically.
 1. Fill in your **Group ID** in Tautulli. It can be found in the URL of your group page (e.g. `https://www.facebook.com/groups/<GROUP_ID>`)
