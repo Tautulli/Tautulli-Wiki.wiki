@@ -72,7 +72,7 @@ TLS:             [✓] checked
 
 ### <a id="facebook">Facebook</a>
 
-**Note:** As of March 2018, all new Facebook apps require HTTPS for authentication. If Tautulli is not running with HTTPS, the easiest method would be to check "Enable HTTPS" under the Web Interface tab (show advanced). This can be disabled after authenticating with Facebook.
+**Note:** As of March 2018, all new Facebook apps require HTTPS for authorization. If Tautulli is not running with HTTPS, the easiest method would be to check "Enable HTTPS" under the Web Interface tab (show advanced). This can be disabled after authorizing with Facebook.
 
 1. Go to [Facebook Developers](https://developers.facebook.com/apps) and click `Add a New App`.
 1. Click Add Product on the left, then click `Set Up` for Facebook Login.
