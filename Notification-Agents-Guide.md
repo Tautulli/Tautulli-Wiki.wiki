@@ -14,6 +14,7 @@
 * [Hipchat](#hipchat)
 * [IFTTT](#ifttt)
 * [Join](#join)
+* [Kodi](#xbmc)
 * [MQTT](#mqtt)
 * [Notify My Android](#nma)
 * [Plex Home Theater](#plex)
@@ -23,11 +24,23 @@
 * [Script](#scripts)
 * [Slack](#slack)
 * [Tautulli Remote Android App](#androidapp)
-* [Telegraam](#telegram)
+* [Telegram](#telegram)
 * [Twitter](#twitter)
-* [XBMC](#xbmc)
 * [Zapier](#zapier)
 * [OSX Notify](#osx)
+
+---
+
+### <a id="browser">Browser</a>
+
+1. Click on `Allow Notifications` and give permission for Tautulli to send notifications through your browser.
+
+---
+
+### <a id="boxcar">Boxcar</a>
+
+1. Go to the Settings page in your Boxcarr app.
+1. Copy the **Access Token** and fill in the Tautulli setting.
 
 ---
 
@@ -61,15 +74,15 @@ TLS:             [✓] checked
 
 **Note:** As of March 2018, all new Facebook apps require HTTPS for authentication. If Tautulli is not running with HTTPS, the easiest method would be to check "Enable HTTPS" under the Web Interface tab (show advanced). This can be disabled after authenticating with Facebook.
 
-1. Go to [Facebook Developers](https://developers.facebook.com/apps) and click **Add a New App**.
-1. Click **Add Product** on the left, then click **Set Up** for Facebook Login.
+1. Go to [Facebook Developers](https://developers.facebook.com/apps) and click `Add a New App`.
+1. Click **Add Product** on the left, then click `Set Up` for Facebook Login.
 1. Skip the Quickstart and go to **Settings** for Facebook Login on the left, and fill in the **Valid OAuth redirect URIs** with the one provided by Tautulli.
 1. Go to **Settings > Basic** on the left, and fill in a **Privacy Policy URL**.
-1. On the same page, get your **App ID** and **App Secret** and fill in the respective settings in Tautulli.
+1. On the same page, get your **App ID** and **App Secret** and fill in the respective Tautulli settings.
 1. Go to **App Review** on the left, and toggle your app to toggle "Make Public" to `Yes`.
 1. Click the **Request Authorization** button in Tautulli to allow it to access your Facebook account. Make sure the app visibility is set to `Public` or `Friends` (`Only Me` will not work).
-1. Fill in your **Access Token** in Tautulli if it is not filled in automatically.
-1. Fill in your **Group ID** in Tautulli. It can be found in the URL of your group page (e.g. `https://www.facebook.com/groups/<GROUP_ID>`)
+1. Copy the **Access Token** and fill in the Tautulli setting if it is not filled in automatically.
+1. Get your **Group ID** from the URL of your group page (e.g. `https://www.facebook.com/groups/<GROUP_ID>`) and fill in the Tautulli setting.
 
 ---
 
@@ -79,6 +92,15 @@ TLS:             [✓] checked
 1. Go to the **Bots** tab at the top and click **Create Bot**.
 1. Select the group chat where you want the notifications to be sent, give your bot a **Name** and **Avatar**, and click `Submit`.
 1. Copy the **Bot ID** and fill in the Tautulli setting.
+
+---
+
+### <a id="growl">Growl</a>
+
+1. Open Growl and go to the General tab to make sure Growl is turned `On` and running.
+1. Optional: Go to the Security tab to set up a **Password**. Check "Allow network notifications" if Growl is running on a separate machine than Tautulli.
+1. Fill in the **Host** for the machine running Growl (e.g. `localhost` or `192.168.0.100`) in the Tautulli settings.
+1. Fill in the **Password**, if required, in the Tautulli settings.
 
 ---
 
@@ -94,7 +116,7 @@ TLS:             [✓] checked
 
 1. Go to IFTTT and set up your [Webhooks](https://ifttt.com/maker_webhooks) service.
 1. Click on **Documentation** to get your **Webhook Key** and fill in the Tautulli setting.
-1. Create a [New Applet](https://ifttt.com/create), with "this" as Webhooks, and the trigger "Receive a web request".
+1. Create a [New Applet](https://ifttt.com/create), with "this" as "Webhooks", and the trigger "Receive a web request".
 1. Fill in the **Event Name** with the the one that matches the Tautulli setting.
       * **Tip:** You can create different IFTTT events (e.g. `tautulli_play`, `tautulli_stop`, `tautulli_created`, etc.) by adding `{action}` to the Event Name in Tautulli (e.g. `tautulli_{action}`).
 1. Select "that" as whichever service you want.
@@ -109,6 +131,44 @@ TLS:             [✓] checked
 
 1. Go to [Join App](https://joinjoaomgcd.appspot.com), and click on `Join API`, then `Show`.
 1. Copy the **API Key** and fill in the Tautulli setting.
+
+---
+
+### <a id="xbmc">Kodi</a>
+
+1. From within Kodi, go to Settings > Service settings > Control, and make sure "Allow remote control via HTTP" is checked.
+1. Optional: Set the **Port**, **Username**, and **Password** for the Kodi Webserver. The default port is `8080`.
+1. Enter in the **Host Address* for the machine running Kodi (e.g. `http://localhost:8080`) in the tautulli settings.
+1. Fill in the **Username** and **Password**, if required, in the Tautulli settings.
+
+---
+
+### <a id="mqtt">MQTT</a>
+
+1. Fill in the settings from your MQTT broker.
+
+---
+
+### <a id="nma">Notify My Android</a>
+
+1. Go to [Notify My Android](https://notifymyandroid.appspot.com/account.jsp) and click `Generate New Key`.
+2. Copy the **API Key** and fill in the Tautulli setting.
+
+---
+
+### <a id="plex">Plex Home Theater</a>
+
+**Note:** Plex Home Theater notifications only work with [OpenPHT](https://forums.plex.tv/discussion/264209/release-openpht-1-8-0/p1) or [RasPlex](https://forums.plex.tv/discussion/264208/release-rasplex-1-8-0/p1).
+
+1. From within OpenPHT/RasPlex, go to Preferences > System > Services, and make sure "Allow remote control via HTTP" is checked.
+1. Enter in the **Host Address** for the machine running OpenPHT or RasPlex with the port `3005` (e.g. `http://localhost:3005`).
+1. Fill in the **Username** and **Password**, if required, in the Tautulli settings.
+
+---
+### <a id="prowl">Prowl</a>
+
+1. Go to [Prowl](https://www.prowlapp.com/api_settings.php), and generate a new API key by clicking `Generate Key`.
+1. Copy the **API Key** and fill in the Tautulli Setting.
 
 ---
 
@@ -129,12 +189,24 @@ TLS:             [✓] checked
 
 ---
 
+### <a id="scripts">Script</a>
+
+* Please see the [[Custom Scripts Wiki Page|Custom Scripts]].
+
+---
+
 ### <a id="slack">Slack</a>
 
 1. Go to Slack, and create a new [Incoming Webhook](https://my.slack.com/services/new/incoming-webhook).
 1. Select the slack channel where you want the notifications to be sent, and click `Add Incoming Webhooks integration`.
 1. Copy your **Webhook URL** and fill in the Tautulli setting.
 1. Scroll down to Integration Settings, and give your integration a **Name** and **Icon**. This can be changed in the Tautulli settings instead if you wish.
+
+---
+
+### <a id="androidapp">Tautulli Remote Android App</a>
+
+* Please see the [[Tautulli Remote Wiki|Connect to Tautulli server]] on how to register your [Tautulli Remote Android App](https://play.google.com/store/apps/details?id=com.williamcomartin.plexpyremote).
 
 ---
 
@@ -153,7 +225,7 @@ TLS:             [✓] checked
 
 1. Create a new group chat with your bot and [`@IDBot`](https://telegram.me/myidbot).
 1. Message [`@IDBot`](https://telegram.me/myidbot) in the group with the command `/getgroupid` to get your Group ID.
-1. Copy the **Group ID** and fill in the Tautulli setting.
+1. Copy the **Group ID** and fill in the Tautulli setting. Don't forget the hyphen `-` in the Group ID.
 
 **Sending Messages to a Channel**
 
@@ -161,3 +233,31 @@ TLS:             [✓] checked
 1. Go to Manage Channel and add your bot to the Administrators.
 1. Add a "Link" to your channel. This is your channel username (e.g. `t.me/<CHANNEL_USERNAME>`).
 1. Copy the **Channel Username** and fill in the Tautulli setting.
+
+---
+
+### <a id="twitter">Twitter</a>
+
+1. Go to [Twitter Apps](https://apps.twitter.com) and click `Create New App`.
+1. Give your app a **Name**, **Description**, and **Website**. A valid website is not required.
+1. Go to the "Keys and Access Tokens" tab to get your **Consumer Key** and **Consumer Secret**, and fill in the respective Tautulli settings.
+1. Click on `Create my access token` to get your **Access Token** and **Access Token Secret**, and fill in the respective Tautulli settings.
+
+---
+
+### <a id="zapier">Zapier</a>
+
+1. Go to Zapier and [`Make a Zap`](https://zapier.com/app/editor).
+1. Choose a Trigger App as "Webhooks by Zapier", and Select Webhooks by Zapier Trigger as "Catch Hook".
+1. Skip ahead to Test this Setup, copy the Zapier Webhook URL and fill in the Tautulli setting.
+1. Click the `Send Test Data` button in Tautulli, then click `Ok, I did this` in Zapier.
+1. Choose an Action App as whichever service you want, and follow the instructions to connect the server.
+1. Set Up Template using the values `Body`, `Subject`, `Action`, `Provider Name`, `Provider Link`, `Plex URL`, and `Poster URL`. These values will all be filled in by Tatutulli.
+
+---
+
+### <a id="osx">OSX Notify</a>
+
+**Note:** OSX Notifications will only work on the machine where Tautulli is installed.
+
+1. Fill in the path to your Tautulli application. The default is `/Applications/Tautulli`.
