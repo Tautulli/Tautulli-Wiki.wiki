@@ -11,6 +11,7 @@
 * [IFTTT](#ifttt)
 * [Join](#join)
 * [Kodi](#xbmc)
+* [macOS Notification Center](#osx)
 * [MQTT](#mqtt)
 * [Notify My Android](#nma)
 * [Plex Home Theater](#plex)
@@ -23,7 +24,6 @@
 * [Telegram](#telegram)
 * [Twitter](#twitter)
 * [Zapier](#zapier)
-* [OSX Notify](#osx)
 
 ---
 
@@ -139,6 +139,15 @@ TLS:             [✓] checked
 
 ---
 
+### <a id="osx">macOS Notification Center</a>
+
+**Note:** macOS Notification Center notifications will only work on the machine where Tautulli is installed.
+
+1. Fill in the path to your Tautulli application. The default is `/Applications/Tautulli`.
+1. Click the `Register App` button to register Tautulli with the Notification Center.
+
+---
+
 ### <a id="mqtt">MQTT</a>
 
 1. Fill in the settings from your MQTT broker.
@@ -249,11 +258,3 @@ TLS:             [✓] checked
 1. Click the `Send Test Data` button in Tautulli, then click `Ok, I did this` in Zapier.
 1. Choose an Action App as whichever service you want, and follow the instructions to connect the server.
 1. Set Up Template using the values `Body`, `Subject`, `Action`, `Provider Name`, `Provider Link`, `Plex URL`, and `Poster URL`. These values will all be filled in by Tatutulli.
-
----
-
-### <a id="osx">OSX Notify</a>
-
-**Note:** OSX Notifications will only work on the machine where Tautulli is installed.
-
-1. Fill in the path to your Tautulli application. The default is `/Applications/Tautulli`.
