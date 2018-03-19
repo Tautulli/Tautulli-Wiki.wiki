@@ -99,7 +99,7 @@ git pull
 
 If you are running Tautulli as a dedicated user as is recommended in the [Daemon instructions](Install-as-a-daemon), it's likely the permissions on files will need to be fixed after running the above commands:
 ```sh
-sudo chmod -R tautulli:tautulli /path/to/Tautulli
+sudo chown -R tautulli:tautulli /path/to/Tautulli
 ```
 
 #### <a id="general-q6">Q:</a> When I try to update Tautulli, it keeps telling me "Please, commit your changes or stash them before you can merge."
