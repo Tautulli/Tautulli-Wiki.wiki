@@ -1,4 +1,4 @@
-# Overview
+## Overview
 
 Tautulli allows you to define conditions that determine whether or not your Notifications will actually be sent.
 
