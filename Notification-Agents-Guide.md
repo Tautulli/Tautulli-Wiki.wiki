@@ -1,7 +1,3 @@
-### ⚠️ This page is still a work in progress. The instructions below may be incorrect.
-
----
-
 # Notification Agents
 
 * [Boxcar](#boxcar)
