@@ -2,5 +2,6 @@
 * [[Installation]]
 * [[Install as a Daemon]]
 * [[Frequently Asked Questions]]
+* [[Notification Agents Guide]]
 * [[Custom Notification Conditions]]
 * [[Custom Scripts]]
