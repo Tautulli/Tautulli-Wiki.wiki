@@ -109,6 +109,11 @@ Tautulli will be installed to `/Applications/Tautulli`
 You can install Tautulli on devices that support Docker using the [official Docker container](https://hub.docker.com/r/tautulli/tautulli/).
 
 
+## Synology
+
+You can install Tautulli on Synology devices using [Docker](#docker). 
+
+
 ## QNAP
 
 You can install Tautulli on QNAP devices using the `.qpkg` by QNAP_Stephane:
