@@ -133,4 +133,4 @@ You can install Tautulli on Thecus devices using the [Thecus app by outkastm](ht
 
 ## ArchLinux
 
-You can install Tautulli on ArchLinux using the [AUR package by Sonic-Y3k](https://aur.archlinux.org/packages/plexpy/).
+You can install Tautulli on ArchLinux using the [AUR package by fryfrog/Sonic-Y3k](https://aur.archlinux.org/packages/tautulli/).
