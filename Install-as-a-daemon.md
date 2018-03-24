@@ -58,13 +58,13 @@ This installation assumes Tautulli is installed to `/opt/Tautulli`. Make sure al
 For other versions of Ubuntu:
 * Make sure Tautulli is shutdown. `Tautulli > Settings > Shutdown`
 * `cd /opt/Tautulli`
-* `sudo touch /etc/default/Tautulli`
+* `sudo touch /etc/default/tautulli`
 * Optional:
   * `sudo adduser --system --no-create-home tautulli`
   * `sudo chown tautulli:nogroup -R /opt/Tautulli`
-* Adjust settings in `/etc/default/Tautulli`. See the comments in [`/opt/Tautulli/init-scripts/init.ubuntu`](https://github.com/Tautulli/Tautulli/blob/master/init-scripts/init.ubuntu) for the list of parameters.
+* Adjust settings in `/etc/default/tautulli`. See the comments in [`/opt/Tautulli/init-scripts/init.ubuntu`](https://github.com/Tautulli/Tautulli/blob/master/init-scripts/init.ubuntu) for the list of parameters.
 * `sudo chmod +x /opt/Tautulli/init-scripts/init.ubuntu`
-* `sudo ln -s /opt/Tautulli/init-scripts/init.ubuntu /etc/init.d/tautulli`
+* `sudo cp /opt/Tautulli/init-scripts/init.ubuntu /etc/init.d/tautulli`
 * `sudo update-rc.d tautulli defaults`
 * `sudo service tautulli [start | stop | reload | restart]`
 
