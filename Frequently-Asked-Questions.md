@@ -49,7 +49,7 @@
 * [All my recently added notifications are showing `S00E01`.](#notifications-q5)
 * [I can't seem to setup Gmail notifications. Help?](#notifications-q6)
 * [Why are posters not showing up in my notifications?](#notifications-q7)
-* [How do I set up Imgur for notification posters?](#notifications-q8)
+* [How do I set up Imgur for notification posters?](#imgur)
 * [Facebook notifications are telling me "Insufficient permission to post to target on behalf of the viewer".](#notifications-q9)
 * [Facebook notifications are telling me "Some of the aliases you requested do not exist".](#notifications-q10)
 * [I'm seeing a "The PyCryptodome library is missing." message!](#notifications-pycryptodome)
@@ -366,7 +366,7 @@ TLS:             checked
 #### <a id="notifications-q7">Q:</a> Why are posters not showing up in my notifications?
 **A:** Posters are only available for notification agents which have the "[Include Poster Image](https://i.imgur.com/enP0tsP.png)" or "[Include Rich Metadata Info](https://i.imgur.com/NDwUEti.png)" options in the settings, with the exception of Email. If you are using any of those agents, make sure you have Imgur upload setup (see the next question), and the poster will automatically be included with notification. For Email, make sure you have "[Enable HTML Support](https://i.imgur.com/Rk6FU5p.png)" checked in the Email settings, then you may use an HTML image tag to add the poster to body of your notification, for example: `<img src="{poster_url}" height="225" width="150">`
 
-#### <a id="notifications-q8">Q:</a> How do I set up Imgur for notification posters?
+#### <a id="imgur">Q:</a> How do I set up Imgur for notification posters?
 **A:** First you must create an [Imgur account](https://imgur.com/register), then register a new application [here](https://api.imgur.com/oauth2/addclient). Enter an Application Name, Email, and Description, and select the option "OAuth 2 authorization without a callback URL". You will receive a new `client_id` for your application. Enter this value for the "Imgur Client ID" in the Tautulli settings.
 
 #### <a id="notifications-q9">Q:</a> Facebook notifications are telling me "Insufficient permission to post to target on behalf of the viewer".
