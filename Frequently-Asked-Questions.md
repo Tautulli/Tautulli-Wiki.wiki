@@ -22,6 +22,7 @@
 * [Tautulli cannot read my Plex log file.](#general-q19)
 * [Tautulli won't start with the error: "configobj.ParseError".](#general-q20)
 * [What data is being collected using Google Analytics?](#general-q21)
+* [I'm seeing an "Unable to connect to remote host because of a SSL error." message when trying to update.](#ssl-update)
 
 ## Activity and History Logging
 
@@ -253,6 +254,16 @@ City:              Vancouver    # Collected by Google Analytics by default
 ```
 
 If you would like to opt-out of data collection, you can set `system_analytics = 0` in the `config.ini` file. Tautulli must be shut down when editing the file.
+
+
+#### <a id="ssl-update">Q:</a> I'm seeing an "Unable to connect to remote host because of a SSL error." message when trying to update.
+**A:** This is being caused by a combination of several different things. The initial cause is that GitHub has [disabled weak cryptographic standards](https://githubengineering.com/crypto-deprecation-notice/), preventing them from accessing their site. this has caused many different aspects of older systems to run into issues when working on updates.
+
+The solution to most of these problems is to simply ensure you are on the latest v2 release of [Python](https://www.python.org/downloads/). If that doesn't work for you, the next thing to try installing the latest version of [`pyOpenSSL`](https://pypi.python.org/pypi/pyOpenSSL). That should allow Tautulli to talk to GitHub again and check for updates.
+
+If you are on a `git` based installation and `git` runs into problems when trying to download the updates, you should make sure you are on the current version of `git` for your platform.
+
+If none of those steps have worked please join the `#support` channel of our [Discord server](https://discord.gg/tQcWEUp) as there can be _many_ platform specific issues related to this.
 
 
 ---
