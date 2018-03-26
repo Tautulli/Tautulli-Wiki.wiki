@@ -1,6 +1,22 @@
 ### This guide assume you have [Python 2.7](https://www.python.org/downloads/) installed already. Python 3.x is not supported.
 
----
+----
+
+Operating Systems:
+
+* [Windows](#windows)
+* [Linux](#linux)
+* [FreeBSD](#freebsd)
+* [FreeNAS](#freenas)
+* [macOS](#macos)
+* [Docker](#docker)
+* [Synology](#synology)
+* [QNAP](#qnap)
+* [ReadyNAS](#readynas)
+* [Thecus NAS](#thecus-nas)
+* [ArchLinux](#archlinux)
+
+----
 
 ## Windows
 
