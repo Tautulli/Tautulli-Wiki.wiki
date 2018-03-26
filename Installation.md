@@ -101,7 +101,7 @@ Tautulli will be installed to `/usr/local/share/Tautulli`.
 * To start Tautulli on startup, refer to [Install as a daemon](Install-as-a-daemon#freenas)
 
 
-## Mac OSX
+## macOS
 Tautulli will be installed to `/Applications/Tautulli`
 
 * Method 1 (easy):
