@@ -259,7 +259,7 @@ If you would like to opt-out of data collection, you can set `system_analytics =
 #### <a id="ssl-update">Q:</a> I'm seeing an "Unable to connect to remote host because of a SSL error." message when trying to update.
 **A:** This is being caused by a combination of several different things. The initial cause is that GitHub has [disabled weak cryptographic standards](https://githubengineering.com/crypto-deprecation-notice/), preventing them from accessing their site. this has caused many different aspects of older systems to run into issues when working on updates.
 
-The solution to most of these problems is to simply ensure you are on the latest v2 release of [Python](https://www.python.org/downloads/). If that doesn't work for you, the next thing to try installing the latest version of [`pyOpenSSL`](https://pypi.python.org/pypi/pyOpenSSL). That should allow Tautulli to talk to GitHub again and check for updates.
+The solution to most of these problems is to simply ensure you are on the latest v2 release of [Python](https://www.python.org/downloads/). If that doesn't work for you, the next thing to try installing the latest version of [`pyOpenSSL`](https://pypi.python.org/pypi/pyOpenSSL). Instructions for Windows can be found [here](https://github.com/Tautulli/Tautulli-Wiki/wiki/Frequently-Asked-Questions#windows-q1). That should allow Tautulli to talk to GitHub again and check for updates.
 
 If you are on a `git` based installation and `git` runs into problems when trying to download the updates, you should make sure you are on the current version of `git` for your platform.
 
@@ -403,7 +403,7 @@ pip install pyopenssl
 If that doesn't work:
 
 1. Download the latest version of pyOpenSSL [here](https://pypi.python.org/pypi/pyOpenSSL#downloads) (the source `.tar.gz` file) and save it to `C:\`.
-2. Run `C:\Python27\Scripts\pip.exe install C:\pyOpenSSL-16.0.0.tar.gz`
+2. Run `C:\Python27\Scripts\pip.exe install C:\pyOpenSSL-17.5.0.tar.gz`
 
 If you have installed Python into a different directory or saved pyOpenSSL to somewhere else, you have to modify the above command in step 2 accordingly.
 
