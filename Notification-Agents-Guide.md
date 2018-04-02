@@ -78,7 +78,7 @@ TLS:             [✓] checked
 1. Go to App Review on the left, and toggle your app to toggle "Make Public" to `Yes`.
 1. Click the `Request Authorization` button in Tautulli to allow it to access your Facebook account. Make sure the app visibility is set to `Public` or `Friends` (`Only Me` will not work).
 1. Copy the **Access Token** and fill in the Tautulli setting if it is not filled in automatically.
-1. Get your **Group ID** from the URL of your group page (e.g. `https://www.facebook.com/groups/<GROUP_ID>`) and fill in the Tautulli setting.
+1. Get your **Group ID** from the URL of your group page (e.g. `https://www.facebook.com/groups/<GROUP_ID>`) and fill in the Tautulli setting. If you have customized the URL and no longer have easy access to the Group ID, see [this answer](https://stackoverflow.com/questions/8957340/how-do-i-find-my-facebook-group-id) for how to obtain it. _Note:_ You should _only_ put the ID in the setting for Tautulli, not the full URL.
 
 ---
 
