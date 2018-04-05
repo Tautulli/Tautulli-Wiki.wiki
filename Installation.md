@@ -190,6 +190,7 @@ Next, back in the Docker window, double click your `tautulli/tautulli:latest` im
 | :------- | :---- |
 | PUID | `uid` from your ssh session, eg. `1001` |
 | PGID | `gid` from your ssh session, eg. `1001` |
+| TZ | [Lookup **TZ** value here](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones), eg. `America/Los_Angeles` |
 
 Finalize the container by applying the *advanced settings* and then following the remaining prompts.
 
