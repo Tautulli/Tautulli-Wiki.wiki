@@ -148,8 +148,7 @@ Next, you will want to make sure that you have the prerequisite folders for Taut
 /root
  ├──/docker
  │   └──/tautulli
- │       ├──/config
- │       └──/plexlogs
+ │       └──/config
  └──/Plex
      └── …
 ```
