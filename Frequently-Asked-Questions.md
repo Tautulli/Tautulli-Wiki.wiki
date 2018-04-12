@@ -1,6 +1,7 @@
 **If you can't find a solution here, please ask on [Discord](https://discord.gg/tQcWEUp) [Reddit](https://www.reddit.com/r/Tautulli) or the [Plex Forums](https://forums.plex.tv/discussion/307821/tautulli-monitor-your-plex-media-server). Don't post questions on the GitHub issues tracker.**
 
 ## General
+
 * [I have some weird Python errors!](#general-q1)
 * [I am receiving some weird datatable warnings.](#general-q2)
 * [I forgot my username and/or password!](#general-q3)
@@ -56,6 +57,7 @@
 * [I'm seeing a "The PyCryptodome library is missing." message!](#notifications-pycryptodome)
 
 ## Windows
+
 * [I enabled HTTPS but received a warning that the pyOpenSSL module is missing. How do I fix this?](#windows-q1)
 * [Tautulli keeps telling me "You're running an unknown version of Tautulli."](#windows-q2)
 * [When trying to update, the logs say "Invalid update data, update failed."](#windows-q3)
@@ -64,9 +66,11 @@
 * [The command prompt just flashes open then closes immediately when starting Tautulli.](#windows-q6)
 
 ## OSX
+
 * [When trying to update, the logs say "Agreeing to the Xcode/iOS license requires admin privileges, please re-run as root via sudo."](#osx-q1)
 
 ## QNAP
+
 * [How do I set the Plex Logs Folder on QNAP?](#qnap-q1)
 
 
@@ -220,9 +224,9 @@ If restoring a backup won't work for you, then your other alternative is to atte
 
 1. Backup your Tautulli database (`tautulli.db`) by making a copy and saving it somewhere safe.
 2. Open your database with [DB Browser for SQLite](http://sqlitebrowser.org/).
-3. Go to the "Execute SQL" tab and run `pragma integrity_check;` ([screenshot](http://i.imgur.com/06CBhMc.png)). If it does not say "ok" then you need to repair your database.
+3. Go to the "Execute SQL" tab and run `pragma integrity_check;` ([screenshot](https://github.com/Tautulli/Tautulli-Wiki/wiki/images/pragma_integrity_check.png)). If it does not say "ok" then you need to repair your database.
 4. Go to "File > Export > Database to SQL file..."
-5. Check the box that says "Multiple rows (VALUES) per INSERT statement ([screenshot](http://i.imgur.com/3GXfQw6.png)).
+5. Check the box that says "Multiple rows (VALUES) per INSERT statement ([screenshot](https://github.com/Tautulli/Tautulli-Wiki/wiki/images/multiple_rows_per_insert.png)).
 6. Click "OK" and save the `.sql` file on your computer.
 7. Go to "File > Close Database".
 8. Go to "File > Import > Database from SQL file..."
@@ -377,7 +381,7 @@ TLS:             checked
 ```
 
 #### <a id="notifications-q7">Q:</a> Why are posters not showing up in my notifications?
-**A:** Posters are only available for notification agents which have the "[Include Poster Image](https://i.imgur.com/enP0tsP.png)" or "[Include Rich Metadata Info](https://i.imgur.com/NDwUEti.png)" options in the settings, with the exception of Email. If you are using any of those agents, make sure you have Imgur upload setup (see the next question), and the poster will automatically be included with notification. For Email, make sure you have "[Enable HTML Support](https://i.imgur.com/Rk6FU5p.png)" checked in the Email settings, then you may use an HTML image tag to add the poster to body of your notification, for example: `<img src="{poster_url}" height="225" width="150">`
+**A:** Posters are only available for notification agents which have the "[Include Poster Image](https://github.com/Tautulli/Tautulli-Wiki/wiki/images/include_poster_image.png)" or "[Include Rich Metadata Info](https://github.com/Tautulli/Tautulli-Wiki/wiki/images/include_rich_metadata_info.png)" options in the settings, with the exception of Email. If you are using any of those agents, make sure you have Imgur upload setup (see the next question), and the poster will automatically be included with notification. For Email, make sure you have "[Enable HTML Support](https://github.com/Tautulli/Tautulli-Wiki/wiki/images/enable_html_support.png)" checked in the Email settings, then you may use an HTML image tag to add the poster to body of your notification, for example: `<img src="{poster_url}" height="225" width="150">`
 
 #### <a id="imgur">Q:</a> How do I set up Imgur for notification posters?
 **A:** First you must create an [Imgur account](https://imgur.com/register), then register a new application [here](https://api.imgur.com/oauth2/addclient). Enter an Application Name, Email, and Description, and select the option "OAuth 2 authorization without a callback URL". You will receive a new `client_id` for your application. Enter this value for the "Imgur Client ID" in the Tautulli settings.
@@ -458,13 +462,13 @@ sudo xcodebuild -license
     ```
     mkdir /share/MD0_DATA/PATH/TO/VALID/SHARE/FOLDER/PlexLogs
     ```
-    
+
 3. Create symbolic link between unshared log folder and new shared folder:
 
     ```
     ln -s "/share/MD0_DATA/.qpkg/PlexMediaServer/Library/Plex Media Server/Logs/" "/share/MD0_DATA/PATH/TO/VALID/SHARE/FOLDER/PlexLogs"
     ```
-    
+
 4. Your new location is now usable in Settings > Plex Media Server > <kbd>Show Advanced</kbd> button > Logs Folder:
 
     ```

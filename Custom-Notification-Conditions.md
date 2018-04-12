@@ -11,11 +11,11 @@ The conditions are used to _**allow**_ notifications through. For example:
 The simplest use case is a single condition, allowing you to do things like not show Recently Added notifications for a specific library, or watched notifications for a specific user.
 
 ### Excluding a specific user
-![image](https://user-images.githubusercontent.com/427137/35487696-724ff496-0433-11e8-9e9a-9fe89b281c9b.png)
+![image](https://github.com/Tautulli/Tautulli-Wiki/wiki/images/excluding_specific_user.png)
 
 ### Excluding a specific Library
 
-![image](https://user-images.githubusercontent.com/427137/35487719-b62c386e-0433-11e8-94c9-171a8daefee8.png)
+![image](https://github.com/Tautulli/Tautulli-Wiki/wiki/images/excluding_specific_library.png)
 
 ### Custom Condition Logic
 

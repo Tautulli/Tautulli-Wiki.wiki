@@ -31,7 +31,7 @@ Very well done [video installation guide by Byte My Bits](https://youtu.be/G2m5U
 
 * Method 2 (preferred):
   > **NOTE**: This will install extra shell extensions and make adjustments to your path environment.
- 
+
   * Go to https://gitforwindows.org/ and download `git`.
   * Run the installer, select all the defaults except for the section called "Adjusting your PATH environment" - here select **"Use Git from the Windows command prompt"**
   * Complete the rest of the installation with the default options.
@@ -158,12 +158,12 @@ _Optional_: If you want to be able to view the Plex logs inside Tautulli you wil
 2. Edit the `Plex` share.
 3. Add your username as **R/W** permission
 4. Save the changes
- 
+
 Obviously, the important folder here is `/root/docker/tautulli/config`. You should ensure that the permissions on this folder allows the user you set later has _full_ rights to the folder. You can fix the permissions by right-clicking on your folders and going to `Properties` and then the `Permission` tab. Assign the appropriate user/group Full Control and if necessary Enable the option *Apply to this folder, sub-folders and files*.
 
 You may need to restart your DiskStation for the change to take effect.
 
-Next, back in the Docker window, double click your `tautulli/tautulli:latest` image to open the *Create Container* window. On the first menu, name your container whatever you want as long as it is identifiable to you and enable [*Execute container using high privilege*](https://imgur.com/a/NLwR2).  Next, click *Advanced Settings* to open a new window. Next, follow the instructions for the following tabs:
+Next, back in the Docker window, double click your `tautulli/tautulli:latest` image to open the *Create Container* window. On the first menu, name your container whatever you want as long as it is identifiable to you and enable [*Execute container using high privilege*](https://github.com/Tautulli/Tautulli-Wiki/wiki/images/high_privilege_container.png). Next, click *Advanced Settings* to open a new window. Next, follow the instructions for the following tabs:
 
 - **Advanced Settings**:
     - Enable *Enable auto-restart*

@@ -6,7 +6,7 @@ These steps are presented as guidelines. Your results may vary, depending on ope
 This will start Tautulli in the background when you login to Windows without the command prompt.
 
 * Make sure Tautulli is shutdown. `Tautulli > Settings > Shutdown`
-* Create a new shortcut ([screenshot](https://user-images.githubusercontent.com/9099342/37244452-0aaa8ed4-243e-11e8-9826-9fb97788a893.png)) in your startup folder with
+* Create a new shortcut ([screenshot](https://github.com/Tautulli/Tautulli-Wiki/wiki/images/new_shortcut.png)) in your startup folder with
   * Target: `C:\Python27\pythonw.exe C:\Tautulli\Tautulli.py`
   * Start in: `C:\Python27`
 * Start Tautulli with the shortcut
@@ -15,25 +15,25 @@ This will start Tautulli in the background when you login to Windows without the
 This will start Tautulli in the background when your computer starts, regardless of whether you are logged in.
 
 * Make sure Tautulli is shutdown. `Tautulli > Settings > Shutdown`
-* Create a new text file and [enter the following line](https://user-images.githubusercontent.com/9099342/37248113-c52206f4-247d-11e8-9685-71bec0d95f54.png): `Start C:\Python27\pythonw.exe C:\Tautulli\Tautulli.py`
+* Create a new text file and [enter the following line](https://github.com/Tautulli/Tautulli-Wiki/wiki/images/new_command_file.png): `Start C:\Python27\pythonw.exe C:\Tautulli\Tautulli.py`
 * Save the file in your Tautulli folder as `Tautulli.cmd` (e.g. `C:\Tautulli\Tautulli.cmd`)
 * Open the "Run" dialog window (<kbd>Win</kbd>+<kbd>R</kbd>) and run `%windir%\system32\taskschd.msc` to open your Windows Task Scheduler.
 * Create a new task with the following settings:
-  * [General](https://user-images.githubusercontent.com/9099342/37244478-7db6c0f0-243e-11e8-810a-12e439e441d5.png):
+  * [General](https://github.com/Tautulli/Tautulli-Wiki/wiki/images/create_task_general.png):
     * Name: Tautulli
     * (•) Run whether user is logged on or not
     * Configure for: Windows 10 (select your own Windows version)
-  * [Triggers](https://user-images.githubusercontent.com/9099342/37244491-ad03531e-243e-11e8-8e40-d94cf675ce05.png):
+  * [Triggers](https://github.com/Tautulli/Tautulli-Wiki/wiki/images/create_task_triggers.png):
     * Add a new trigger:
       * Begin the task: At startup
       * [✓] Delay task for: 30 seconds (to allow your server to start up, adjust as necessary)
       * Click OK
-  * [Actions](https://user-images.githubusercontent.com/9099342/37244498-ce7a3f8a-243e-11e8-88b3-176801feaee3.png):
+  * [Actions](https://github.com/Tautulli/Tautulli-Wiki/wiki/images/create_task_actions.png):
     * Add a new action:
       * Action: Start a program
       * Program/script: `C:\Tautulli\Tautulli.cmd`
       * Click OK
-  * [Settings](https://user-images.githubusercontent.com/9099342/37244509-f010a8b4-243e-11e8-8473-13bdbfc734b0.png):
+  * [Settings](https://github.com/Tautulli/Tautulli-Wiki/wiki/images/create_task_settings.png):
     * [✓] Allow task to be run on demand
     * [✓] Run task as soon as possible after a scheduled start is missed
     * [✓] If the task fails, restart every: 1 minute
@@ -41,10 +41,10 @@ This will start Tautulli in the background when your computer starts, regardless
     * [✓] If the running task does not end when requested, force it to stop
     * If the task is already running, then the following rule applies: Do not start a new instance
   * Click OK
-* Tautulli should show up in the [list of Active Tasks](https://user-images.githubusercontent.com/9099342/37244522-1dac7096-243f-11e8-9723-57f76d7eaba6.png).
-* Double click on the task, then [click "Run" on the right hand side](https://i.imgur.com/Ms3JHif.png). The status will change the "Running".
-* Once Tautulli has started, the [status should change back to "Ready" and the last run result should say "The operation completed successfully (0x0)"](https://user-images.githubusercontent.com/9099342/37244538-7061ee60-243f-11e8-8349-50c6c872a952.png).
-* In your Windows Task Manager, there should be a ["pythonw.exe" background process running](https://i.imgur.com/y92k9zb.png).
+* Tautulli should show up in the [list of Active Tasks](https://github.com/Tautulli/Tautulli-Wiki/wiki/images/list_of_active_tasks.png).
+* Double click on the task, then [click "Run" on the right hand side](https://github.com/Tautulli/Tautulli-Wiki/wiki/images/click_run_on_right.png). The status will change the "Running".
+* Once Tautulli has started, the [status should change back to "Ready" and the last run result should say "The operation completed successfully (0x0)"](https://github.com/Tautulli/Tautulli-Wiki/wiki/images/status_is_ready.png).
+* In your Windows Task Manager, there should be a ["pythonw.exe" background process running](https://github.com/Tautulli/Tautulli-Wiki/wiki/images/pythonw_background_process.png).
 
 
 ## Linux (systemd)
