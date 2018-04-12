@@ -56,6 +56,10 @@
 * [Facebook notifications are telling me "Some of the aliases you requested do not exist".](#notifications-q10)
 * [I'm seeing a "The PyCryptodome library is missing." message!](#notifications-pycryptodome)
 
+## Newsletters
+
+* [I enabled a library but it's not showing in the Newsletter!](#library-recently-added)
+
 ## Windows
 
 * [I enabled HTTPS but received a warning that the pyOpenSSL module is missing. How do I fix this?](#windows-q1)
@@ -72,7 +76,6 @@
 ## QNAP
 
 * [How do I set the Plex Logs Folder on QNAP?](#qnap-q1)
-
 
 ---
 
@@ -394,6 +397,13 @@ TLS:             checked
 
 #### <a id="notifications-pycryptodome">Q:</a> I'm seeing a "The PyCryptodome library is missing." message!
 **A:** The PyCryptodome library is required to encrypt notifications sent to your Remote Android App. Installation instructions can be found in [their documentation](http://pycryptodome.readthedocs.io/en/latest/src/installation.html#installation).
+
+---
+
+### Newsletters
+
+#### <a id="library-recently-added">Q:</a> I enabled a library but it's not showing in the Newsletter!
+**A:** Newsletters use Plex's Recently Added list in order to generate the content for the Newsletter, as such if you have unchecked ["Include in dashboard"](https://github.com/Tautulli/Tautulli-Wiki/wiki/images/include_in_dashboard.png) in the libraries Advanced settings *in Plex*, then it won't show in the Newsletter.
 
 ---
 
