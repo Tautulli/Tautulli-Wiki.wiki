@@ -179,6 +179,7 @@ Don't forget to clear your web browser's cache *every* time you update your web 
     ```
     http://localhost:8181/undelete_user?user_id=<user_id>
     http://localhost:8181/undelete_user?username=<username>
+    http://localhost:8181/undelete_user?username=<user's Plex email address>
     ```
 
 * Undelete a library:
