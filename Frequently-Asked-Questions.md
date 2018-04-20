@@ -55,6 +55,7 @@
 * [Facebook notifications are telling me "Insufficient permission to post to target on behalf of the viewer".](#notifications-q9)
 * [Facebook notifications are telling me "Some of the aliases you requested do not exist".](#notifications-q10)
 * [I'm seeing a "The PyCryptodome library is missing." message!](#notifications-pycryptodome)
+* [Tautulli is ignoring my custom text!](#notifications-custom-text-ignored)
 
 ## Newsletters
 
@@ -398,6 +399,14 @@ TLS:             checked
 
 #### <a id="notifications-pycryptodome">Q:</a> I'm seeing a "The PyCryptodome library is missing." message!
 **A:** The PyCryptodome library is required to encrypt notifications sent to your Remote Android App. Installation instructions can be found in [their documentation](http://pycryptodome.readthedocs.io/en/latest/src/installation.html#installation).
+
+#### <a id="notifications-custom-text-ignored">Q:</a> Tautulli is ignoring my custom text!
+**A:** When Tautulli encounters custom notification text that it fails to parse, it will fall back to the default text so the notification can still be sent out. Generally this is due to using an invalid `{tag}` in the text that doesn't exist in Tautulli, or doesn't exist for the specific media item. The error logs will tell you the exact reason your custom text failed to parse, allowing you to correct the mistake.
+
+For example:
+```
+Tautulli NotificationHandler :: Unable to parse parameter u'foobar' in notification body. Using fallback.
+```
 
 ---
 
