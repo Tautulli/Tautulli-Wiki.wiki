@@ -24,6 +24,7 @@
 * [Tautulli won't start with the error: "configobj.ParseError".](#general-q20)
 * [What data is being collected using Google Analytics?](#general-q21)
 * [I'm seeing an "Unable to connect to remote host because of a SSL error." message when trying to update.](#ssl-update)
+* [I've got a great feature request for Tautulli, where do I share it?](#feature-requests)
 
 ## Activity and History Logging
 
@@ -276,6 +277,8 @@ If you are on a `git` based installation and `git` itself runs into problems whe
 
 If after performing all of the above steps have not solved your issue please join the `#support` channel of our [Discord server](https://discord.gg/tQcWEUp) as there can be _many_ platform specific issues related to this.
 
+#### <a id="feature-requests">Q:</a> I've got a great feature request for Tautulli, where do I share it?
+**A:** Please head over to [FeatHub](https://feathub.com/Tautulli/Tautulli) and search the existing requests. If a similar idea has already been posted, give it a thumbs up (+1). If you can't find your idea then feel free to file a new request, thanks!
 
 ---
 
