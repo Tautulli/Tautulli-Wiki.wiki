@@ -56,11 +56,11 @@
 * [Facebook notifications are telling me "Insufficient permission to post to target on behalf of the viewer".](#notifications-q9)
 * [Facebook notifications are telling me "Some of the aliases you requested do not exist".](#notifications-q10)
 * [I'm seeing a "The PyCryptodome library is missing." message!](#notifications-pycryptodome)
-* [Tautulli is ignoring my custom text!](#notifications-custom-text-ignored)
+* [Notifications are sending the wrong text/sending the default text.](#notifications-text-ignored)
 
 ## Newsletters
 
-* [I enabled a library but it's not showing in the Newsletter!](#library-recently-added)
+* [I enabled a library but it's not showing in the Newsletter!](#newsletter-recently-added-library)
 
 ## Windows
 
@@ -403,7 +403,7 @@ TLS:             checked
 #### <a id="notifications-pycryptodome">Q:</a> I'm seeing a "The PyCryptodome library is missing." message!
 **A:** The PyCryptodome library is required to encrypt notifications sent to your Remote Android App. Installation instructions can be found in [their documentation](http://pycryptodome.readthedocs.io/en/latest/src/installation.html#installation).
 
-#### <a id="notifications-custom-text-ignored">Q:</a> Tautulli is ignoring my custom text!
+#### <a id="notifications-text-ignored">Q:</a> Notifications are sending the wrong text/sending the default text.
 **A:** When Tautulli encounters custom notification text that it fails to parse, it will fall back to the default text so the notification can still be sent out. Generally this is due to using an invalid `{tag}` in the text that doesn't exist in Tautulli, or doesn't exist for the specific media item. The error logs will tell you the exact reason your custom text failed to parse, allowing you to correct the mistake.
 
 For example:
@@ -415,7 +415,7 @@ Tautulli NotificationHandler :: Unable to parse parameter u'foobar' in notificat
 
 ### Newsletters
 
-#### <a id="library-recently-added">Q:</a> I enabled a library but it's not showing in the Newsletter!
+#### <a id="newsletter-recently-added-library">Q:</a> I enabled a library but it's not showing in the Newsletter!
 **A:** Newsletters use Plex's Recently Added list in order to generate the content for the Newsletter, as such if you have unchecked ["Include in dashboard"](https://github.com/Tautulli/Tautulli-Wiki/wiki/images/include_in_dashboard.png) in the libraries Advanced settings *in Plex*, then it won't show in the Newsletter.
 
 ---
