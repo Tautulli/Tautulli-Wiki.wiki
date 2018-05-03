@@ -67,7 +67,7 @@
 * [I enabled HTTPS but received a warning that the pyOpenSSL module is missing. How do I fix this?](#windows-q1)
 * [Tautulli keeps telling me "You're running an unknown version of Tautulli."](#windows-q2)
 * [When trying to update, the logs say "Invalid update data, update failed."](#windows-q3)
-* [I am getting a "DatabaseError: file is encrypted of is not a database"!](#windows-q4)
+* [I am getting a "DatabaseError: file is encrypted or is not a database"!](#windows-q4)
 * [How can I run Tautulli without the command prompt staying open?](#windows-q5)
 * [The command prompt just flashes open then closes immediately when starting Tautulli.](#windows-q6)
 
@@ -444,7 +444,7 @@ If you have installed Python into a different directory or saved pyOpenSSL to so
 #### <a id="windows-q3">Q:</a> When trying to update, the logs say "Invalid update data, update failed."
 **A:** Delete the `update` folder inside the Tautulli directory and try updating again.
 
-#### <a id="windows-q4">Q:</a> I am getting a "DatabaseError: file is encrypted of is not a database"!
+#### <a id="windows-q4">Q:</a> I am getting a "DatabaseError: file is encrypted or is not a database"!
 **A:** This seems to be a version mismatch with the packaged Python sqlite3 libraries. Download the latest "Precompiled Binaries for Windows" from [here](https://www.sqlite.org/download.html) and place the extracted `sqlite3.dll`s file in `C:\Python27\DLLs`.
 
 #### <a id="windows-q5">Q:</a> How can I run Tautulli without the command prompt staying open?
