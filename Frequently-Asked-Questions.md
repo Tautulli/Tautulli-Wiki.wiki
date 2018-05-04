@@ -204,7 +204,13 @@ Don't forget to clear your web browser's cache *every* time you update your web 
 **A:** Go into the Tautulli Settings > Plex Media Server and fetch a new Plex.tv token.
 
 #### <a id="general-q17">Q:</a> Tautulli can't connect to my Plex server locally with "Use SSL" checked.
-**A:** First check that you can access your server locally with SSL. Login to [Plex.tv](https://plex.tv), then go [here](https://plex.tv/api/resources?includeHttps=1) and find your *local* `*.plex.direct` address. Try to visit that address with `/web` at the end and it should load up your Plex Web interface. The URL should look like this:
+**A:** First check that you can access your server locally with SSL. Go to the following address with `YOUR_PLEX_TOKEN` filled in:
+
+```
+https://plex.tv/api/resources?includeHttps=1&X-Plex-Token=YOUR_PLEX_TOKEN
+```
+
+Find your *local* `*.plex.direct` address. Try to visit that address with `/web` at the end and it should load up your Plex Web interface. The URL should look like this:
 
 ```
 https://LOCAL-IP-ADDRESS.SERVER-HASH.plex.direct:32400/web
