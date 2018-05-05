@@ -53,7 +53,7 @@ Tautulli will be installed to `/opt/Tautulli`.
   * Ubuntu/Debian: `sudo apt-get install git-core`
   * Fedora: `sudo yum install git`
 * Type: `cd /opt`
-* Type: `git clone https://github.com/Tautulli/Tautulli.git`
+* Type: `sudo git clone https://github.com/Tautulli/Tautulli.git`
 * Type: `cd Tautulli`
 * Type: `python Tautulli.py`
 * Tautulli will be loaded in your browser or listening on http://localhost:8181
