@@ -51,7 +51,7 @@
 
 ### <a id="email">Email</a>
 
-* **Note:** Some anti-virus software have "Email protection" which may prevent sending emails via smtp from a script. This will need to be disabled for Tautulli to send emails.
+* **Note:** Some anti-virus software have "Email protection" which may prevent sending emails via SMTP from a script. This will either need to be disabled, or add an exception for Tautulli to send emails.
 
 #### Gmail
 
