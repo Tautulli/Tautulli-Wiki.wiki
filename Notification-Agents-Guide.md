@@ -51,6 +51,8 @@
 
 ### <a id="email">Email</a>
 
+* **Note:** Some anti-virus software have "Email protection" which may prevent sending emails via smtp from a script. This will need to be disabled for Tautulli to send emails.
+
 #### Gmail
 
 * **Note:** If you use 2-factor authentication, then you will need to generate an app password [here](https://security.google.com/settings/security/apppasswords).
