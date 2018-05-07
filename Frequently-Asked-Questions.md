@@ -63,6 +63,7 @@
 * [I enabled a library but it's not showing in the Newsletter!](#newsletter-recently-added-library)
 * [Gmail is giving me a "[Message clipped]" message!](#message-clipped)
 * [How do I edit the date format?](#newsletter-date-format)
+* [Images aren't showing in some email clients!](#newsletter-missing-images)
 
 ## Windows
 
@@ -431,6 +432,15 @@ Tautulli NotificationHandler :: Unable to parse parameter u'foobar' in notificat
 
 #### <a id="newsletter-date-format">Q:</a> How do I edit the date format?
 **A:** Newsletters follow the date format specified under Settings -> General -> Date Format.
+
+#### <a id="newsletter-missing-images">Q:</a> Images are not showing up in my newsletter emails.
+**A:** The first thing to check is that your image hosting settings are correct. There should be **no** orange warning text under any of the related settings.
+
+If you have enabled self hosted newsletters, or are using self-hosted images, ensure that your Public Tautulli Domain setting under Web Interface is correct.
+
+If you are using Imgur as your image hosting you will likely run into API limits and some images may be missing. It is recommended to use Cloudinary if you are using an external image hosting service.
+
+If you have checked the above and images in the newsletter are working for some users but not others, we have found that some email clients are buggy and do not display the images in the newsletter. There isn't anything that can be done on Tautulli's part to fix this as it is due to the poor rendering of emails in those clients. Known problematic clients are the default Mail.app on iOS and some Microsoft Outlook versions.
 
 ---
 
