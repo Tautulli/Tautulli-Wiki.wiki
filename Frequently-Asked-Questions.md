@@ -63,7 +63,7 @@
 * [I enabled a library but it's not showing in the Newsletter!](#newsletter-recently-added-library)
 * [Gmail is giving me a "[Message clipped]" message!](#message-clipped)
 * [How do I edit the date format?](#newsletter-date-format)
-* [Images aren't showing in some email clients!](#newsletter-missing-images)
+* [Images are not showing up in my newsletter emails.](#newsletter-missing-images)
 
 ## Windows
 
