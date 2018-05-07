@@ -61,6 +61,7 @@
 ## Newsletters
 
 * [I enabled a library but it's not showing in the Newsletter!](#newsletter-recently-added-library)
+* [Gmail is giving me a "[Message clipped]" message!](#message-clipped)
 
 ## Windows
 
@@ -423,6 +424,9 @@ Tautulli NotificationHandler :: Unable to parse parameter u'foobar' in notificat
 
 #### <a id="newsletter-recently-added-library">Q:</a> I enabled a library but it's not showing in the Newsletter!
 **A:** Newsletters use Plex's Recently Added list in order to generate the content for the Newsletter, as such if you have unchecked ["Include in dashboard"](https://github.com/Tautulli/Tautulli-Wiki/wiki/images/include_in_dashboard.png) in the libraries Advanced settings *in Plex*, then it won't show in the Newsletter.
+
+#### <a id="message-clipped">Q:</a> Gmail is giving me a "[Message clipped]" message!
+**A:** When an email message exceeds a certain size in Gmail it is automatically clipped, requiring you to click a "View entire message" link in order to see the full contents. In order to get the Newsletters to render properly in mail clients they have to be rather complex, leading to this check triggering. Unfortunately there is nothing that can be done about this as reducing the complexity leads to issues with mail clients breaking the rendering of the Newsletter. If you have enabled Self Hosted newsletters a link to view the full message is always the first thing in the message and should be visible no matter what.
 
 ---
 
