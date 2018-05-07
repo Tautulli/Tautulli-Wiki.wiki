@@ -62,6 +62,7 @@
 
 * [I enabled a library but it's not showing in the Newsletter!](#newsletter-recently-added-library)
 * [Gmail is giving me a "[Message clipped]" message!](#message-clipped)
+* [How do I edit the date format?](#newsletter-date-format)
 
 ## Windows
 
@@ -427,6 +428,9 @@ Tautulli NotificationHandler :: Unable to parse parameter u'foobar' in notificat
 
 #### <a id="message-clipped">Q:</a> Gmail is giving me a "[Message clipped]" message!
 **A:** When an email message exceeds a certain size in Gmail it is automatically clipped, requiring you to click a "View entire message" link in order to see the full contents. In order to get the Newsletters to render properly in mail clients they have to be rather complex, leading to this check triggering. Unfortunately there is nothing that can be done about this as reducing the complexity leads to issues with mail clients breaking the rendering of the Newsletter. If you have enabled Self Hosted newsletters a link to view the full message is always the first thing in the message and should be visible no matter what.
+
+#### <a id="newsletter-date-format">Q:</a> How do I edit the date format?
+**A:** Newsletters follow the date format specified under Settings -> General -> Date Format.
 
 ---
 
