@@ -25,6 +25,7 @@
 * [What data is being collected using Google Analytics?](#general-q21)
 * [I'm seeing an "Unable to connect to remote host because of a SSL error." message when trying to update.](#ssl-update)
 * [I've got a great feature request for Tautulli, where do I share it?](#feature-requests)
+* [Does Tautulli have to be installed on the same machine as my Plex Server?](#install-same-machine-plex)
 
 ## Activity and History Logging
 
@@ -288,6 +289,9 @@ If after performing all of the above steps have not solved your issue please joi
 
 #### <a id="feature-requests">Q:</a> I've got a great feature request for Tautulli, where do I share it?
 **A:** Please head over to [FeatHub](https://feathub.com/Tautulli/Tautulli) and search the existing requests. If a similar idea has already been posted, give it a thumbs up (+1). If you can't find your idea then feel free to file a new request, thanks!
+
+#### <a id="install-same-machine-plex">Q:</a> Does Tautulli have to be installed on the same machine as my Plex Server?
+**A:** No, Tautulli can be installed anywhere as long as it has network access to the Plex server whether that be on a local network or even a remote network.
 
 ---
 
