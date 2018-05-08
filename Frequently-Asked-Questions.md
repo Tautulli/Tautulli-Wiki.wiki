@@ -29,7 +29,6 @@
 
 ## Activity and History Logging
 
-* [How do I enable displaying of bitrates in the Activity pane?](#history-q1)
 * [What is the grey progress bar under the current activity?](#history-q2)
 * [I can see the streams on the homepage, but nothing is being logged.](#history-q3)
 * [Do I need to keep Tautulli running to record history?](#history-q4)
@@ -301,9 +300,6 @@ If after performing all of the above steps have not solved your issue please joi
 ---
 
 ### Activity and History Logging
-
-#### <a id="history-q1">Q:</a> How do I enable displaying of bitrates in the Activity pane?
-**A:** You can't because it is not possible since such information is not supplied by the Plex API.
 
 #### <a id="history-q2">Q:</a> What is the grey progress bar under the current activity?
 **A:** The yellow progress bar is the current stream progress, and the grey bar is the current transcoder progress (not the available buffer on the client device).
