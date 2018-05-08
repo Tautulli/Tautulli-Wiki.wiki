@@ -61,7 +61,7 @@
 ```
 SMTP Server:     smtp.gmail.com
 SMTP Port:       587
-SMTP User:       YourEmail@gmail.com
+SMTP User:       YourEmail@gmail.com or Username
 SMTP Password:   Your Gmail password or app password
 TLS:             [✓] checked
 ```
