@@ -479,6 +479,8 @@ If you have installed Python into a different directory or saved pyOpenSSL to so
 
 > Run the installer, select all the defaults except for the section called "Adjusting your PATH environment" - here select **"Use Git from the Windows command prompt"**
 
+_Note: If you are seeing this and aren't running Windows, it's likely you are hitting the [SSL error](#ssl-update) FAQ entry!_
+
 #### <a id="windows-q3">Q:</a> When trying to update, the logs say "Invalid update data, update failed."
 **A:** Delete the `update` folder inside the Tautulli directory and try updating again.
 
