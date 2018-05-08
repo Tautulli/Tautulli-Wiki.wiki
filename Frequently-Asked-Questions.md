@@ -132,11 +132,11 @@ http://localhost:8181/delete_duplicate_libraries
 If the libraries are duplicated on the homepage, toggle the Library Statistic cards under Settings > Homepage and click Save.
 
 #### <a id="general-q9">Q:</a> How can I access Tautulli outside my home network?
-**A:** The easy method is to forward an external port (`8181`) on your router to the internal port used by Tautulli (default is `8181`). Visit [Port Forward](http://portforward.com/) for instructions for your particular router. You will then be able to access Tautulli via `http://EXTERNAL-IP-ADDRESS:8181`.
+**A:** The easy and least secure method is to forward an external port (`8181`) on your router to the internal port used by Tautulli (default is `8181`). Visit [Port Forward](http://portforward.com/) for instructions for your particular router. You will then be able to access Tautulli via `http://EXTERNAL-IP-ADDRESS:8181`.
 
-The more advanced method (and more secure if you use SSL) is to set up a web server with NGINX/Apache, and use a reverse proxy to access Tautulli. You can lookup many guides on the internet to find out how to do this.
+The more advanced and most preferred method (and more secure if you use SSL) is to set up a web server with NGINX/Apache, and use a reverse proxy to access Tautulli. You can lookup many guides on the internet to find out how to do this.
 
-Another method is to set up a VPN tunnel to your home server, then you can access Tautulli as if it is on a local network via `http://LOCAL-IP-ADDRESS:8181`.
+The most secure method, but also the most inconvenient, is to set up a VPN tunnel to your home server, then you can access Tautulli as if it is on a local network via `http://LOCAL-IP-ADDRESS:8181`.
 
 #### <a id="general-q10">Q:</a> Why does Tautulli not work with my reverse proxy setup?
 **A:** Tautulli uses CherryPy as it's web server, and it includes support for reverse proxies. You must ensure that your proxy web server (e.g. NGINX or Apache) is sending the standard `X-` headers to CherryPy. For **NGINX**, the configuration would look like this:
