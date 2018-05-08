@@ -450,15 +450,11 @@ If you have checked the above and images in the newsletter are working for some 
 #### <a id="newsletter-custom-template">Q:</a> I want to customize the Newsletter.
 **A:** If you want to change something about how the Newsletters look, such as a custom logo, or changing the text, you need to create a folder containing your templates and point Tautulli at it.
 
-It's recommended to copy the current templates to start off with, you can do that by running the following command, replacing `/path/to/your/newsletters` with whatever folder you choose:
-```sh
-cp -v /path/to/Tautulli/data/interfaces/newsletters/recently_added.html /path/to/your/newsletters/
-```
-_Note: Your folder can be located anywhere, but the file **must** be named `recently_added.html`._
+It's recommended to copy the current template to start off with. Download [recently_added.html](https://github.com/Tautulli/Tautulli/raw/master/data/interfaces/newsletters/recently_added.html) to a folder of your choice. You can then edit the `recently_added.html` file to match what you would like the newsletters to look like.
 
-You can then edit the `recently_added.html` file to match what you would like the newsletters to look like.
+_Note: Your folder can be located anywhere Tautulli has access to, but the file **must** be named `recently_added.html`._
 
-After you have that set up, you need to tell Tautulli to use these new templates. Do this by filling in the **full** path to the folder you created above in the Settings > Notifications & Newsletters > <kbd>Show Advanced</kbd> button > [Custom Newsletter Template Folder](https://github.com/Tautulli/Tautulli-Wiki/wiki/images/newsletter_custom_template_folder.png) option.
+After you have that set up, you need to tell Tautulli to use the new template. Do this by filling in the **full** path to the folder you created above in the Settings > Notifications & Newsletters > <kbd>Show Advanced</kbd> button > [Custom Newsletter Template Folder](https://github.com/Tautulli/Tautulli-Wiki/wiki/images/newsletter_custom_template_folder.png) option.
 
 ---
 
