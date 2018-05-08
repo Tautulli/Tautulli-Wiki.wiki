@@ -62,9 +62,10 @@
 ## Newsletters
 
 * [I enabled a library but it's not showing in the Newsletter!](#newsletter-recently-added-library)
-* [Gmail is giving me a "[Message clipped]" message!](#message-clipped)
+* [Gmail is giving me a "Message clipped" message!](#message-clipped)
 * [How do I edit the date format?](#newsletter-date-format)
 * [Images are not showing up in my newsletter emails.](#newsletter-missing-images)
+* [I want to customize the Newsletter.](#newsletter-custom-template)
 
 ## Windows
 
@@ -431,7 +432,7 @@ Tautulli NotificationHandler :: Unable to parse parameter u'foobar' in notificat
 #### <a id="newsletter-recently-added-library">Q:</a> I enabled a library but it's not showing in the Newsletter!
 **A:** Newsletters use Plex's Recently Added list in order to generate the content for the Newsletter, as such if you have unchecked ["Include in dashboard"](https://github.com/Tautulli/Tautulli-Wiki/wiki/images/include_in_dashboard.png) in the libraries Advanced settings *in Plex*, then it won't show in the Newsletter.
 
-#### <a id="message-clipped">Q:</a> Gmail is giving me a "[Message clipped]" message!
+#### <a id="message-clipped">Q:</a> Gmail is giving me a "Message clipped" message!
 **A:** When an email message exceeds a certain size in Gmail it is automatically clipped, requiring you to click a "View entire message" link in order to see the full contents. In order to get the Newsletters to render properly in mail clients they have to be rather complex, leading to this check triggering. Unfortunately there is nothing that can be done about this as reducing the complexity leads to issues with mail clients breaking the rendering of the Newsletter. If you have enabled Self Hosted newsletters a link to view the full message is always the first thing in the message and should be visible no matter what.
 
 #### <a id="newsletter-date-format">Q:</a> How do I edit the date format?
@@ -445,6 +446,18 @@ If you have enabled self hosted newsletters, or are using self-hosted images, en
 If you are using Imgur as your image hosting you will likely run into API limits and some images may be missing. It is recommended to use Cloudinary if you are using an external image hosting service.
 
 If you have checked the above and images in the newsletter are working for some users but not others, we have found that some email clients are buggy and do not display the images in the newsletter. There isn't anything that can be done on Tautulli's part to fix this as it is due to the poor rendering of emails in those clients. Known problematic clients are the default Mail.app on iOS and some Microsoft Outlook versions.
+
+#### <a id="newsletter-custom-template">Q:</a> I want to customize the Newsletter.
+**A:** If you want to change something about how the Newsletters look, such as a custom logo, or changing the text, you need to create a folder containing your templates and point Tautulli at it.
+
+It's recommended to copy the current templates to start off with, you can do that by running the following commands _from the Tautulli directory_, replacing `custom_newsletters` with whatever folder name you choose:
+```sh
+cp -R data/interfaces/newsletters data/interfaces/custom_newsletters
+```
+
+You can then edit the `recently_added.html` and `recently_added_master.html` files to match what you would like the newsletters to look like.
+
+After you have that set up, you need to tell Tautulli to use these new templates. Do this by filling in the **full** path to the folder you created above in the Settings > Notifications & Newsletters > <kbd>Show Advanced</kbd> button > [Custom Newsletter Template Folder](https://github.com/Tautulli/Tautulli-Wiki/wiki/images/newsletter_custom_template_folder.png) option.
 
 ---
 
