@@ -66,6 +66,18 @@ SMTP Password:   Your Gmail password or app password
 TLS:             [✓] checked
 ```
 
+#### Outlook.com
+
+* **Note:** If you use 2-factor authentication, then you will need to generate an app password [here](https://account.live.com/proofs/AppPassword).
+
+```
+SMTP Server:     smtp-mail.outlook.com
+SMTP Port:       587
+SMTP User:       YourEmail@outlook.com
+SMTP Password:   Your Outlook password or app password
+TLS:             [✓] checked
+```
+
 ---
 
 ### <a id="facebook">Facebook</a>
