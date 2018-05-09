@@ -50,7 +50,6 @@
 * [Can I disable notifications for a specific user/library?](#notifications-q3)
 * [Can I disable recently added notifications for TV Shows/Movies?](#notifications-q4)
 * [All my recently added notifications are showing `S00E01`.](#notifications-q5)
-* [I can't seem to setup Gmail notifications. Help?](#notifications-q6)
 * [Why are posters not showing up in my notifications?](#notifications-q7)
 * [How do I set up Imgur for notification posters?](#imgur)
 * [Facebook notifications are telling me "Insufficient permission to post to target on behalf of the viewer".](#notifications-q9)
@@ -60,11 +59,11 @@
 
 ## Newsletters
 
-* [I enabled a library but it's not showing in the Newsletter!](#newsletter-recently-added-library)
+* [I enabled a library but it's not showing in the newsletter!](#newsletter-recently-added-library)
 * [Gmail is giving me a "Message clipped" message!](#message-clipped)
 * [How do I edit the date format?](#newsletter-date-format)
 * [Images are not showing up in my newsletter emails.](#newsletter-missing-images)
-* [I want to customize the Newsletter.](#newsletter-custom-template)
+* [I want to customize the newsletter.](#newsletter-custom-template)
 
 ## Windows
 
@@ -391,17 +390,6 @@ If you instead recreated an entire library, you might find it easier to setup an
 #### <a id="notifications-q5">Q:</a> All my recently added notifications are showing `S00E01`.
 **A:** You probably have "Group notifications for recently added TV Shows or Music" checked in the notification settings. No Season/Episode or Album/Track metadata will be available with this setting enabled.
 
-#### <a id="notifications-q6">Q:</a> I can't seem to setup Gmail notifications. Help?
-**A:** Here are the settings for Gmail. If you don't use 2-factor authentication, you may need to allow less secure apps to access your account. (See Option 2 [here](https://support.google.com/accounts/answer/6010255?hl=en&ref_topic=2401957)).
-
-```
-SMTP Server:     smtp.gmail.com
-SMTP Port:       587
-SMTP User:       MyEmail@gmail.com
-SMTP Password:   Your Gmail password or app password if you use 2-factor authentication (https://security.google.com/settings/security/apppasswords)
-TLS:             checked
-```
-
 #### <a id="notifications-q7">Q:</a> Why are posters not showing up in my notifications?
 **A:** Posters are only available for notification agents which have the "[Include Poster Image](https://github.com/Tautulli/Tautulli-Wiki/wiki/images/include_poster_image.png)" or "[Include Rich Metadata Info](https://github.com/Tautulli/Tautulli-Wiki/wiki/images/include_rich_metadata_info.png)" options in the settings, with the exception of Email. If you are using any of those agents, make sure you have Imgur upload setup (see the next question), and the poster will automatically be included with notification. For Email, make sure you have "[Enable HTML Support](https://github.com/Tautulli/Tautulli-Wiki/wiki/images/enable_html_support.png)" checked in the Email settings, then you may use an HTML image tag to add the poster to body of your notification, for example: `<img src="{poster_url}" height="225" width="150">`
 
@@ -429,7 +417,7 @@ Tautulli NotificationHandler :: Unable to parse parameter u'foobar' in notificat
 
 ### Newsletters
 
-#### <a id="newsletter-recently-added-library">Q:</a> I enabled a library but it's not showing in the Newsletter!
+#### <a id="newsletter-recently-added-library">Q:</a> I enabled a library but it's not showing in the newsletter!
 **A:** Newsletters use Plex's Recently Added list in order to generate the content for the Newsletter, as such if you have unchecked ["Include in dashboard"](https://github.com/Tautulli/Tautulli-Wiki/wiki/images/include_in_dashboard.png) in the libraries Advanced settings *in Plex*, then it won't show in the Newsletter.
 
 #### <a id="message-clipped">Q:</a> Gmail is giving me a "Message clipped" message!
@@ -447,7 +435,7 @@ If you are using Imgur as your image hosting you will likely run into API limits
 
 If you have checked the above and images in the newsletter are working for some users but not others, we have found that some email clients are buggy and do not display the images in the newsletter. There isn't anything that can be done on Tautulli's part to fix this as it is due to the poor rendering of emails in those clients. Known problematic clients are the default Mail.app on iOS and some Microsoft Outlook versions.
 
-#### <a id="newsletter-custom-template">Q:</a> I want to customize the Newsletter.
+#### <a id="newsletter-custom-template">Q:</a> I want to customize the newsletter.
 **A:** If you want to change something about how the Newsletters look, such as a custom logo, or changing the text, you need to create a folder containing your templates and point Tautulli at it.
 
 It's recommended to copy the current template to start off with. Download [recently_added.html](https://github.com/Tautulli/Tautulli/raw/master/data/interfaces/newsletters/recently_added.html) to a folder of your choice. You can then edit the `recently_added.html` file to match what you would like the newsletters to look like.
