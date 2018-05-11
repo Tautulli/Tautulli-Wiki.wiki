@@ -82,6 +82,8 @@ TLS:             [✓] checked
 
 ### <a id="facebook">Facebook</a>
 
+**Note:** Facebook has [redone their app approval process](https://developers.facebook.com/blog/post/2018/05/01/enhanced-developer-app-review-and-graph-api-3.0-now-live/), as such **all** apps _must_ go through the approval process fully before they will work again. To workaround this you can send notifications via email to the groups secret email address from an account that is in the group.
+
 **Note:** As of March 2018, all new Facebook apps require HTTPS for authorization. If Tautulli is not running with HTTPS, the easiest method would be to check "Enable HTTPS" under the Web Interface tab (show advanced). This can be disabled after authorizing with Facebook.
 
 1. Go to [Facebook Developers](https://developers.facebook.com/apps) and click `Add a New App`.
