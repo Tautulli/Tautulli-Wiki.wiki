@@ -77,6 +77,7 @@
 ## OSX
 
 * [When trying to update, the logs say "Agreeing to the Xcode/iOS license requires admin privileges, please re-run as root via sudo."](#osx-q1)
+* [I'm getting a `ValueError: unknown locale: UTF-8` message](#osx-unknown-locale)
 
 ## QNAP
 
@@ -497,6 +498,14 @@ Then refer to [this FAQ](#general-q1) above.
 
 ```
 sudo xcodebuild -license
+```
+
+#### <a id="osx-unknown-locale">Q:</a> I'm getting a `ValueError: unknown locale: UTF-8` message
+**A:** If you are seeing this error when trying to start Tautulli the simple fix is to add these lines to your `~/.bash_profile` file:
+
+```
+export LC_ALL=en_US.UTF-8
+export LANG=en_US.UTF-8
 ```
 
 
