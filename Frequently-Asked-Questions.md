@@ -503,11 +503,15 @@ sudo xcodebuild -license
 #### <a id="osx-unknown-locale">Q:</a> I'm getting a `ValueError: unknown locale: UTF-8` message
 **A:** If you are seeing this error when trying to start Tautulli the simple fix is to add these lines to your `~/.bash_profile` file:
 
-```
+```sh
 export LC_ALL=en_US.UTF-8
 export LANG=en_US.UTF-8
 ```
 
+To make this change active you can either restart Terminal, or run the following:
+```sh
+source ~/.bash_profile
+```
 
 ---
 
