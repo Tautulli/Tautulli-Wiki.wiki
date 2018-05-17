@@ -42,7 +42,7 @@
 
 ### <a id="discord">Discord</a>
 
-1. Click on **Edit Channel** for the channel where you want the notifications to be sent.
+1. Go to Discord, and click on **Edit Channel** for the channel where you want the notifications to be sent.
 1. Go to the **Webhooks** tab and click on **Create Webhook**.
 1. Give your webhook bot a **Name** and **Icon**. This can be changed in the Tautulli settings instead if you wish.
 1. Copy the **Webhook URL** and fill in the Tautulli setting.
