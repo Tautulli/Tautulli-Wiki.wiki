@@ -179,7 +179,7 @@ location /tautulli/ {
 Don't forget to clear your web browser's cache *every* time you update your web server configuration.
 
 #### <a id="general-q11">Q:</a> I need to reinstall Tautulli. Can I keep my history and statistics?
-**A:** Yes, all you need to do is copy your `tautulli.db` database file somewhere safe (make sure Tautulli is shut down when doing this). Then after reinstalling, place the file back inside the Tautulli folder before starting up Tautulli again. This will work on between any OS.
+**A:** Yes, all you need to do is copy your `tautulli.db` database file somewhere safe (make sure Tautulli is shut down when doing this). Then after reinstalling, place the file back inside the Tautulli folder before starting up Tautulli again. This will work between any OS.
 
 #### <a id="general-q12">Q:</a> Help! I accidentally deleted a user/library! How can I add it back?
 **A:** First, you need to find the `user_id` for the user ([here](https://plex.tv/api/users)) or `section_id` for the library (the last number in the URL of the library in Plex Web). (This will also work with the `section_name` or `username` but will be less accurate). Once you have the correct data, visit the corresponding address below:
