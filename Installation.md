@@ -2,7 +2,7 @@
 
 ----
 
-Operating Systems:
+### Operating Systems:
 
 * [Windows](#windows)
 * [Linux](#linux)
@@ -11,16 +11,18 @@ Operating Systems:
 * [macOS](#macos)
 * [Docker](#docker)
 * [Synology](#synology)
-* [QNAP](#qnap)
-* [ReadyNAS](#readynas)
-* [Thecus NAS](#thecus-nas)
-* [ArchLinux](#archlinux)
+* [QNAP](#qnap) (Third party)
+* [ReadyNAS](#readynas) (Third party)
+* [Thecus NAS](#thecus-nas) (Third party)
+* [ArchLinux](#archlinux) (Third party)
 
 ----
 
 ## Windows
 
-Very well done [video installation guide by Byte My Bits](https://youtu.be/G2m5UJqHYRs) for Method 2.
+[Video installation guide by Byte My Bits](https://youtu.be/G2m5UJqHYRs) for Method 2.
+
+* Install the latest version of [Python 2.7](https://www.python.org/downloads/).
 
 * Method 1 (easy):
   * Download Tautulli from GitHub: https://github.com/Tautulli/Tautulli/zipball/master
@@ -196,6 +198,10 @@ Finalize the container by applying the *advanced settings* and then following th
 
 If your container doesn't immediately run, launch it from the Docker window and give it a few dozen seconds to start completely. Your *Tautulli* installation should now be accessible via port 8181 on your DiskStation's local IP address. You can find this under Control Panel -> Network -> Network Interface under `LAN1` or `LAN2`. For example if it shows `192.168.0.5`, then Tautulli can be found at http://192.168.0.5:8181/.
 
+
+---
+
+### The packages below are created and maintained by a third party. For support, please contact the creator.
 
 ## QNAP
 
