@@ -1,4 +1,17 @@
-These steps are presented as guidelines. Your results may vary, depending on operating system, installation path and other settings.
+### These steps are presented as guidelines. Your results may vary, depending on operating system, installation path and other settings.
+
+----
+
+### Operating Systems:
+
+* [Windows](#windows)
+* [Linux (systemd)](#linux-systemd)
+* [Ubuntu (<15.10)](#ubuntu-1510)
+* [FreeBSD](#freebsd)
+* [FreeNAS](#freenas)
+* [macOS](#macos)
+
+----
 
 ## Windows
 
@@ -46,13 +59,26 @@ This will start Tautulli in the background when your computer starts, regardless
 * Once Tautulli has started, the [status should change back to "Ready" and the last run result should say "The operation completed successfully (0x0)"](https://github.com/Tautulli/Tautulli-Wiki/wiki/images/status_is_ready.png).
 * In your Windows Task Manager, there should be a ["pythonw.exe" background process running](https://github.com/Tautulli/Tautulli-Wiki/wiki/images/pythonw_background_process.png).
 
+## macOS
+
+Tested on Mac OS X 10.11.3. Assumes Tautulli is installed to `/Applications/Tautulli`
+
+If you need to specify a version of Python, edit `com.Tautulli.tautulli.plist`
+
+* Make sure Tautulli is shutdown. `Tautulli > Settings > Shutdown`
+* `cp /Applications/Tautulli/init-scripts/init.osx ~/Library/LaunchAgents/com.Tautulli.tautulli.plist`
+* To start Tautulli run `launchctl load ~/Library/LaunchAgents/com.Tautulli.tautulli.plist`
+* To stop Tautulli run `launchctl unload ~/Library/LaunchAgents/com.Tautulli.tautulli.plist`
+
 
 ## Linux (systemd)
+
 Use the following service script for CentOS, Fedora, openSUSE, Ubuntu, etc. that uses systemd. The instructions are in the script file.
 * https://github.com/Tautulli/Tautulli/blob/master/init-scripts/init.systemd
 
 
 ## Ubuntu (<15.10)
+
 This installation assumes Tautulli is installed to `/opt/Tautulli`. Make sure all paths are correct and accessible. A common mistake is that a daemon user has no read and/or write permissions.
 
 For other versions of Ubuntu:
@@ -69,18 +95,8 @@ For other versions of Ubuntu:
 * `sudo service tautulli [start | stop | reload | restart]`
 
 
-## Mac OS X
-Tested on Mac OS X 10.11.3. Assumes Tautulli is installed to `/Applications/Tautulli`
-
-If you need to specify a version of Python, edit `com.Tautulli.tautulli.plist`
-
-* Make sure Tautulli is shutdown. `Tautulli > Settings > Shutdown`
-* `cp /Applications/Tautulli/init-scripts/init.osx ~/Library/LaunchAgents/com.Tautulli.tautulli.plist`
-* To start Tautulli run `launchctl load ~/Library/LaunchAgents/com.Tautulli.tautulli.plist`
-* To stop Tautulli run `launchctl unload ~/Library/LaunchAgents/com.Tautulli.tautulli.plist`
-
-
 ## FreeBSD
+
 This assumes Tautulli is installed to `/usr/local/share/Tautulli` as per installation instructions, and user is `tautulli`. You can make your own user using: `sudo adduser`
 
 * Make sure Tautulli is shutdown. `Tautulli > Settings > Shutdown`
@@ -96,6 +112,7 @@ Optional:
 
 
 ## FreeNAS
+
 Instructions by [Supa on the FreeNAS forums](https://forums.freenas.org/index.php?threads/how-to-install-plexpy-in-a-freenas-9-3-jail.38589/#post-234202).
 
 This assumes Tautulli is installed to `/usr/local/share/Tautulli` as per installation instructions, and user is `root`.
