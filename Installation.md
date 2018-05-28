@@ -45,9 +45,31 @@
   * When it's finished a Git Gui windows will appear, just close this Window.
   * Browse to where you cloned the Tautulli repository and double click `Tautulli.py`.
 
-To run as a daemon on Windows refer to [Install as a daemon](Install-as-a-daemon#windows).
+* To start Tautulli on startup, refer to [Install as a daemon](Install-as-a-daemon#windows).
+
+
+## macOS
+
+Tautulli will be installed to `/Applications/Tautulli`
+
+* Method 1 (easy):
+  * Download Tautulli from GitHub: https://github.com/Tautulli/Tautulli/zipball/master
+  * Extract the zip to `/Applications/Tautulli`. Make sure you extract the files directly in the root.
+  * Open a terminal
+  * Type: `cd /Applications/Tautulli`
+* Method 2 (preferred):
+  * Open a terminal
+  * Install Git. This can be done via `xcode-select --install`
+  * Type: `cd /Applications/`
+  * Type: `git clone https://github.com/Tautulli/Tautulli.git`
+  * Type: `cd Tautulli`
+* Type: `python Tautulli.py`
+* Tautulli will be loaded in your browser or listening on http://localhost:8181.
+* To start Tautulli on startup, refer to [Install as a daemon](Install-as-a-daemon#macos)
+
 
 ## Linux
+
 Tautulli will be installed to `/opt/Tautulli`.
 
 * Open a terminal
@@ -63,6 +85,7 @@ Tautulli will be installed to `/opt/Tautulli`.
 
 
 ## FreeBSD
+
 Tautulli will be installed to `/usr/local/share/Tautulli`.
 
 * Open a terminal
@@ -83,6 +106,7 @@ Tautulli will be installed to `/usr/local/share/Tautulli`.
 
 
 ## FreeNAS
+
 Instructions by [Supa on the FreeNAS forums](https://forums.freenas.org/index.php?threads/how-to-install-plexpy-in-a-freenas-9-3-jail.38589/#post-234202).
 
 Tautulli will be installed to `/usr/local/share/Tautulli`.
@@ -101,25 +125,6 @@ Tautulli will be installed to `/usr/local/share/Tautulli`.
 * Type: `python2 Tautulli.py`
 * Tautulli will be loaded in your browser or listening on http://localhost:8181 (http://[JAIL-IP]:8181)
 * To start Tautulli on startup, refer to [Install as a daemon](Install-as-a-daemon#freenas)
-
-
-## macOS
-Tautulli will be installed to `/Applications/Tautulli`
-
-* Method 1 (easy):
-  * Download Tautulli from GitHub: https://github.com/Tautulli/Tautulli/zipball/master
-  * Extract the zip to `/Applications/Tautulli`. Make sure you extract the files directly in the root.
-  * Open a terminal
-  * Type: `cd /Applications/Tautulli`
-* Method 2 (preferred):
-  * Open a terminal
-  * Install Git. This can be done via `xcode-select --install`
-  * Type: `cd /Applications/`
-  * Type: `git clone https://github.com/Tautulli/Tautulli.git`
-  * Type: `cd Tautulli`
-* Type: `python Tautulli.py`
-* Tautulli will be loaded in your browser or listening on http://localhost:8181.
-* To start Tautulli on startup, refer to [Install as a daemon](Install-as-a-daemon#mac-os-x)
 
 
 ## Docker
@@ -202,6 +207,11 @@ If your container doesn't immediately run, launch it from the Docker window and 
 ---
 
 ### The packages below are created and maintained by a third party. For support, please contact the creator.
+
+## Western Digital
+
+You can install Tautulli on ReadyNAS devices using the [WD package by Tfl](https://community.wd.com/t/package-tautulli-plexpy-adds-monitoring-analytics-and-notifications-for-your-plex-server/217773).
+
 
 ## QNAP
 
