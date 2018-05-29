@@ -42,6 +42,7 @@
 * [Why does the bandwidth show as higher than the quality?](#history-q12)
 * [Why don't Live TV or Channels show in history?](#history-q13)
 * [I moved media in Plex, now it's showing twice in Tautulli!](#move-media)
+* [I'm seeing the same artist twice on the homepage!](#homepage-duplicate-artist)
 
 ## Notifications
 
@@ -371,6 +372,9 @@ _Okay, so how do I fix it?_
 This depends on how many items in your history you need to update to their new `ratingKey`. If you've just moved a single movie, or re-added a TV show then the simplest method is to search Tautulli's history for the old item (either the movie, or an episode from the show). Once you've found the item, open up the `/info` page for it and hit the <kbd>Fix Metadata</kbd> button. This will bring up a screen allowing you to search your Plex library for where the item is currently. Once you find it's new location and tell Tautulli about it, it will update all history items to the new `ratingKey`. For TV shows it will update _all_ episodes, so you just need to fix one.
 
 If you instead recreated an entire library, you might find it easier to setup and use the [update_all_metadata.py](https://gist.github.com/JonnyWong16/f554f407832076919dc6864a78432db2) script, which will automate the above task for everything in your library. Note that you will likely need to manually fix some items using the above method after running this, it will print warnings about the items it was unable to match automatically.
+
+#### <a id="homepage-duplicate-artist">Q:</a> I'm seeing the same artist twice on the homepage!
+**A:** This is happening because the lists on the homepage display the _Track_ Artist, but uses the _Album_ Artist for grouping. Plex doesn't provide a linking between track artists and the "real" artist for Tautulli to follow to merge these entries. This means that if you have an artist individually in your library, _and_ they show up in an album of various artists, they will show twice if both are played.
 
 ---
 
