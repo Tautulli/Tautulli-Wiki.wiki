@@ -43,6 +43,7 @@
 * [Why don't Live TV or Channels show in history?](#history-q13)
 * [I moved media in Plex, now it's showing twice in Tautulli!](#move-media)
 * [I'm seeing the same artist twice on the homepage!](#homepage-duplicate-artist)
+* [Why are items showing up as 127.0.0.1 for the IP address?](#plex-relay)
 
 ## Notifications
 
@@ -375,6 +376,11 @@ If you instead recreated an entire library, you might find it easier to setup an
 
 #### <a id="homepage-duplicate-artist">Q:</a> I'm seeing the same artist twice on the homepage!
 **A:** This is happening because the lists on the homepage display the _Track_ Artist, but uses the _Album_ Artist for grouping. Plex doesn't provide a linking between track artists and the "real" artist for Tautulli to follow to merge these entries. This means that if you have an artist individually in your library, _and_ they show up in an album of various artists, they will show twice if both are played.
+
+#### <a id="plex-relay">Q:</a> Why are items showing up as 127.0.0.1 for the IP address?
+**A:** If a user is unable to get a direct connection to your Plex server for whatever reason, Plex has a component called "Plex Relay" that will relay their traffic through Plex's servers, allowing them to still connect to your server. Unfortunately since they are not connecting directly, the "address" they are connecting from is the local (`127.0.0.1`) connection of the Plex Relay service.
+
+For more information on this, and several potential solutions to fixing the connection issues and enabling direct access to your server, please refer to the [Accessing a Server through Relay](https://support.plex.tv/articles/216766168-accessing-a-server-through-relay/) support article from Plex.
 
 ---
 
