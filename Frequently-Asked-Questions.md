@@ -41,7 +41,7 @@
 * [I am seeing history entries with very long duration times.](#history-q11)
 * [Why does the bandwidth show as higher than the quality?](#history-q12)
 * [Why don't Live TV or Channels show in history?](#history-q13)
-* [I moved media in Plex, now it's showing twice in Tautulli!](#move-media)
+* [I moved media in Plex, now Tautulli is linking to the wrong item/showing up twice!](#move-media)
 * [I'm seeing the same artist twice on the homepage!](#homepage-duplicate-artist)
 * [Why are items showing up as 127.0.0.1 for the IP address?](#plex-relay)
 
@@ -365,7 +365,7 @@ The only solution at the moment is to manually delete those history entries from
 #### <a id="history-q13">Q:</a> Why don't Live TV or Channels show in history?
 **A:** The data returned from Plex for these type of items doesn't contain enough information to save a history entry for them. They are shown in the current activity but can't be saved in the database.
 
-#### <a id="move-media">Q:</a> I moved media in Plex, now it's showing twice in Tautulli!
+#### <a id="move-media">Q:</a> I moved media in Plex, now Tautulli is linking to the wrong item/showing up twice!
 **A:** When you remove something from Plex and then later re-add it, including when you move it between libraries or recreate an entire library it can start showing up multiple times in Tautulli. This is because Tautulli bases it's history recording on the `ratingKey` provided by Plex, a unique identifier for each item in the library. When you recreate items Plex generates a new `ratingKey` for the new item... but Tautulli is still referencing the old `ratingKey` for the history it has recorded!
 
 _Okay, so how do I fix it?_
