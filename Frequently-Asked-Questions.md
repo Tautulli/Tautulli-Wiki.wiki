@@ -250,7 +250,7 @@ If restoring a backup won't work for you, then your other alternative is to atte
 2. Open your database with [DB Browser for SQLite](http://sqlitebrowser.org/).
 3. Go to the "Execute SQL" tab and run `pragma integrity_check;` ([screenshot](https://github.com/Tautulli/Tautulli-Wiki/wiki/images/pragma_integrity_check.png)). If it does not say "ok" then you need to repair your database.
 4. Go to "File > Export > Database to SQL file..."
-5. Check the box that says "Multiple rows (VALUES) per INSERT statement ([screenshot](https://github.com/Tautulli/Tautulli-Wiki/wiki/images/multiple_rows_per_insert.png)).
+5. Check the box that says "Multiple rows (VALUES) per INSERT statement" ([screenshot](https://github.com/Tautulli/Tautulli-Wiki/wiki/images/multiple_rows_per_insert.png)).
 6. Click "OK" and save the `.sql` file on your computer.
 7. Go to "File > Close Database".
 8. Go to "File > Import > Database from SQL file..."
