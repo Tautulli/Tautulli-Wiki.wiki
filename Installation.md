@@ -28,8 +28,7 @@
   * Download Tautulli from GitHub: https://github.com/Tautulli/Tautulli/zipball/master
   * Extract the ZIP file.
   * Double click `Tautulli.py`.
-  * Tautulli will be loaded in your browser or listening @ http://localhost:8181.
-  * Create a shortcut to `Tautulli.py` and copy that to your startup folder (`C:\Documents and Settings\<Username>\Start Menu\Programs\Startup` or `C:\Users\<Username>\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup`) to startup Tautulli when Windows starts.
+  * Tautulli will be loaded in your browser or listening on http://localhost:8181.
 
 * Method 2 (preferred):
   > **NOTE**: This will install extra shell extensions and make adjustments to your path environment.
@@ -44,6 +43,7 @@
   * Click "Clone".
   * When it's finished a Git Gui windows will appear, just close this Window.
   * Browse to where you cloned the Tautulli repository and double click `Tautulli.py`.
+  * Tautulli will be loaded in your browser or listening on http://localhost:8181.
 
 * To start Tautulli on startup, refer to [Install as a daemon](Install-as-a-daemon#windows).
 
