@@ -26,6 +26,7 @@
 * [I'm seeing an "Unable to connect to remote host because of a SSL error." message when trying to update.](#ssl-update)
 * [I've got a great feature request for Tautulli, where do I share it?](#feature-requests)
 * [Does Tautulli have to be installed on the same machine as my Plex Server?](#install-same-machine-plex)
+* [Recently added items are not showing up on the homepage.](#recently-added-homepage)
 
 ## Activity and History Logging
 
@@ -300,6 +301,9 @@ If after performing all of the above steps have not solved your issue please joi
 
 #### <a id="install-same-machine-plex">Q:</a> Does Tautulli have to be installed on the same machine as my Plex Server?
 **A:** No, Tautulli can be installed anywhere as long as it has network access to the Plex server whether that be on a local network or even a remote network.
+
+#### <a id="recently-added-homepage">Q:</a> Recently added items are not showing up on the homepage.
+**A:** The recently added section on the homepage is pulled directly from your Plex dashboard. The [Edit Library > Advanced > Include in dashboard](https://i.imgur.com/wiyT30F.png) setting must be enabled for the libraries on your Plex server.
 
 ---
 
