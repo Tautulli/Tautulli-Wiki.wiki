@@ -27,6 +27,7 @@
 * [I've got a great feature request for Tautulli, where do I share it?](#feature-requests)
 * [Does Tautulli have to be installed on the same machine as my Plex Server?](#install-same-machine-plex)
 * [Recently added items are not showing up on the homepage.](#recently-added-homepage)
+* [My users list is not updating and I am seeing "Status code 404" in the logs.](#users-list-no-updating)
 
 ## Activity and History Logging
 
@@ -304,6 +305,9 @@ If after performing all of the above steps have not solved your issue please joi
 
 #### <a id="recently-added-homepage">Q:</a> Recently added items are not showing up on the homepage.
 **A:** The recently added section on the homepage is pulled directly from your Plex dashboard. The [Edit Library > Advanced > Include in dashboard](https://i.imgur.com/wiyT30F.png) setting must be enabled for the libraries on your Plex server.
+
+#### <a id="users-list-no-updating">Q:</a> My users list is not updating and I am seeing "Status code 404" in the logs.
+**A:** Your Plex Server Identifier in the Tautulli settings is mismatched with your Plex server. Please verify your server in the settings and make sure the identifier matches with the one shown by visiting `http://SERVER-IP:32400/identity`.
 
 ---
 
