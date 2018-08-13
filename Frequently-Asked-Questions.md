@@ -326,6 +326,8 @@ If after performing all of the above steps have not solved your issue please joi
 
 If you have satisfied all the above requirements, but nothing is still being logged, then the sessions might be stuck inside the database. Go to Settings > General > <kbd>Show Advanced</kbd> button at the top > Flush Temporary Sessions > Flush to flush the database, and history logging should be working again.
 
+_Note:_ If you are experiencing errors in the log, such as the [`DatabaseError: database disk image is malformed`](https://github.com/Tautulli/Tautulli-Wiki/wiki/Frequently-Asked-Questions#general-q18) error, you should fix those first _before_ attempting to flush sessions above.
+
 #### <a id="history-q4">Q:</a> Do I need to keep Tautulli running to record history?
 **A:** Yes. Tautulli cannot "see" your Plex activity if it isn't running, or retroactively import old history.
 
