@@ -45,3 +45,4 @@ being generated from:
 * "Synced Items" on the Synced Items page
 * "PLEX MEDIA SERVER" under Settings -> Plex Media Server
 * The [last breadcrumb](https://i.imgur.com/rkxFUxm.png) on any media info page
+* "RECENTLY ADDED" on the home page
