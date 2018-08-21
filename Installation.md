@@ -22,7 +22,7 @@
 
 [Video installation guide by Byte My Bits](https://youtu.be/G2m5UJqHYRs) for Method 2.
 
-* Install the latest version of [Python 2.7](https://www.python.org/downloads/).
+* Install the latest version of [Python 2.7.15](https://www.python.org/downloads/release/python-2715/).
 
 * Method 1 (easy):
   * Download Tautulli from GitHub: https://github.com/Tautulli/Tautulli/zipball/master
