@@ -1,4 +1,4 @@
-### This guide assume you have [Python 2.7](https://www.python.org/downloads/) installed already. Python 3.x is not supported.
+### This guide assume you have [Python 2.7](https://www.python.org/downloads/release/python-2715/) installed already. Python 3.x is not supported.
 
 ----
 
