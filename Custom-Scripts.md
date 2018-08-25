@@ -1,9 +1,37 @@
 ### How to Use Custom Scripts
 
-1. Set a "Script Folder" at Settings > Notification Agents > Scripts > Gear Icon. Place any script files in this directory with appropriate permissions (executable and accessible to the Tautulli user).
-2. Select the scripts for the actions where you want the script to be triggered (e.g. Playback Start, Playback Stop).
-3. Make sure the corresponding action triggers are also enabled under Settings > Notification Agents > Scripts > Bell Icon.
-4. Under Settings > Notifications > Scripts, set the arguments that should be passed to the script (e.g. `-si {session_id} -u {user}`)
+1. Go to Settings > Notification Agents > Add new notification agent > Script. 
+	<p>
+  	<img width="150" src="https://i.imgur.com/Z0LdmwF.png">
+	</p>
+	<p>
+  	<img width="200" src="https://i.imgur.com/iHj7kBN.png">
+ 	</p>
+	<img width="200" src="https://i.imgur.com/4eK8P8I.png">
+	</p>
+	<p>
+  	<img width="340" src="https://i.imgur.com/nHka1EM.png">
+	</p>
+	<p>
+
+1. Set a "Script Folder" and a "Script File"
+
+ 	<img width="520" src="https://i.imgur.com/pKPObA8.png">
+  
+1. Select the triggers that will be used to run the script. (e.g. Playback Start, Playback Stop).
+
+ 	<img width="520" src="https://i.imgur.com/JSqYyjX.png">
+  
+1. If you want to limit when the script runs, add [custom conditions](https://github.com/Tautulli/Tautulli-Wiki/wiki/Custom-Notification-Conditions) to the agent. 
+
+ 	<img width="520" src="https://i.imgur.com/rXwP3ot.png">
+
+1. Set the arguments that should be passed to the script
+
+  	<img width="520" src="https://i.imgur.com/OkBKMR3.png">
+
+1. Save. Voila, all done!
+
 
 ### List of User Created Scripts
 
