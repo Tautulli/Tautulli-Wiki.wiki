@@ -77,7 +77,8 @@ Tautulli will be installed to `/opt/Tautulli`.
   * Ubuntu/Debian: `sudo apt-get install git-core`
   * Fedora: `sudo yum install git`
 * Install prerequisites:
-  * `sudo apt-get install python python-setuptools tzdata`
+  * Ubuntu/Debian: `sudo apt-get install python python-setuptools tzdata`
+  * Fedora: `sudo yum install python python2-setuptools`
 * Type: `cd /opt`
 * Type: `sudo git clone https://github.com/Tautulli/Tautulli.git`
 * Optional:
@@ -128,7 +129,7 @@ Tautulli will be installed to `/usr/local/share/Tautulli`.
     * Allow only a certain user to run: `chown -R user:group Tautulli`
 * Type: `cd Tautulli`
 * Type: `python2 Tautulli.py`
-* Tautulli will be loaded in your browser or listening on http://localhost:8181 (http://[JAIL-IP]:8181)
+* Tautulli will be loaded in your browser or listening on http://localhost:8181. You should be able to access this from your computer by going to `http://[JAIL-IP]:8181`. You can find the jail's IP address using `ifconfig`.
 * To run Tautulli on startup, refer to [Install as a daemon](Install-as-a-daemon#freenas)
 
 
