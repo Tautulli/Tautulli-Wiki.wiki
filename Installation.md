@@ -76,8 +76,13 @@ Tautulli will be installed to `/opt/Tautulli`.
 * Install Git
   * Ubuntu/Debian: `sudo apt-get install git-core`
   * Fedora: `sudo yum install git`
+* Install prerequisites:
+  * `sudo apt-get install python python-setuptools tzdata`
 * Type: `cd /opt`
 * Type: `sudo git clone https://github.com/Tautulli/Tautulli.git`
+* Optional:
+  * `sudo adduser --system --no-create-home tautulli`
+  * `sudo chown tautulli:nogroup -R /opt/Tautulli`
 * Type: `cd Tautulli`
 * Type: `python Tautulli.py`
 * Tautulli will be loaded in your browser or listening on http://localhost:8181
@@ -89,7 +94,7 @@ Tautulli will be installed to `/opt/Tautulli`.
 Tautulli will be installed to `/usr/local/share/Tautulli`.
 
 * Open a terminal
-* Install pre-requisites:
+* Install prerequisites:
 `sudo pkg install python2 py27-sqlite3 py27-openssl py27-pycryptodome security/ca_root_nss git`
 * Type: `cd /usr/local/share/`
 * Type: `sudo git clone https://github.com/Tautulli/Tautulli.git`
@@ -113,7 +118,7 @@ Tautulli will be installed to `/usr/local/share/Tautulli`.
 
 * Create a new jail for Tautulli (you can also install it within the PMS jail if you wish)
 * Open the jail shell.
-* Install pre-requisites:
+* Install prerequisites:
 `pkg install python2 py27-sqlite3 py27-openssl py27-pycryptodome security/ca_root_nss git`
 * Type: `cd /usr/local/share/`
 * Type: `git clone https://github.com/Tautulli/Tautulli.git`
