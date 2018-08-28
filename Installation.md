@@ -129,7 +129,7 @@ Tautulli will be installed to `/usr/local/share/Tautulli`.
     * Allow only a certain user to run: `chown -R user:group Tautulli`
 * Type: `cd Tautulli`
 * Type: `python2 Tautulli.py`
-* Tautulli will be loaded in your browser or listening on http://localhost:8181. You should be able to access this from your computer by going to `http://[JAIL-IP]:8181`. You can find the jail's IP address using `ifconfig`.
+* You should be able to access Tautulli from your computer by going to `http://[JAIL-IP]:8181`. You can find the jail's IP address using `ifconfig`.
 * To run Tautulli on startup, refer to [Install as a daemon](Install-as-a-daemon#freenas)
 
 
