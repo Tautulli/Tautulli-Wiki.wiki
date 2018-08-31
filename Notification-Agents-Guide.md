@@ -82,6 +82,11 @@ TLS:             [✓] checked
 
 ### <a id="facebook">Facebook</a>
 
+Facebook has blocked all known _official_ methods of posting to a group programmatically. You can use [this script](https://gist.github.com/spuniun/56624e1464c621c91e52f88e03321582) by [@spuniun](https://github.com/spuniun) to work around it though. See the [Custom Scripts](Custom-Scripts) page for help setting it up.
+
+<details>
+<summary>Old, non-working instructions</summary>
+
 **Note:** Facebook has [redone their app approval process](https://developers.facebook.com/blog/post/2018/05/01/enhanced-developer-app-review-and-graph-api-3.0-now-live/), as such **all** apps _must_ go through the approval process fully before they will work again. To workaround this you can send notifications via email to the groups secret email address from an account that is in the group.
 
 **Note:** As of March 2018, all new Facebook apps require HTTPS for authorization. If Tautulli is not running with HTTPS, the easiest method would be to check "Enable HTTPS" under the Web Interface tab (show advanced). This can be disabled after authorizing with Facebook.
@@ -95,6 +100,7 @@ TLS:             [✓] checked
 1. Click the `Request Authorization` button in Tautulli to allow it to access your Facebook account. Make sure the app visibility is set to `Public` or `Friends` (`Only Me` will not work).
 1. Copy the **Access Token** and fill in the Tautulli setting if it is not filled in automatically.
 1. Get your **Group ID** from the URL of your group page (e.g. `https://www.facebook.com/groups/<GROUP_ID>`) and fill in the Tautulli setting. If you have customized the URL and no longer have easy access to the Group ID, see [this answer](https://stackoverflow.com/questions/8957340/how-do-i-find-my-facebook-group-id) for how to obtain it. _Note:_ You should _only_ put the ID in the setting for Tautulli, not the full URL.
+</details>
 
 ---
 
