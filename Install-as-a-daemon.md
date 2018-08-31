@@ -73,7 +73,7 @@ If you need to specify a version of Python, edit `com.Tautulli.tautulli.plist`
 
 ## Linux (systemd)
 
-Use the following service script for CentOS, Fedora, openSUSE, Ubuntu, etc. that uses systemd. The instructions are in the script file.
+Use the following service script for CentOS, Fedora, Debian, Ubuntu, etc. that uses systemd. The instructions are in the script file.
 * https://github.com/Tautulli/Tautulli/blob/master/init-scripts/init.systemd
 
 
