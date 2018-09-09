@@ -108,7 +108,7 @@ Facebook has blocked all known _official_ methods of posting to a group programm
 
 1. Go to [GroupMe Developers](https://dev.groupme.com) and click **Access Token** at the top. Copy the token and fill in the Tautulli setting.
 1. Go to the **Bots** tab at the top and click **Create Bot**.
-1. Select the group chat where you want the notifications to be sent, give your bot a **Name** and **Avatar**, and click `Submit`.
+1. Select the group chat where you want the notifications to be sent, give your bot a **Name** and **Avatar**, and click `Submit`. All other fields can be left at their default values.
 1. Copy the **Bot ID** and fill in the Tautulli setting.
 
 ---
