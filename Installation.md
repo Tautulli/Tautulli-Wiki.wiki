@@ -82,7 +82,8 @@ Tautulli will be installed to `/opt/Tautulli`.
 * Type: `cd /opt`
 * Type: `sudo git clone https://github.com/Tautulli/Tautulli.git`
 * Optional:
-  * `sudo adduser --system --no-create-home tautulli`
+  * Ubuntu/Debian: `sudo adduser --system --no-create-home tautulli --ingroup tautulli`
+  * CentOS/Fedora: `sudo adduser --system --no-create-home tautulli`
   * `sudo chown tautulli:tautulli -R /opt/Tautulli`
 * Type: `cd Tautulli`
 * Type: `python Tautulli.py`
