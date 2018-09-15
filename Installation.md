@@ -83,7 +83,7 @@ Tautulli will be installed to `/opt/Tautulli`.
 * Type: `sudo git clone https://github.com/Tautulli/Tautulli.git`
 * Optional:
   * `sudo adduser --system --no-create-home tautulli`
-  * `sudo chown tautulli:nogroup -R /opt/Tautulli`
+  * `sudo chown tautulli:tautulli -R /opt/Tautulli`
 * Type: `cd Tautulli`
 * Type: `python Tautulli.py`
 * Tautulli will be loaded in your browser or listening on http://localhost:8181
