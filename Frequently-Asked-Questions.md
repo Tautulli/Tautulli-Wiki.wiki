@@ -244,9 +244,10 @@ The easiest way to fix this is to just restore an older version of the database 
 2. Move or rename the current `tautulli.db`.
 3. Copy the latest `backups/tautulli.backup-YYYYMMDDHHMMSS.sched.db` file to the main folder as `tautulli.db`.
 4. Start Tautulli back up.
-##### The Hard Way
 
-If restoring a backup won't work for you, then your other alternative is to attempt to repair the database that you currently have. If you are using Windows or Mac OS, then you can try the steps below. Alternatively, you can try using the [SQLite command line instructions here](http://froebe.net/blog/2015/05/27/error-sqlite-database-is-malformed-solved/).
+##### The Long Way
+
+If restoring a backup won't work for you, or you want to retain as much history from your current database as possible, then the other alternative is to attempt to repair the database that you currently have. If you are using Windows or Mac OS, then you can try the steps below. Alternatively, you can try using the [SQLite command line instructions here](http://froebe.net/blog/2015/05/27/error-sqlite-database-is-malformed-solved/).
 
 1. Backup your Tautulli database (`tautulli.db`) by making a copy and saving it somewhere safe.
 2. Open your database with [DB Browser for SQLite](http://sqlitebrowser.org/).
