@@ -456,7 +456,7 @@ If you have enabled self hosted newsletters, or are using self-hosted images, en
 
 If you are using Imgur as your image hosting you will likely run into API limits and some images may be missing. It is recommended to use Cloudinary if you are using an external image hosting service.
 
-If you have checked the above and images in the newsletter are working for some users but not others, we have found that some email clients are buggy and do not display the images in the newsletter. There isn't anything that can be done on Tautulli's part to fix this as it is due to the poor rendering of emails in those clients. Known problematic clients are the default Mail.app on iOS and some Microsoft Outlook versions.
+If you have checked the above and images in the newsletter are working for some users but not others, we have found that some email clients are buggy and do not display the images in the newsletter. Tautulli doesn't support clients that exhibit these issues, if you are interested in supporting these clients please use the [Custom Template](#newsletter-custom-template) functionality. Known problematic clients are the default Mail.app on iOS and some Microsoft Outlook versions.
 
 #### <a id="newsletter-custom-template">Q:</a> I want to customize the newsletter.
 **A:** If you want to change something about how the Newsletters look, such as a custom logo, or changing the text, you need to create a folder containing your templates and point Tautulli at it.
