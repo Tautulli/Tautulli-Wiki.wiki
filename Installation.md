@@ -29,7 +29,7 @@
   * Extract the ZIP file.
   * Double click `Tautulli.py`.
   * Tautulli will be loaded in your browser or listening on http://localhost:8181.
-  * To run Tautulli on startup without the console window, refer to [Install as a daemon](Install-as-a-daemon#windows).
+  * To run Tautulli in the background on startup without the console window, refer to [Install as a daemon](Install-as-a-daemon#windows).
 
 * Method 2 (preferred):
   > **NOTE**: This will install extra shell extensions and make adjustments to your path environment.
@@ -45,7 +45,7 @@
   * When it's finished a Git Gui windows will appear, just close this Window.
   * Browse to where you cloned the Tautulli repository and double click `Tautulli.py`.
   * Tautulli will be loaded in your browser or listening on http://localhost:8181.
-  * To run Tautulli on startup without the console window, refer to [Install as a daemon](Install-as-a-daemon#windows).
+  * To run Tautulli in the background on startup without the console window, refer to [Install as a daemon](Install-as-a-daemon#windows).
 
 
 ## macOS
@@ -65,7 +65,7 @@ Tautulli will be installed to `/Applications/Tautulli`
   * Type: `cd Tautulli`
 * Type: `python Tautulli.py`
 * Tautulli will be loaded in your browser or listening on http://localhost:8181.
-* To run Tautulli on startup, refer to [Install as a daemon](Install-as-a-daemon#macos)
+* To run Tautulli in the background on startup, refer to [Install as a daemon](Install-as-a-daemon#macos)
 
 
 ## Linux
@@ -88,7 +88,7 @@ Tautulli will be installed to `/opt/Tautulli`.
 * Type: `cd Tautulli`
 * Type: `python Tautulli.py`
 * Tautulli will be loaded in your browser or listening on http://localhost:8181
-* To run Tautulli on startup, refer to [Install as a daemon](Install-as-a-daemon#linux-systemd)
+* To run Tautulli in the background on startup, refer to [Install as a daemon](Install-as-a-daemon#linux-systemd)
 
 
 ## FreeBSD
@@ -109,7 +109,7 @@ Tautulli will be installed to `/usr/local/share/Tautulli`.
 * Type: `cd Tautulli`
 * Type: `python2 Tautulli.py`
 * Tautulli will be loaded in your browser or listening on http://localhost:8181
-* To run Tautulli on startup, refer to [Install as a daemon](Install-as-a-daemon#freebsd)
+* To run Tautulli in the background on startup, refer to [Install as a daemon](Install-as-a-daemon#freebsd)
 
 
 ## FreeNAS
@@ -131,7 +131,7 @@ Tautulli will be installed to `/usr/local/share/Tautulli`.
 * Type: `cd Tautulli`
 * Type: `python2 Tautulli.py`
 * You should be able to access Tautulli from your computer by going to `http://[JAIL-IP]:8181`. You can find the jail's IP address using `ifconfig`.
-* To run Tautulli on startup, refer to [Install as a daemon](Install-as-a-daemon#freenas)
+* To run Tautulli in the background on startup, refer to [Install as a daemon](Install-as-a-daemon#freenas)
 
 
 ## Docker
