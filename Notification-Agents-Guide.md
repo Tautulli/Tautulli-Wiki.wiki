@@ -277,7 +277,7 @@ Alternatively, you can use [Buffer](https://buffer.com/) to post into a facebook
 
 ### <a id="webhook">Webhook</a>
 
-1. Find the **Webhook URL** for the service you are going to be using. Some examples:
+1. Find the **Webhook URL** for the service you are going to be using and fill in the Tautulli setting. Some examples:
     * Discord: [Intro to Webhooks](https://support.discordapp.com/hc/en-us/articles/228383668-Intro-to-Webhooks)
     * Slack: [Incoming Webhooks](https://api.slack.com/incoming-webhooks)
 1. Pick the appropriate HTTP request method for your **Webhook Method**. Generally you want to select `POST` here.
@@ -289,7 +289,7 @@ Alternatively, you can use [Buffer](https://buffer.com/) to post into a facebook
 
 1. Go to Zapier and [`Make a Zap`](https://zapier.com/app/editor).
 1. Choose a Trigger App as "Webhooks by Zapier", and Select Webhooks by Zapier Trigger as "Catch Hook".
-1. Skip ahead to Test this Setup, copy the Zapier Webhook URL and fill in the Tautulli setting.
+1. Skip ahead to Test this Setup, copy the **Zapier Webhook URL** and fill in the Tautulli setting.
 1. Click the `Send Test Data` button in Tautulli, then click `Ok, I did this` in Zapier.
 1. Choose an Action App as whichever service you want, and follow the instructions to connect the server.
 1. Set Up Template using the values `Body`, `Subject`, `Action`, `Provider Name`, `Provider Link`, `Plex URL`, and `Poster URL`. These values will all be filled in by Tatutulli.
