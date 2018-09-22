@@ -63,7 +63,7 @@ Tautulli will be installed to `/Applications/Tautulli`
   * Type: `cd /Applications/`
   * Type: `git clone https://github.com/Tautulli/Tautulli.git`
   * Type: `cd Tautulli`
-* Type: `python Tautulli.py`
+* Type: `python Tautulli.py` to start Tautulli
 * Tautulli will be loaded in your browser or listening on http://localhost:8181.
 * To run Tautulli in the background on startup, refer to [Install as a daemon](Install-as-a-daemon#macos)
 
@@ -86,7 +86,7 @@ Tautulli will be installed to `/opt/Tautulli`.
   * CentOS/Fedora: `sudo adduser --system --no-create-home tautulli`
   * `sudo chown tautulli:tautulli -R /opt/Tautulli`
 * Type: `cd Tautulli`
-* Type: `python Tautulli.py`
+* Type: `python Tautulli.py` to start Tautulli
 * Tautulli will be loaded in your browser or listening on http://localhost:8181
 * To run Tautulli in the background on startup, refer to [Install as a daemon](Install-as-a-daemon#linux-systemd)
 
@@ -107,7 +107,7 @@ Tautulli will be installed to `/usr/local/share/Tautulli`.
     _OR_
     * If using the pkg version of plexmediaserver use: `sudo chown -R plex:plex Tautulli`
 * Type: `cd Tautulli`
-* Type: `python2 Tautulli.py`
+* Type: `python2 Tautulli.py` to start Tautulli
 * Tautulli will be loaded in your browser or listening on http://localhost:8181
 * To run Tautulli in the background on startup, refer to [Install as a daemon](Install-as-a-daemon#freebsd)
 
@@ -129,7 +129,7 @@ Tautulli will be installed to `/usr/local/share/Tautulli`.
     _OR_
     * Allow only a certain user to run: `chown -R user:group Tautulli`
 * Type: `cd Tautulli`
-* Type: `python2 Tautulli.py`
+* Type: `python2 Tautulli.py` to start Tautulli
 * You should be able to access Tautulli from your computer by going to `http://[JAIL-IP]:8181`. You can find the jail's IP address using `ifconfig`.
 * To run Tautulli in the background on startup, refer to [Install as a daemon](Install-as-a-daemon#freenas)
 
