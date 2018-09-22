@@ -43,7 +43,7 @@
   * In "Target Directory" create a new folder where you want to install Tautulli to.
   * Click "Clone".
   * When it's finished a Git Gui windows will appear, just close this Window.
-  * Browse to where you cloned the Tautulli repository and double click `Tautulli.py`.
+  * Browse to where you cloned the Tautulli repository and double click `Tautulli.py` to start Tautulli.
   * Tautulli will be loaded in your browser or listening on http://localhost:8181.
   * To run Tautulli in the background on startup without the console window, refer to [Install as a daemon](Install-as-a-daemon#windows).
 
