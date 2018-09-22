@@ -34,7 +34,7 @@ card:
 This information can be handy to check against when using text parameters or
 conditions in a Notification Agent.
 
-## More XML shortcuts
+## More XML Shortcuts
 
 Similar to triple clicking on the word `ACTIVITY` on the home page, if you _triple_
 click on one of the following you will be brought to the XML that the data is
