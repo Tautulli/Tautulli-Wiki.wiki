@@ -245,17 +245,7 @@ http://localhost:8181/undelete_library?section_name=Anime
 **A:** Go into the Tautulli Settings > Plex Media Server and fetch a new Plex.tv token.
 
 #### <a id="general-q17">Q:</a> Tautulli can't connect to my Plex server locally with "Use SSL" checked.
-**A:** First check that you can access your server locally with SSL. Go to the following address with `YOUR_PLEX_TOKEN` filled in:
-
-```
-https://plex.tv/api/resources?includeHttps=1&X-Plex-Token=YOUR_PLEX_TOKEN
-```
-
-Find your *local* `*.plex.direct` address. Try to visit that address with `/web` at the end and it should load up your Plex Web interface. The URL should look like this:
-
-```
-https://LOCAL-IP-ADDRESS.SERVER-HASH.plex.direct:32400/web
-```
+**A:** First check that you can access your server locally with SSL. Open your Tautulli settings, go to the Plex Media Server section and copy the "Plex Server URL" URL into a new browser tab to attempt to load your server's interface directly.
 
 If you cannot load the Plex Web interface, then you may have a DNS rebinding issue for `*.plex.direct` addresses. Try changing your system to use a public DNS server, such as [Google Public DNS](https://developers.google.com/speed/public-dns/docs/using). If you are using a custom DNS server such as on a pfSense firewall, see the "DNS Rebinding" section of this Plex support article on [How to use Secure Server Connections](https://support.plex.tv/articles/206225077-how-to-use-secure-server-connections/).
 
