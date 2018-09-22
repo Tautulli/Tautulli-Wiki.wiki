@@ -23,6 +23,7 @@
 * [Tautulli Remote Android App](#androidapp)
 * [Telegram](#telegram)
 * [Twitter](#twitter)
+* [Webhook](#webhook)
 * [Zapier](#zapier)
 
 ---
@@ -271,6 +272,16 @@ Alternatively, you can use [Buffer](https://buffer.com/) to post into a facebook
 1. Give your app a **Name**, **Description**, and **Website**. A valid website is not required.
 1. Go to the "Keys and Access Tokens" tab to get your **Consumer Key** and **Consumer Secret**, and fill in the respective Tautulli settings.
 1. Click on `Create my access token` to get your **Access Token** and **Access Token Secret**, and fill in the respective Tautulli settings.
+
+---
+
+### <a id="webhook">Webhook</a>
+
+1. Find the Webhook URL for the service you are going to be using. Some examples:
+    * Discord: [Intro to Webhooks](https://support.discordapp.com/hc/en-us/articles/228383668-Intro-to-Webhooks)
+    * Slack: [Incoming Webhooks](https://api.slack.com/incoming-webhooks)
+1. Pick the appropriate HTTP request method for your Webhook. Generally you want to select `POST` here.
+1. Customize the raw data sent to the webhook in the Data portion.
 
 ---
 
