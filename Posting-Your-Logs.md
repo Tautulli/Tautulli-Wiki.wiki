@@ -2,11 +2,22 @@ Often when diagnosing problems the answer can only be found in the logs that Tau
 
 ## How can I share my logs?
 
-First you will need to download your logs by opening the web interface, clicking on the Settings menu, selecting "View Logs", then clicking the <kbd>Download Logs</kbd> button to save a copy on your computer. If Tautulli is currently not able to be started, the logs are generally stored within a `logs` folder in the main Tautulli installation folder. The primary `tautulli.log` is the one of interest.
+First you will need to download your logs by opening the web interface.  
 
-When working with support please upload the _text_ of the log file by going to [gist.github.com](https://gist.github.com/) and creating a new secret Gist of the contents. Once you have created the Gist, please share the link with support.
+1. Go to the **Settings menu** (Gear Icon, top right)
+1. Click **View Logs**
+1. Click the <kbd>Download Logs</kbd> button
+1. **Upload the text** of the log file by going to [gist.github.com](https://gist.github.com/) and creating a new secret Gist of the contents 
+1. **Share the link** with support ([Discord](https://tautulli.com/discord.html), [Reddit](https://www.reddit.com/r/Tautulli/))
 
-Note: Upload the _entire_ log file. Often the important information will be days in the past in the log files, only uploading what you think is important just makes the process of figuring out what is wrong take longer, thanks!
+If Tautulli is currently not able to be started, the logs are 
+generally stored within a `logs` folder in the main Tautulli installation folder. The primary `tautulli.log` 
+is the one of interest.
+
+### Note: 
+* Upload the **entire** log file. Only uploading what you think is important just makes the process of figuring out what is wrong take longer.
+* Not seeing any errors is just as useful as seeing errors. It could indicate that something _isn't_ happening, that should be happening.
+* Do not clear your logs unless asked to.
 
 ## What is in my logs?
 
