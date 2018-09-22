@@ -191,7 +191,7 @@ Although not necessary to keep the history and statistics, you can also copy the
 **A:** If you have deleted a user or library in Tautulli and would like to bring them back the best method is to immediately restore a backup as the related history for these are removed when they are deleted. If you no longer have a backup containing the history, or don't want to bother with recovering it, you can simply tell Tautulli to allow them back in by "undeleting" them with the following instructions.
 
 ##### Undeleting a user
-If you are trying to undelete a user first you will need to find their `user_id`. You can get this by following the instructions [here](Debugging#more-xml-shortcuts) for "All Users".
+If you are trying to undelete a user first you will need to find their `user_id`. You can get this by following the "More XML Shortcuts" instructions [here](Debugging#more-xml-shortcuts) for "All Users".
 
 You will see a list of items, find the entry that corresponds to the user you want to undelete, the `user_id` is in the `id="12345"` part. So for example in this entry the `user_id` would be `8367478`:
 ```xml
@@ -213,7 +213,7 @@ http://localhost:8181/undelete_user?username=example@domain.com
 
 ##### Undeleting a library
 
-If you are trying to undelete a library you will need to find the `section_id`. You can get this by following the instructions [here](Debugging#more-xml-shortcuts) for "All Libraries".
+If you are trying to undelete a library you will need to find the `section_id`. You can get this by following the "More XML Shortcuts" instructions [here](Debugging#more-xml-shortcuts) for "All Libraries".
 
 You will see a list of items, find the entry that corresponds to the library you want to undelete, the `section_id` is in the `key="2"` part. So for example in this entry the `section_id` would be `3`:
 ```xml
