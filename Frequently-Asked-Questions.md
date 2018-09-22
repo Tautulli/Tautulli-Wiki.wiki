@@ -188,22 +188,49 @@ Don't forget to clear your web browser's cache *every* time you update your web 
 Although not necessary to keep the history and statistics, you can also copy the `config.ini` file, although you will need to edit any file and folder paths within the configuration to point to their new location.
 
 #### <a id="general-q12">Q:</a> Help! I accidentally deleted a user/library! How can I add it back?
-**A:** First, you need to find the `user_id` for the user ([here](https://plex.tv/api/users)) or `section_id` for the library (the last number in the URL of the library in Plex Web). (This will also work with the `section_name` or `username` but will be less accurate). Once you have the correct data, visit the corresponding address below:
+**A:** If you have deleted a user or library in Tautulli and would like to bring them back the best method is to immediately restore a backup as the related history for these are removed when they are deleted. If you no longer have a backup containing the history, or don't want to bother with recovering it, you can simply tell Tautulli to allow them back in by "undeleting" them with the following instructions.
 
-* Undelete a user:
+##### Undeleting a user
+If you are trying to undelete a user first you will need to find their `user_id`. You can get this by following the instructions [here](Debugging#more-xml-shortcuts) for "All Users".
 
-    ```
-    http://localhost:8181/undelete_user?user_id=<user_id>
-    http://localhost:8181/undelete_user?username=<username>
-    http://localhost:8181/undelete_user?username=<user's Plex email address>
-    ```
+You will see a list of items, find the entry that corresponds to the user you want to undelete, the `user_id` is in the `id="12345"` part. So for example in this entry the `user_id` would be `8367478`:
+```xml
+<User id="8367478" title="exampleuser" username="exampleuser" email="example@domain.com" ...>
+    <Server id="1234567" name="Server Name" ... />
+</User>
+```
 
-* Undelete a library:
+Once you have the ID you need to go to `/undelete_user?user_id=<user_id>` on your Tautulli instance. For example for the above ID on a Tautulli instance on the same machine you would go to:
+```
+http://localhost:8181/undelete_user?user_id=8367478
+```
 
-    ```
-    http://localhost:8181/undelete_library?section_id=<section_id>
-    http://localhost:8181/undelete_library?section_name=<section_name>
-    ```
+If you are unable to find the `user_id`, you may try using the username (`/undelete_user?username=<username>`) or their email address (`/undelete_user?username=<user's Plex email address>`), but these are less accurate and may not work. Example usage of these for a Tautulli instance running on the same computer would be:
+```
+http://localhost:8181/undelete_user?username=exampleuser
+http://localhost:8181/undelete_user?username=example@domain.com
+```
+
+##### Undeleting a library
+
+If you are trying to undelete a library you will need to find the `section_id`. You can get this by following the instructions [here](Debugging#more-xml-shortcuts) for "All Libraries".
+
+You will see a list of items, find the entry that corresponds to the library you want to undelete, the `section_id` is in the `key="2"` part. So for example in this entry the `section_id` would be `3`:
+```xml
+<Directory ... key="3" type="show" title="TV Shows" ...>
+    <Location id="7" path="/mnt/TV Shows"/>
+</Directory>
+```
+
+Once you have the section ID you need to go to `/undelete_library?section_id=<section_id>` on your Tautulli instance. For example for the above ID on a Tautulli instance on the same machine you would go to:
+```
+http://localhost:8181/undelete_library?section_id=3
+```
+
+If you are unable to find the `section_id`, you may try using the library name (`/undelete_library?section_name=<section_name>`), but this is less accurate and may not work. Example usage for a Tautulli instance running on the same computer would be:
+```
+http://localhost:8181/undelete_library?section_name=Anime
+```
 
 #### <a id="general-q13">Q:</a> Can I import my history from PlexWatch/Plexivity?
 **A:** You can import your PlexWatch/Plexivity history into Tautulli by going to Settings > Import & Backups.
