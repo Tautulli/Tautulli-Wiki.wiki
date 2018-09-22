@@ -277,11 +277,11 @@ Alternatively, you can use [Buffer](https://buffer.com/) to post into a facebook
 
 ### <a id="webhook">Webhook</a>
 
-1. Find the Webhook URL for the service you are going to be using. Some examples:
+1. Find the **Webhook URL** for the service you are going to be using. Some examples:
     * Discord: [Intro to Webhooks](https://support.discordapp.com/hc/en-us/articles/228383668-Intro-to-Webhooks)
     * Slack: [Incoming Webhooks](https://api.slack.com/incoming-webhooks)
-1. Pick the appropriate HTTP request method for your Webhook. Generally you want to select `POST` here.
-1. Customize the raw data sent to the webhook in the Data portion.
+1. Pick the appropriate HTTP request method for your **Webhook Method**. Generally you want to select `POST` here.
+1. Customize the raw **JSON Data** sent to the webhook on the **Data** tab.
 
 ---
 
