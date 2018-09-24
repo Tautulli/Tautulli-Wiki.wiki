@@ -1,4 +1,11 @@
-Often when diagnosing problems the answer can only be found in the logs that Tautulli keeps.
+## Before asking for support, make sure you try these things first
+* Make sure you have updated to the latest version. 
+* "Have you tried turning it off and back on again?"
+* Analyzing your logs, you just might find the solution yourself!
+* **Searching** the [Wiki](https://github.com/Tautulli/Tautulli-Wiki/wiki), 
+[ [Installation] ](https://github.com/Tautulli/Tautulli-Wiki/wiki/Installation), and 
+[ [FAQs] ](https://github.com/Tautulli/Tautulli-Wiki/wiki/Frequently-Asked-Questions).
+* For basic questions try asking on [Discord](https://tautulli.com/discord) or [Reddit](https://www.reddit.com/r/Tautulli).
 
 ## How can I share my logs?
 
