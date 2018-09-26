@@ -3,8 +3,8 @@
 * "Have you tried turning it off and back on again?"
 * Analyzing your logs, you just might find the solution yourself!
 * **Searching** the [Wiki](https://github.com/Tautulli/Tautulli-Wiki/wiki), 
-[ [Installation] ](https://github.com/Tautulli/Tautulli-Wiki/wiki/Installation), and 
-[ [FAQs] ](https://github.com/Tautulli/Tautulli-Wiki/wiki/Frequently-Asked-Questions).
+[Installation](https://github.com/Tautulli/Tautulli-Wiki/wiki/Installation), and 
+[FAQs](https://github.com/Tautulli/Tautulli-Wiki/wiki/Frequently-Asked-Questions).
 * For basic questions try asking on [Discord](https://tautulli.com/discord) or [Reddit](https://www.reddit.com/r/Tautulli).
 
 ## How can I share my logs?
