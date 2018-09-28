@@ -5,5 +5,5 @@
 * [[Frequently Asked Questions]]
 * [[Notification Agents Guide]]
 * [[Custom Notification Conditions]]
-* [[Custom Scripts]]
 * [[Debugging]]
+* [[Custom Scripts]]
