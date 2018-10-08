@@ -11,6 +11,7 @@
 * [macOS](#macos)
 * [Docker](#docker)
 * [Synology](#synology)
+* [Western Digital](#western-digital) (Third party)
 * [QNAP](#qnap) (Third party)
 * [ReadyNAS](#readynas) (Third party)
 * [Thecus NAS](#thecus-nas) (Third party)
