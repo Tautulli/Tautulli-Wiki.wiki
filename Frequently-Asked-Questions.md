@@ -98,7 +98,12 @@
 **A:** Most datatable warnings can be solved by doing a force refresh in your browser (<kbd>CTRL</kbd>+<kbd>F5</kbd> or <kbd>OPTION</kbd>+<kbd>Reload</kbd> on Mac/Safari). If that doesn't work, try clearing your browser's cache.
 
 #### <a id="general-q3">Q:</a> I forgot my username and/or password!
-**A:** Open the Tautulli config.ini file with your preferred text editor, search for `http_username` and `http_password` and the values after the equal signs are the username and password. You can also delete both lines from the file to disable authentication. Note: If your password is encrypted in the config file, you will have to delete the entire line to disable authentication and reset your password in the Tautulli settings.
+**A:** Follow these steps to get back in:
+1. **Shut down** Tautulli so your changes will apply.
+2. Open the Tautulli `config.ini` file with your preferred text editor.
+3. Search for `http_username` and `http_password` and the values after the equal signs are the username and password. You can also delete both lines from the file to disable authentication.
+
+_Note: If your password is encrypted in the config file, you will have to delete the entire line to disable authentication and reset your password in the Tautulli settings._
 
 #### <a id="general-q4">Q:</a> I can't reach the web interface!
 **A:** Shut down Tautulli and open the Tautulli `config.ini` file with your preferred text editor, search for the lines that begin with `http_host`, `http_port`, and `http_root` and remove the entire line. You should also remove the line for `enable_https` from the file. After you have removed these lines from `config.ini`, go ahead and start Tautulli. It will listen on the default IP address and port (`http://localhost:8181`).
