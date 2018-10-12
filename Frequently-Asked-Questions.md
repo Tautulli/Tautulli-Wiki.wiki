@@ -60,6 +60,7 @@
 * [Facebook notifications are telling me "Some of the aliases you requested do not exist".](#notifications-q10)
 * [I'm seeing a "The PyCryptodome library is missing." message!](#notifications-pycryptodome)
 * [Notifications are sending the wrong text/sending the default text.](#notifications-text-ignored)
+* [How do I override the Python version in a script?](#notifications-override-python)
 
 ## Newsletters
 
@@ -458,6 +459,15 @@ For example:
 ```
 Tautulli NotificationHandler :: Unable to parse parameter u'foobar' in notification body. Using fallback.
 ```
+
+#### <a id="notifications-override-python">Q:</a> How do I override the Python version in a script?
+**A:** There are two aspects you might want to change here: The `PYTHONPATH` environment variable and the Python executable used.
+
+* Tautulli will enhance the `PYTHONPATH` variable with the path of its own bundled libraries, allowing scripts to use any of the bundled libraries without the user needing to have installed them system wide. However, this means that the bundled versions take priority. If you want to disable this feature simply prepend `nopythonpath` to the script arguments.
+
+* Normally scripts ending in `.py` are executed with `python`. If you want to change this you can prepend the interpreter in front of the script arguments. Currently allowed overrides: `python2`, `python3`, `python`, `pythonw`, `php`, `ruby`, `perl`.
+
+Putting it together, if you wanted to run a Python 3 script, without the `PYTHONPATH` changes from Tautulli you would set the arguments to `nopythonpath python3 the other arguments`.
 
 ---
 
