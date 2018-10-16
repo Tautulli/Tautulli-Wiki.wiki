@@ -5,7 +5,7 @@
 * **Search** the [Wiki](https://github.com/Tautulli/Tautulli-Wiki/wiki), 
 [Installation Guides](https://github.com/Tautulli/Tautulli-Wiki/wiki/Installation), and 
 [FAQs](https://github.com/Tautulli/Tautulli-Wiki/wiki/Frequently-Asked-Questions).
-* If you have questions, feel free to ask them on [Discord](https://tautulli.com/discord) or [Reddit](https://www.reddit.com/r/Tautulli).
+* If you have questions, feel free to ask them on [Discord](https://tautulli.com/discord) or [Reddit](https://www.reddit.com/r/Tautulli). Please include a link to your logs. See [How can I share my logs?](#how-can-i-share-my-logs) for more details. 
 
 ## How can I share my logs?
 
