@@ -6,7 +6,7 @@
 * [I am receiving some weird datatable warnings.](#general-q2)
 * [I forgot my username and/or password!](#general-q3)
 * [I can't reach the web interface!](#general-q4)
-* [When I try to update Tautulli, it just goes back to the homepage without updating.](#general-q5)
+* [Tautulli is not updating, it just goes back to the homepage without updating.](#general-q5)
 * [When I try to update Tautulli, it keeps telling me "Please, commit your changes or stash them before you can merge."](#general-q6)
 * [What does the warning "Unable to retrieve data" mean? Is this a problem?](#general-q7)
 * [My libraries are duplicated! How do I remove them?](#general-q8)
@@ -109,7 +109,7 @@ _Note: If your password is encrypted in the config file, you will have to delete
 #### <a id="general-q4">Q:</a> I can't reach the web interface!
 **A:** Shut down Tautulli and open the Tautulli `config.ini` file with your preferred text editor, search for the lines that begin with `http_host`, `http_port`, and `http_root` and remove the entire line. You should also remove the line for `enable_https` from the file. After you have removed these lines from `config.ini`, go ahead and start Tautulli. It will listen on the default IP address and port (`http://localhost:8181`).
 
-#### <a id="general-q5">Q:</a> When I try to update Tautulli, it just goes back to the homepage without updating.
+#### <a id="general-q5">Q:</a> Tautulli is not updating, it just goes back to the homepage without updating.
 **A:** When you try you Tautulli and you get the message "A newer version (vX.Y.ZZ) is available", but updating doesn't actually apply the update it's possible your local `git` repository has gotten out of sync in a manner that Tautulli can't automatically repair. Note that the following only applies if you installed Tautulli using `git`.
 To fix this first **Shutdown Tautulli**, then run the following commands from the command line/shell in the Tautulli folder.
 ```sh
