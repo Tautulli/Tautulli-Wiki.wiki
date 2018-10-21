@@ -1,5 +1,7 @@
 **If you can't find a solution here, please ask on [Discord](https://discord.gg/tQcWEUp) [Reddit](https://www.reddit.com/r/Tautulli) or the [Plex Forums](https://forums.plex.tv/discussion/307821/tautulli-monitor-your-plex-media-server). Don't post questions on the GitHub issues tracker.**
 
+---
+
 ## General
 
 * [I have some weird Python errors!](#general-q1)
