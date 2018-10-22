@@ -245,6 +245,7 @@ Alternatively, you can use [Buffer](https://buffer.com/) to post into a facebook
 1. Message [`@BotFather`](https://telegram.me/BotFather) on Telegram with the command `/newbot` to create a new bot.
 1. Follow the instructions to give your bot a display name and a bot username.
 1. Copy the **Bot Token** and fill in the Tautulli setting.
+1. Start a conversation with your bot.
 
 **Sending Messages to Yourself**
 
