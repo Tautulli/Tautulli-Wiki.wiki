@@ -46,3 +46,11 @@ being generated from:
 * "PLEX MEDIA SERVER" under Settings -> Plex Media Server
 * The [last breadcrumb](https://i.imgur.com/rkxFUxm.png) on any media info page
 * "RECENTLY ADDED" on the home page
+
+## Scheduled Tasks
+
+Under Settings -> Help & Info Tautulli shows you a listing of the scheduled tasks currently active on your system. You can click on the following tasks to get a pop-up with a detailed listing of their relevant information:
+* _Check for active sessions_
+    * Click for a listing of currently active sessions and when they will be flushed to the database if Plex fails to send a stop event for them
+* _Check for recently added items_
+    * Click for a listing of items that Tautulli has recently seen get added to Plex, and when they are scheduled to be announced
