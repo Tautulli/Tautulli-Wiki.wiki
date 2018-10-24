@@ -358,6 +358,8 @@ _Note:_ If you are experiencing errors in the log, such as the [`DatabaseError: 
 #### <a id="history-q5">Q:</a> Can Tautulli import history from before it was installed?
 **A:** No, unless you had PlexWatch or Plexivity installed previously and import the database, Tautulli can only start logging history after it is installed.
 
+Although Plex _does_ keep some information in their database, it is nowhere near detailed enough to build the level of history that Tautulli keeps, the above tools keep enough information to build partial records from.
+
 #### <a id="history-q6">Q:</a> Watch history isn't showing up under "Last Watched" on the homepage.
 **A:** "Last Watched" only shows history that is considered as "watched" (exceed the watched percent that you specify in the settings).
 
