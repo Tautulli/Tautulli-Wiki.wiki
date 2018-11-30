@@ -1,6 +1,6 @@
 ## Before asking for support, make sure you try these things first
 * Make sure you have updated to the latest version. 
-* "Have you tried turning it off and back on again?"
+* ["Have you tried turning it off and on again?"](https://www.youtube.com/watch?v=nn2FB1P_Mn8)
 * Analyzing your logs, you just might find the solution yourself!
 * **Search** the [Wiki](https://github.com/Tautulli/Tautulli-Wiki/wiki), 
 [Installation Guides](https://github.com/Tautulli/Tautulli-Wiki/wiki/Installation), and 
