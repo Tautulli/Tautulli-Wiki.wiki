@@ -544,7 +544,7 @@ _Note: If you are seeing this and aren't running Windows, it's likely you are hi
 **A:** Start Tautulli manually from the command prompt to view the error. Open the Windows command prompt then running the following command. Fill in `C:\path\to\tautulli` to match the path where Tautulli is installed.
 
 ```
-C:\Python27\python.exe C:\path\to\tautulli\Tautulli.py
+C:\Python27\python.exe "C:\path\to\tautulli\Tautulli.py"
 ```
 
 Then refer to [this FAQ](#general-q1) above.
