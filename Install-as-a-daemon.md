@@ -66,6 +66,10 @@ Tested on Mac OS X 10.11.3. Assumes Tautulli is installed to `/Applications/Taut
 If you need to specify a version of Python, edit `com.Tautulli.tautulli.plist`
 
 * Make sure Tautulli is shutdown. `Tautulli > Settings > Shutdown`
+* Create the `~/Library/LaunchAgents` using the following command:
+
+      mkdir -p ~/Library/LaunchAgents
+
 * Copy the `.plist` file with the following command:
 
       cp /Applications/Tautulli/init-scripts/init.osx ~/Library/LaunchAgents/com.Tautulli.tautulli.plist
