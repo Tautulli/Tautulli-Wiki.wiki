@@ -560,7 +560,7 @@ Then refer to [this FAQ](#general-q1) above.
 **A:** Run the following command in the terminal (according to this [Stackoverflow answer](http://stackoverflow.com/a/26772631)):
 
 ```
-sudo xcodebuild -license
+sudo xcode-select --install
 ```
 
 #### <a id="osx-unknown-locale">Q:</a> I'm getting a `ValueError: unknown locale: UTF-8` message
