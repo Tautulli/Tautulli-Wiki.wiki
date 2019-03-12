@@ -159,7 +159,7 @@ Alternatively, you can use [Buffer](https://buffer.com/) to post into a facebook
 
 1. From within Kodi, go to Settings > Service settings > Control, and make sure "Allow remote control via HTTP" is checked.
 1. Optional: Set the **Port**, **Username**, and **Password** for the Kodi Webserver. The default port is `8080`.
-1. Enter in the **Host Address* for the machine running Kodi (e.g. `http://localhost:8080`) in the tautulli settings.
+1. Enter in the **Host Address** for the machine running Kodi (e.g. `http://localhost:8080`) in the tautulli settings.
 1. Fill in the **Username** and **Password**, if required, in the Tautulli settings.
 
 ---
