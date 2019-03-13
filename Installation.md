@@ -1,4 +1,4 @@
-### This guide assume you have [Python 2.7](https://www.python.org/downloads/release/python-2715/) installed already. Python 3.x is not supported.
+### This guide assume you have [Python 2.7](https://www.python.org/downloads/release/python-2716/) installed already. Python 3.x is not supported.
 
 ----
 
@@ -23,7 +23,7 @@
 
 [Video installation guide by Byte My Bits](https://youtu.be/G2m5UJqHYRs) for Method 2.
 
-* Install the latest version of [Python 2.7.15](https://www.python.org/downloads/release/python-2715/).
+* Install the latest version of [Python 2.7.16](https://www.python.org/downloads/release/python-2716/).
 
 * Method 1 (easy):
   * Download Tautulli from GitHub: https://github.com/Tautulli/Tautulli/zipball/master
