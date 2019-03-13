@@ -317,7 +317,7 @@ If you would like to opt-out of data collection, you can set `system_analytics =
 
 If you are on macOS, first try updating to at least 10.13.4.
 
-The solution to most of these problems is to simply ensure you are on the latest v2 release of [Python](https://www.python.org/downloads/release/python-2715/). If that doesn't work for you, the next thing to try is installing the latest version of [`pyOpenSSL`](https://pypi.python.org/pypi/pyOpenSSL), instructions for Windows can be found [here](https://github.com/Tautulli/Tautulli-Wiki/wiki/Frequently-Asked-Questions#windows-q1). That should allow Tautulli to talk to GitHub again and check for updates.
+The solution to most of these problems is to simply ensure you are on the latest v2 release of [Python](https://www.python.org/downloads/release/python-2716/). If that doesn't work for you, the next thing to try is installing the latest version of [`pyOpenSSL`](https://pypi.python.org/pypi/pyOpenSSL), instructions for Windows can be found [here](https://github.com/Tautulli/Tautulli-Wiki/wiki/Frequently-Asked-Questions#windows-q1). That should allow Tautulli to talk to GitHub again and check for updates.
 
 If you are on a `git` based installation and `git` itself runs into problems when trying to download the updates, you should make sure you are on the current version of `git` for your platform.
 
