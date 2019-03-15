@@ -144,7 +144,7 @@ If the libraries are duplicated on the homepage, toggle the Library Statistic ca
 #### <a id="general-q9">Q:</a> How can I access Tautulli outside my home network?
 **A:** **WARNING:** Before you follow any of these methods make sure you have enabled authentication in Tautulli under Settings -> Web Interface by setting a HTTP Username and Password. If you load Tautulli in an Incognito window you should get a login prompt!
 
-The easy and least secure method is to forward an external port (`8181`) on your router to the internal port used by Tautulli (default is `8181`). Visit [Port Forward](http://portforward.com/) for instructions for your particular router. You will then be able to access Tautulli via `http://EXTERNAL-IP-ADDRESS:8181`.
+The easy and least secure method is to forward an external port (`8181`) on your router to the internal port used by Tautulli (default is TCP `8181`). Visit [Port Forward](http://portforward.com/) for instructions for your particular router. You will then be able to access Tautulli via `http://EXTERNAL-IP-ADDRESS:8181`.
 
 The more advanced and most preferred method (and more secure if you use SSL) is to set up a web server with NGINX/Apache, and use a reverse proxy to access Tautulli. You can lookup many guides on the internet to find out how to do this.
 
