@@ -36,15 +36,16 @@
   > **NOTE**: This will install extra shell extensions and make adjustments to your path environment.
 
   * Go to https://gitforwindows.org/ and download `git`.
-  * Run the installer, select all the defaults except for the section called "Adjusting your PATH environment" - here select **"Use Git from the Windows command prompt"**
+  * Run the installer, select all the defaults except for the section called "Adjusting your PATH environment" - here select **"Git from the command line and also from 3rd-party software"**.
   * Complete the rest of the installation with the default options.
   * Right click on your desktop and select "Git Gui".
   * Select "Clone Existing Repository".
   * In the "Source Location" enter: `https://github.com/Tautulli/Tautulli.git`
-  * In "Target Directory" create a new folder where you want to install Tautulli to.
+  * In the "Target Directory" enter a new folder where you want to install Tautulli to (e.g. `C:\Tautulli`).
   * Click "Clone".
   * When it's finished a Git Gui windows will appear, just close this Window.
-  * Browse to where you cloned the Tautulli repository and double click `Tautulli.py` to start Tautulli.
+  * Browse to where you cloned the Tautulli repository (e.g. `C:\Tautulli`) in Windows Explorer.
+  * Double click `Tautulli.py` to start Tautulli.
   * Tautulli will be loaded in your browser or listening on http://localhost:8181.
   * To run Tautulli in the background on startup without the console window, refer to [Install as a daemon](Install-as-a-daemon#windows).
 
