@@ -23,7 +23,7 @@
 
 [Video installation guide by Byte My Bits](https://youtu.be/G2m5UJqHYRs) for Method 2.
 
-* Install the latest version of [Python 2.7.16](https://www.python.org/downloads/release/python-2716/).
+* Install the latest version of [Python 2.7.16](https://www.python.org/downloads/release/python-2716/). Download the `Windows x86-64 MSI installer` and complete the installation with all the default options.
 
 * Method 1 (easy):
   * Download Tautulli from GitHub: https://github.com/Tautulli/Tautulli/zipball/master
