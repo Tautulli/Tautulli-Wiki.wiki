@@ -529,7 +529,7 @@ If you have installed Python into a different directory or saved pyOpenSSL to so
 #### <a id="windows-q2">Q:</a> Tautulli keeps telling me "You're running an unknown version of Tautulli."
 **A:** You most likely forgot the following step when installing Git for  Windows. Run the Git installer again, making sure you include the step below.
 
-> Run the installer, select all the defaults except for the section called "Adjusting your PATH environment" - here select **"Use Git from the Windows command prompt"**
+> Run the installer, select all the defaults except for the section called "Adjusting your PATH environment" - here select **"Git from the command line and also from 3rd-party software"**.
 
 _Note: If you are seeing this and aren't running Windows, it's likely you are hitting the [SSL error](#ssl-update) FAQ entry!_
 
