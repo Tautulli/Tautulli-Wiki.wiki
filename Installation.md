@@ -99,7 +99,7 @@ Tautulli will be installed to `/usr/local/share/Tautulli`.
 
 * Open a terminal
 * Install prerequisites:
-`sudo pkg install python2 py27-sqlite3 py27-openssl py27-pycryptodome security/ca_root_nss git`
+`sudo pkg install python2 py27-setuptools py27-sqlite3 py27-openssl py27-pycryptodome security/ca_root_nss git`
 * Type: `cd /usr/local/share/`
 * Type: `sudo git clone https://github.com/Tautulli/Tautulli.git`
 * Fix permissions:
