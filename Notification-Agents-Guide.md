@@ -294,3 +294,4 @@ Alternatively, you can use [Buffer](https://buffer.com/) to post into a facebook
 1. Click the `Send Test Data` button in Tautulli, then click `Ok, I did this` in Zapier.
 1. Choose an Action App as whichever service you want, and follow the instructions to connect the server.
 1. Set Up Template using the values `Body`, `Subject`, `Action`, `Provider Name`, `Provider Link`, `Plex URL`, and `Poster URL`. These values will all be filled in by Tatutulli.
+1. Make sure your Zap is turned `on` in the top right.
