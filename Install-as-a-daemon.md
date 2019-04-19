@@ -74,8 +74,13 @@ If you need to specify a version of Python, edit `com.Tautulli.tautulli.plist`
 
       cp /Applications/Tautulli/init-scripts/init.osx ~/Library/LaunchAgents/com.Tautulli.tautulli.plist
 
-* To start Tautulli run `launchctl load ~/Library/LaunchAgents/com.Tautulli.tautulli.plist`
-* To stop Tautulli run `launchctl unload ~/Library/LaunchAgents/com.Tautulli.tautulli.plist`
+* To start Tautulli run the following command:
+
+      launchctl load ~/Library/LaunchAgents/com.Tautulli.tautulli.plist
+
+* To stop Tautulli run the following command:
+
+      launchctl unload ~/Library/LaunchAgents/com.Tautulli.tautulli.plist
 
 
 ## Linux (systemd)
@@ -89,15 +94,36 @@ Use the following service script for CentOS, Fedora, Debian, Ubuntu, etc. that u
 This assumes Tautulli is installed to `/usr/local/share/Tautulli` as per installation instructions, and user is `tautulli`. You can make your own user using: `sudo adduser`
 
 * Make sure Tautulli is shutdown. `Tautulli > Settings > Shutdown`
-* Ensure user permissions are correct: `sudo chown -R tautulli:tautulli /usr/local/share/Tautulli`
-* Copy init script: `sudo cp /usr/local/share/Tautulli/init-scripts/init.freebsd /usr/local/etc/rc.d/tautulli`
-* Enable at boot: `sudo sysrc tautulli_enable="YES"`
-* To start `sudo service tautulli start`
+* Ensure user permissions are correct:
+
+      sudo chown -R tautulli:tautulli /usr/local/share/Tautulli
+
+* Copy init script:
+
+      sudo cp /usr/local/share/Tautulli/init-scripts/init.freebsd /usr/local/etc/rc.d/tautulli
+
+* Enable at boot:
+
+      sudo sysrc tautulli_enable="YES"
+
+* To start:
+
+      sudo service tautulli start
+
+  * You can use `service tautulli [start | stop | restart | status]` to start/stop/restart or check the status of the Tautulli service
 
 Optional:
-* If you need to change user: `sudo sysrc tautulli_user="USERNAME"`
-  * Set user permissions for the Tautulli directory: `chown -R USERNAME:GROUPNAME /usr/local/share/Tautulli`
-* Run from another directory: `sudo sysrc tautulli_dir="DIRECTORY"`
+* If you need to change user:
+
+      sudo sysrc tautulli_user="USERNAME"
+
+  * Set user permissions for the Tautulli directory:
+
+        chown -R USERNAME:GROUPNAME /usr/local/share/Tautulli
+
+* Run from another directory:
+
+      sudo sysrc tautulli_dir="DIRECTORY"
 
 
 ## FreeNAS
@@ -108,17 +134,40 @@ This assumes Tautulli is installed to `/usr/local/share/Tautulli` as per install
 
 To automate the Tautulli script just do this in the jail shell (in root directory):
 * Make sure Tautulli is shutdown. `Tautulli > Settings > Shutdown`
-* Ensure user permissions are correct: `chown -R root:wheel /usr/local/share/Tautulli`
-* Copy init script: `cp /usr/local/share/Tautulli/init-scripts/init.freenas /usr/local/etc/rc.d/tautulli`
-* Set user to run: `sysrc tautulli_user="root"`
-* Enable at boot: `sysrc tautulli_enable="YES"`
-* To start `service tautulli start`
+* Ensure user permissions are correct:
+
+      chown -R root:wheel /usr/local/share/Tautulli
+
+* Copy init script:
+
+      cp /usr/local/share/Tautulli/init-scripts/init.freenas /usr/local/etc/rc.d/tautulli
+
+* Set user to run:
+
+      sysrc tautulli_user="root"
+
+* Enable at boot:
+
+      sysrc tautulli_enable="YES"
+
+* To start:
+
+      service tautulli start
+
   * You can use `service tautulli [start | stop | restart | status]` to start/stop/restart or check the status of the Tautulli service
 
 Optional:
-* If you need to change user: `sysrc tautulli_user="USERNAME"`
-  * Set user permissions for the Tautulli directory: `chown -R USERNAME:GROUPNAME /usr/local/share/Tautulli`
-* Run from another directory: `sysrc tautulli_dir="DIRECTORY"`
+* If you need to change user:
+
+      sysrc tautulli_user="USERNAME"
+
+  * Set user permissions for the Tautulli directory:
+
+        chown -R USERNAME:GROUPNAME /usr/local/share/Tautulli
+
+* Run from another directory:
+
+      sysrc tautulli_dir="DIRECTORY"
 
 
 ## Ubuntu (<15.10)
