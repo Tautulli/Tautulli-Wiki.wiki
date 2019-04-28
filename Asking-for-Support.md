@@ -12,15 +12,16 @@
 When you contact support saying something like "it doesn't work" leaves little to go on to figure out what is wrong for you. When contacting support try to include information such as the following:
 
 * What did you try to do? When you describe what you did to reach the state you are in we may notice something you did different from the instructions, or something that your unique setup requires in addition. Some examples of what to provide here:
-  * What you typed
-  * What you clicked on
-  * Step-by-step list of what you did
-* What do you see? We aren't watching your screen so some of the following is necessary for us to know what is going on:
+  * What command did you entered?
+  * What did you click on?
+  * What settings did you change?
+  * Provide a step-by-step list of what you tried.
+* What do you see? We cannot see your screen so some of the following is necessary for us to know what is going on:
   * Did something happen?
   * Did something not happen?
   * Are there any error messages showing?
-  * Screenshots to help us see what you are seeing
-  * The Tautulli logs show exactly what happened and are often critical for identifying issues
+  * Screenshots can help us see what you are seeing
+  * The Tautulli logs show exactly what happened and are often critical for identifying issues (see [How can I share my logs?](#how-can-i-share-my-logs) below).
 
 When you only provide something like "it doesn't work" think of it like going to the doctor and only telling them "I'm sick." Without you telling them things like what symptoms are you experiencing, whether you are feeling pain somewhere, or whether you are taking any medication. Just like the doctor in that situation, if you don't tell us what is wrong we have to ask you questions until we can get the basic information in place so we can start figuring out how to help you fix the issue.
 
