@@ -46,6 +46,7 @@
 * [I moved media in Plex, now Tautulli is linking to the wrong item/showing up twice!](#move-media)
 * [I'm seeing the same artist twice on the homepage!](#homepage-duplicate-artist)
 * [Why are items showing up as 127.0.0.1 for the IP address?](#plex-relay)
+* [Why don't my lights turn on when I stop playback?](#stop-lights)
 
 ## Notifications
 
@@ -421,6 +422,11 @@ If you instead recreated an entire library, you might find it easier to setup an
 **A:** If a user is unable to get a direct connection to your Plex server for whatever reason, Plex has a component called "Plex Relay" that will relay their traffic through Plex's servers, allowing them to still connect to your server. Unfortunately since they are not connecting directly, the "address" they are connecting from is the local (`127.0.0.1`) connection of the Plex Relay service.
 
 For more information on this, and several potential solutions to fixing the connection issues and enabling direct access to your server, please refer to the [Accessing a Server through Relay](https://support.plex.tv/articles/216766168-accessing-a-server-through-relay/) support article from Plex.
+
+#### <a id="stop-lights">Q:</a> Why don't my lights turn on when I stop playback?
+**A:** If you are attempting to control smart lights using a notification from Tautulli you may find that some events aren't reliably triggering, such as the "Playback Stop" trigger to turn them back on. This is due to a feature of Tautulli where multiple related events in rapid succession are filtered to prevent a flood of messages when using text notifications, however this can cause issues when you are trying to script things off of these events.
+
+To disable this filtering, allowing all events to always go through, you need to enable the _Notifications & Newsletters -> Show Advanced -> Allow Consecutive Notifications_ setting. ([example](https://user-images.githubusercontent.com/427137/57540836-7dd8cd80-7302-11e9-8387-a8be8d1efd7a.png))
 
 ---
 
