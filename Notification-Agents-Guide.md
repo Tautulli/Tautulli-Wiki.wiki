@@ -141,7 +141,7 @@ Alternatively, you can use [Buffer](https://buffer.com/) to post into a facebook
 1. Fill in the **Event Name** with the the one that matches the Tautulli setting.
       * **Tip:** You can create different IFTTT events (e.g. `tautulli_play`, `tautulli_stop`, `tautulli_created`, etc.) by adding `{action}` to the Event Name in Tautulli (e.g. `tautulli_{action}`).
 1. Select "that" as whichever service you want.
-1. Fill in the settings of your service with `Value1`, `Value2`, and `Value3`.
+1. Fill in the settings of your service by adding the ingredients `Value1`, `Value2`, and `Value3`.
       * `Value1` will be the subject line in your notification text settings.
       * `Value2` will be the body text in your notification text settings.
       * (Optional) `Value3` can be anything you select (e.g. Poster URL).
