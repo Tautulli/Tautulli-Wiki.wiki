@@ -28,7 +28,10 @@ This will start Tautulli in the background when you login to Windows without the
 This will start Tautulli in the background when your computer starts, regardless of whether you are logged in.
 
 * Make sure Tautulli is shutdown. `Tautulli > Settings > Shutdown`
-* Create a new text file and [enter the following line](https://github.com/Tautulli/Tautulli-Wiki/wiki/images/new_command_file.png): `Start C:\Python27\pythonw.exe C:\Tautulli\Tautulli.py`
+* Create a new text file and [enter the following line](https://github.com/Tautulli/Tautulli-Wiki/wiki/images/new_command_file.png): 
+
+      Start C:\Python27\pythonw.exe C:\Tautulli\Tautulli.py
+
 * Save the file in your Tautulli folder as `Tautulli.cmd` (e.g. `C:\Tautulli\Tautulli.cmd`)
 * Open the "Run" dialog window (<kbd>Win</kbd>+<kbd>R</kbd>) and run `%windir%\system32\taskschd.msc` to open your Windows Task Scheduler.
 * Create a new task with the following settings:
@@ -176,13 +179,18 @@ This installation assumes Tautulli is installed to `/opt/Tautulli`. Make sure al
 
 For other versions of Ubuntu:
 * Make sure Tautulli is shutdown. `Tautulli > Settings > Shutdown`
-* `cd /opt/Tautulli`
-* `sudo touch /etc/default/tautulli`
+
+      cd /opt/Tautulli
+      sudo touch /etc/default/tautulli
+
 * Optional:
-  * `sudo adduser --system --no-create-home tautulli`
-  * `sudo chown tautulli:nogroup -R /opt/Tautulli`
+
+      sudo adduser --system --no-create-home tautulli
+      sudo chown tautulli:nogroup -R /opt/Tautulli
+
 * Adjust settings in `/etc/default/tautulli`. See the comments in [`/opt/Tautulli/init-scripts/init.ubuntu`](https://github.com/Tautulli/Tautulli/blob/master/init-scripts/init.ubuntu) for the list of parameters.
-* `sudo chmod +x /opt/Tautulli/init-scripts/init.ubuntu`
-* `sudo cp /opt/Tautulli/init-scripts/init.ubuntu /etc/init.d/tautulli`
-* `sudo update-rc.d tautulli defaults`
-* `sudo service tautulli [start | stop | reload | restart]`
+
+      sudo chmod +x /opt/Tautulli/init-scripts/init.ubuntu
+      sudo cp /opt/Tautulli/init-scripts/init.ubuntu /etc/init.d/tautulli
+      sudo update-rc.d tautulli defaults
+      sudo service tautulli [start | stop | reload | restart]
