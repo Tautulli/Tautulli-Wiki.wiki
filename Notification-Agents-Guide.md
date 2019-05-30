@@ -83,9 +83,11 @@ TLS:             [✓] checked
 
 ### <a id="facebook">Facebook</a>
 
-Facebook has blocked all non approved applications from posting to a group programmatically. You can use [this script](https://gist.github.com/spuniun/56624e1464c621c91e52f88e03321582) by [@spuniun](https://github.com/spuniun) to work around it though. See the [Custom Scripts](Custom-Scripts) page for help setting it up.
+Facebook has blocked all non approved applications from posting to a group programmatically. Although Tautulli shouldn't be against their terms, they are refusing to approve any app that can do this.
 
-Alternatively, you can use [Buffer](https://buffer.com/) to post into a facebook group. They are one of the few Facebook applications that have the proper permissions to post into a Facebook group. A tutorial on how to use this service can be found [here](http://schmurtzm.blogspot.com/2018/08/automatic-post-of-plexs-recently-added.html).
+There are currently two known workarounds:
+* You can use [this script](https://gist.github.com/spuniun/56624e1464c621c91e52f88e03321582) by [@spuniun](https://github.com/spuniun) to post directly. See the [Custom Scripts](Custom-Scripts) page for help setting it up.
+* Zapier also allows posting to Facebook, see [their agent guide](Notification-Agents-Guide#zapier) for how to set this up. See [here](https://i.imgur.com/rcWtoZk.png) for an example Facebook configuration within Zapier.
 
 <details>
 <summary>Old, non-working instructions</summary>
