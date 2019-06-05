@@ -279,13 +279,14 @@ If restoring a backup won't work for you, or you want to retain as much history 
 2. Open your database with [DB Browser for SQLite](http://sqlitebrowser.org/).
 3. Go to the "Execute SQL" tab and run `pragma integrity_check;` ([screenshot](https://github.com/Tautulli/Tautulli-Wiki/wiki/images/pragma_integrity_check.png)). If it does not say "ok" then you need to repair your database.
 4. Go to "File > Export > Database to SQL file..."
-5. Check the box that says "Multiple rows (VALUES) per INSERT statement" ([screenshot](https://github.com/Tautulli/Tautulli-Wiki/wiki/images/multiple_rows_per_insert.png)).
+5. Make sure the box that says "Multiple rows (VALUES) per INSERT statement" is checked ([screenshot](https://github.com/Tautulli/Tautulli-Wiki/wiki/images/multiple_rows_per_insert.png)).
 6. Click "OK" and save the `.sql` file on your computer.
 7. Go to "File > Close Database".
 8. Go to "File > Import > Database from SQL file..."
-9. Select the `.sql` file you saved from step 4, and save the new file as `tautulli.db`.
-10. Go to the "Execute SQL" tab and run `pragma integrity_check;` and it should say "ok".
-11. Go to "File > Write Changes" and "File > Close Database".
+9. Select the `.sql` file you saved from step 4, and save the new file as `tautulli.db`. Do not overwrite your original file!
+10. Save the changes to the database when prompted
+10. _(Optional)_ Go to the "Execute SQL" tab and run `pragma integrity_check;` and it should say "ok".
+11. Go to "File > Close Database".
 12. Replace your Tautulli database (`tautulli.db`) file with this new one.
 
 #### <a id="general-q19">Q:</a> Tautulli cannot read my Plex log file.
