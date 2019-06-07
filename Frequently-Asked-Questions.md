@@ -47,6 +47,7 @@
 * [I'm seeing the same artist twice on the homepage!](#homepage-duplicate-artist)
 * [Why are items showing up as 127.0.0.1 for the IP address?](#plex-relay)
 * [Why don't my lights turn on when I stop playback?](#stop-lights)
+* [Can I disable history logging for a specific user/library?](#disable-logging)
 
 ## Notifications
 
@@ -428,6 +429,9 @@ For more information on this, and several potential solutions to fixing the conn
 **A:** If you are attempting to control smart lights using a notification from Tautulli you may find that some events aren't reliably triggering, such as the "Playback Stop" trigger to turn them back on. This is due to a feature of Tautulli where multiple related events in rapid succession are filtered to prevent a flood of messages when using text notifications, however this can cause issues when you are trying to script things off of these events.
 
 To disable this filtering, allowing all events to always go through, you need to enable the _Notifications & Newsletters -> Show Advanced -> Allow Consecutive Notifications_ setting. ([example](https://user-images.githubusercontent.com/427137/57540836-7dd8cd80-7302-11e9-8387-a8be8d1efd7a.png))
+
+#### <a id="disable-logging">Q:</a> Can I disable history logging for a specific user/library?
+**A:** You can control which users/libraries will get logged by going to the Users or Libraries page, going into "Edit mode" and clicking on the "Toggle History" icon beside each user or library you want to enable or disable.
 
 ---
 
