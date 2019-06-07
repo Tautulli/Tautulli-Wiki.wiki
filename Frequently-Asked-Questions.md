@@ -35,7 +35,7 @@
 * [I can see the streams on the homepage, but nothing is being logged.](#history-q3)
 * [Do I need to keep Tautulli running to record history?](#history-q4)
 * [Can Tautulli import history from before it was installed?](#history-q5)
-* [Watch history isn't showing up under "Last Watched" on the homepage.](#history-q6)
+* [Watch history isn't showing up under "Recently Watched" on the homepage.](#history-q6)
 * [After resuming a media item, it shows up as two plays in Tautulli.](#history-q7)
 * [The logs keep telling me "Failed to write sessionKey XX ratingKey YY to the database. Will try again on the next pass."](#history-q8)
 * [Can I see which items in my libraries are the *least watched*?](#history-q9)
@@ -365,8 +365,8 @@ _Note:_ If you are experiencing errors in the log, such as the [`DatabaseError: 
 
 Although Plex _does_ keep some information in their database, it is nowhere near detailed enough to build the level of history that Tautulli keeps, the above tools keep enough information to build partial records from.
 
-#### <a id="history-q6">Q:</a> Watch history isn't showing up under "Last Watched" on the homepage.
-**A:** "Last Watched" only shows history that is considered as "watched" (exceed the watched percent that you specify in the settings).
+#### <a id="history-q6">Q:</a> Watch history isn't showing up under "Recently Watched" on the homepage.
+**A:** "Recently Watched" only shows history that is considered as "watched" (exceed the watched percent that you specify in the settings).
 
 #### <a id="history-q7">Q:</a> After resuming a media item, it shows up as two plays in Tautulli.
 **A:** Re-Enable "Group Successive Play History" in Settings > General > <kbd>Show Advanced</kbd> button.
