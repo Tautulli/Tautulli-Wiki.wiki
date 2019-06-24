@@ -85,12 +85,12 @@ TLS:             [✓] checked
 
 Facebook has blocked all non approved applications from posting to a group programmatically. Although Tautulli shouldn't be against their terms, they are refusing to approve any app that can do this.
 
-There are currently two known workarounds:
-* You can use [this script](https://gist.github.com/spuniun/56624e1464c621c91e52f88e03321582) by [@spuniun](https://github.com/spuniun) to post directly. See the [Custom Scripts](Custom-Scripts) page for help setting it up.
-* Zapier also allows posting to Facebook, see [their agent guide](Notification-Agents-Guide#zapier) for how to set this up. See [here](https://i.imgur.com/rcWtoZk.png) for an example Facebook configuration within Zapier.
+There only currently known workaround is that Zapier also allows posting to Facebook, see [their agent guide](Notification-Agents-Guide#zapier) for how to set this up. See [here](https://i.imgur.com/rcWtoZk.png) for an example Facebook configuration within Zapier.
 
 <details>
 <summary>Old, non-working instructions</summary>
+
+[This script](https://gist.github.com/spuniun/56624e1464c621c91e52f88e03321582) by [@spuniun](https://github.com/spuniun) could be used to post directly, however Facebook has started banning accounts using it so it has been removed from the recommended methods. See the [Custom Scripts](Custom-Scripts) page for help setting it up.
 
 **Note:** Facebook has [redone their app approval process](https://developers.facebook.com/blog/post/2018/05/01/enhanced-developer-app-review-and-graph-api-3.0-now-live/), as such **all** apps _must_ go through the approval process fully before they will work again. To workaround this you can send notifications via email to the groups secret email address from an account that is in the group.
 
