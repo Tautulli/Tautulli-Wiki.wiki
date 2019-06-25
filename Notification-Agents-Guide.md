@@ -72,7 +72,7 @@ TLS:             [✓] checked
 * **Note:** If you use 2-factor authentication, then you will need to generate an app password [here](https://account.live.com/proofs/AppPassword).
 
 ```
-SMTP Server:     smtp-mail.outlook.com
+SMTP Server:     smtp.office365.com
 SMTP Port:       587
 SMTP User:       YourEmail@outlook.com
 SMTP Password:   Your Outlook password or app password
