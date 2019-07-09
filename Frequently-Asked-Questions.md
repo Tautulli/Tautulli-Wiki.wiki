@@ -7,7 +7,7 @@
 * [I forgot my username and/or password!](#general-q3)
 * [I can't reach the web interface!](#general-q4)
 * [Tautulli is not updating, it just goes back to the homepage without updating.](#general-q5)
-* [When I try to update Tautulli, it keeps telling me "Please, commit your changes or stash them before you can merge."](#general-q6)
+* [When I try to update Tautulli, it keeps telling me "Please commit your changes or stash them before you can merge."](#general-q6)
 * [What does the warning "Unable to retrieve data" mean? Is this a problem?](#general-q7)
 * [My libraries are duplicated! How do I remove them?](#general-q8)
 * [How can I access Tautulli outside my home network?](#general-q9)
@@ -128,7 +128,7 @@ If you are running Tautulli as a dedicated user as is recommended in the [Daemon
 sudo chown -R tautulli:tautulli /path/to/Tautulli
 ```
 
-#### <a id="general-q6">Q:</a> When I try to update Tautulli, it keeps telling me "Please, commit your changes or stash them before you can merge."
+#### <a id="general-q6">Q:</a> When I try to update Tautulli, it keeps telling me "Please commit your changes or stash them before you can merge."
 **A:** See the answer to the previous question.
 
 #### <a id="general-q7">Q:</a> What does the warning "Unable to retrieve data" mean? Is this a problem?
