@@ -291,9 +291,9 @@ There only currently known workaround is that Zapier also allows posting to Face
 ### <a id="zapier">Zapier</a>
 
 1. Go to Zapier and [`Make a Zap`](https://zapier.com/app/editor).
-1. Choose a Trigger App as "Webhooks by Zapier", and Select Webhooks by Zapier Trigger as "Catch Hook".
-1. Skip ahead to Test this Setup, copy the **Zapier Webhook URL** and fill in the Tautulli setting.
-1. Click the `Send Test Data` button in Tautulli, then click `Ok, I did this` in Zapier.
-1. Choose an Action App as whichever service you want, and follow the instructions to connect the server.
+1. For "When this happens...", Choose App as "Webhooks by Zapier", and Choose Trigger as "Catch Hook", then click `Continue`.
+1. Copy the **Custom Webhook URL** and fill in the Tautulli setting, then click `Continue` in Zapier.
+1. Click `Test & Review` in Zapier, then click the `Send Test Data` button in Tautulli. A new hook will show up in Zapier with test data from Tautulli. Once everything is okay, click `Done Editing`.
+1. For "Do this...", Choose App as whichever service you want, and follow the instructions to connect the service.
 1. Set Up Template using the values `Body`, `Subject`, `Action`, `Provider Name`, `Provider Link`, `Plex URL`, and `Poster URL`. These values will all be filled in by Tatutulli.
 1. Make sure your Zap is turned `on` in the top right.
