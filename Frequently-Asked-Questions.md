@@ -521,6 +521,10 @@ _Note: Your folder can be located anywhere Tautulli has access to, but the file 
 
 After you have that set up, you need to tell Tautulli to use the new template. Do this by filling in the **full** path to the folder you created above in the Settings > Notifications & Newsletters > <kbd>Show Advanced</kbd> button > [Custom Newsletter Template Folder](https://github.com/Tautulli/Tautulli-Wiki/wiki/images/newsletter_custom_template_folder.png) option.
 
+You can view all the raw JSON data available to be used in the newsletter template by adding `&raw=true` to the newsletter preview URL. For example:
+
+    http://localhost:8181/newsletter_preview?newsletter_id=1&raw=true
+
 ---
 
 ### Windows
