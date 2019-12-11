@@ -12,7 +12,7 @@
 * [My libraries are duplicated! How do I remove them?](#general-q8)
 * [How can I access Tautulli outside my home network?](#general-q9)
 * [Why does Tautulli not work with my reverse proxy setup?](#general-q10)
-* [I need to reinstall Tautulli. Can I keep my history and statistics?](#general-q11)
+* [I need to move/reinstall Tautulli. Can I keep my history and statistics?](#general-q11)
 * [Help! I accidentally deleted a user/library! How can I add it back?](#general-q12)
 * [Can I import my history from PlexWatch/Plexivity?](#general-q13)
 * [Where can I find my Tautulli logs?](#general-q14)
@@ -192,7 +192,7 @@ location /tautulli/ {
 
 Don't forget to clear your web browser's cache *every* time you update your web server configuration.
 
-#### <a id="general-q11">Q:</a> I need to reinstall Tautulli. Can I keep my history and statistics?
+#### <a id="general-q11">Q:</a> I need to move/reinstall Tautulli. Can I keep my history and statistics?
 **A:** Yes, all you need to do is copy your `tautulli.db` database file somewhere safe (make sure Tautulli is shut down when doing this). Then after reinstalling, place the file back inside the Tautulli folder before starting up Tautulli again. This will work between any OS.
 
 Although not necessary to keep the history and statistics, you can also copy the `config.ini` file, although you will need to edit any file and folder paths within the configuration to point to their new location.
