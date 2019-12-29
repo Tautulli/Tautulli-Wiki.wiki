@@ -11,6 +11,7 @@ Something isn't working properly?
 * [[Frequently Asked Questions]]
 * [[Notification Agents Guide]]
 * [[Custom Notification Conditions]]
+* [[3rd Party APIs Guide]]
 * [[Debugging]]
 
 Looking to extend your Tautulli functionality?
