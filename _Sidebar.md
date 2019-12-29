@@ -4,7 +4,7 @@
 * [[Asking for Support]]
 * [[Frequently Asked Questions]]
 * [[Notification Agents Guide]]
-* [[Custom Notification Conditions]
+* [[Custom Notification Conditions]]
 * [[3rd Party APIs Guide]]
 * [[Debugging]]
 * [[Custom Scripts]]
