@@ -265,7 +265,7 @@ There only currently known workaround is that Zapier also allows posting to Face
 1. Create a new Public Channel in Telegram.
 1. Go to Manage Channel and add your bot to the Administrators.
 1. Add a "Link" to your channel. This is your channel username (e.g. `t.me/<CHANNEL_USERNAME>`).
-1. Copy the **Channel Username** and fill in the Tautulli setting.
+1. Copy the **Channel Username** and fill in the Tautulli setting. Don't forget the at sign `@` in the Channel Username.
 
 ---
 
