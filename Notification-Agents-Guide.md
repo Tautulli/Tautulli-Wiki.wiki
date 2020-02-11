@@ -258,14 +258,14 @@ There only currently known workaround is that Zapier also allows posting to Face
 
 1. Create a new group chat with your bot and [`@IDBot`](https://telegram.me/myidbot).
 1. Message [`@IDBot`](https://telegram.me/myidbot) in the group with the command `/getgroupid` to get your **Group ID**.
-1. Copy the **Group ID** and fill in the Tautulli setting. Don't forget the hyphen `-` in the Group ID.
+1. Copy the **Group ID** and fill in the Tautulli setting. Don't forget the hyphen (`-`) in the Group ID.
 
 **Sending Messages to a Channel**
 
 1. Create a new Public Channel in Telegram.
 1. Go to Manage Channel and add your bot to the Administrators.
 1. Add a "Link" to your channel. This is your channel username (e.g. `t.me/<CHANNEL_USERNAME>`).
-1. Copy the **Channel Username** and fill in the Tautulli setting. Don't forget the at sign `@` in the Channel Username.
+1. Copy the **Channel Username** and fill in the Tautulli setting. Don't forget the at sign (`@<CHANNEL_USERNAME>`) in the Channel Username.
 
 ---
 
