@@ -63,6 +63,7 @@
 * [I'm seeing a "The PyCryptodome library is missing." message!](#notifications-pycryptodome)
 * [Notifications are sending the wrong text/sending the default text.](#notifications-text-ignored)
 * [How do I override the Python version in a script?](#notifications-override-python)
+* [My recently added notifications are not sending and the logs say "Not notifying again".](#notifications-not-notifying-again)
 
 ## Newsletters
 
@@ -489,6 +490,9 @@ Examples:
   * If you wanted to run a Python 3 script, _without_ the `PYTHONPATH` changes from Tautulli you would set the arguments to `nopythonpath python3 the other arguments`.
 
   * If you wanted to run a Python 2 script with python2 instead of python and _use_ the bundled libraries from Tautulli, you would set the arguments to `python2 the other arguments`.
+
+#### <a id="notifications-not-notifying-again">Q:</a> My recently added notifications are not sending and the logs say "Not notifying again".
+**A:** Same as the FAQ answer [here](#move-media).
 
 ---
 
