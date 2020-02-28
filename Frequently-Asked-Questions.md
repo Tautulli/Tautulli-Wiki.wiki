@@ -49,6 +49,15 @@
 * [Why don't my lights turn on when I stop playback?](#stop-lights)
 * [Can I disable history logging for a specific user/library?](#disable-logging)
 
+## Live TV
+
+* [Why do I suddenly have a "Live TV" library?](#livetv-library)
+* [Why don't I see the "Live TV" library?](#livetv-library-missing)
+* [I played multiple shows on Live TV but Tautulli says I only watched one show the entire time.](#livetv-rollover)
+* [How do I disable history logging for Live TV?](#livetv-disable-logging)
+* [Can I view the history for an entire TV show I watched on Live TV similar to TV shows in my own library?](#livetv-show-history)
+* [How do I hide Live TV on the Graphs page?](#livetv-hide-graphs)
+
 ## Notifications
 
 * [I can't get Notifications working! Is there a magic trick?](#notifications-q1)
@@ -435,6 +444,28 @@ To disable this filtering, allowing all events to always go through, you need to
 
 #### <a id="disable-logging">Q:</a> Can I disable history logging for a specific user/library?
 **A:** You can control which users/libraries will get logged by going to the Users or Libraries page, going into "Edit mode" and clicking on the "Toggle History" icon beside each user or library you want to enable or disable.
+
+---
+
+### Live TV
+
+#### <a id="livetv-library">Q:</a> Why do I suddenly have a "Live TV" library?
+**A:** This "fake" library is used to collect all the Live TV history together. If you don't want to see this then you can go to the Libraries page, click on the "Edit Mode" button, delete the library, and it will not reappear again. If in the future you want to re-enable the library, then you will need to [undelete](#general-q12) the library (`section_id=999999`). Note that, just like any other library, deleting the Live TV library will prevent history from being recorded while it is deleted.
+
+#### <a id="livetv-library-missing">Q:</a> Why don't I see the "Live TV" library?
+**A:** The "Live TV" library will only show up the first time you play Live TV in Plex. If you deleted the library, then see the previous answer to add it back.
+
+#### <a id="livetv-rollover">Q:</a> I played multiple shows on Live TV but Tautulli says I only watched one show the entire time.
+**A:** This depends on the client you were using to watch Live TV. Some Plex clients (e.g. Plex Web) will update your Plex Media Server's API when Live TV rolls over into the next show. In this case Tautulli will correctly split the history into separate shows. However, some Plex clients (e.g. Apple TV) do not update your Plex Media Server's API so there is no way for Tautulli to know the show changed. Once this is fixed by Plex, it will automatically work correctly in Tautulli.
+
+#### <a id="livetv-disable-logging">Q:</a> How do I disable history logging for Live TV?
+**A:** History logging can be disabled like any other library. Go to the Libraries page, click on the "Edit Mode" button, and click on the "Toggle History" icon for the libraries you wish to disable history logging.
+
+#### <a id="livetv-show-history">Q:</a> Can I view the history for an entire TV show I watched on Live TV similar to TV shows in my own library?
+**A:** No, this is currently not possible. You can only view history for a single episode at a time on the info pages.
+
+#### <a id="livetv-hide-graphs">Q:</a> How do I hide Live TV on the Graphs page?
+**A:** Click on the graph legends to hide the series from the graphs. The graph series visibility is stored in your browser so this will need to be done for each browser that you use.
 
 ---
 
