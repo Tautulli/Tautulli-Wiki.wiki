@@ -1,0 +1,1 @@
+If you scan the QR code in Tautulli but the app fails to register (register window does not automatically close) make sure any filtering or ad blocking services like [Pi-hole](https://pi-hole.net/) are allowing onesignal.com
