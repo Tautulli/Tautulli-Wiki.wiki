@@ -121,8 +121,15 @@ _Note: If your password is encrypted in the config file, you will have to delete
 **A:** Shut down Tautulli and open the Tautulli `config.ini` file with your preferred text editor, search for the lines that begin with `http_host`, `http_port`, and `http_root` and remove the entire line. You should also remove the line for `enable_https` from the file. After you have removed these lines from `config.ini`, go ahead and start Tautulli. It will listen on the default IP address and port (`http://localhost:8181`).
 
 #### <a id="general-q5">Q:</a> Tautulli is not updating, it just goes back to the homepage without updating.
-**A:** When you try you Tautulli and you get the message "A newer version (vX.Y.ZZ) is available", but updating doesn't actually apply the update it's possible your local `git` repository has gotten out of sync in a manner that Tautulli can't automatically repair. Note that the following only applies if you installed Tautulli using `git`.
-To fix this first **Shutdown Tautulli**, then run the following commands from the command line/shell in the Tautulli folder.
+**A:** When you try you Tautulli and you get the message "A newer version (vX.Y.ZZ) is available", but updating doesn't actually update Tautulli there are two ways you can solve the problem, depending on how you installed Tautulli.
+
+##### Git based installation
+
+If you installed Tautulli by cloning the `git` repository, it's possible your local `git` repository has gotten out of sync in a manner that Tautulli can't automatically update from.
+
+If you are running Tautulli v2.2.0 or newer you can have Tautulli attempt to fix this itself by going to Settings -> General -> [Show Advanced] -> Repair Git Install -> Reset. This will attempt to automatically run the commands described below for you, cleaning up some common issues.
+
+If you are running an older version of Tautulli, or the above didn't work, you will need to manually fix this. First **Shutdown Tautulli**, then run the following commands from the command line/shell in the Tautulli folder.
 ```sh
 git remote set-url origin https://github.com/Tautulli/Tautulli.git
 git fetch origin
@@ -136,6 +143,17 @@ If you are running Tautulli as a dedicated user as is recommended in the [Daemon
 ```sh
 sudo chown -R tautulli:tautulli /path/to/Tautulli
 ```
+
+##### ZIP install
+
+If you instead installed Tautulli by simply downloading the current release archive, the steps are simpler:
+1. Download the [current release](https://github.com/Tautulli/Tautulli/releases)
+2. Shut down Tautulli
+3. Extract the current release to the same location where you previously extracted it
+    * Note: You should be _replacing_ the existing files, if you are prompted about this please select to replace the files!
+4. If needed, ensure the permissions are correct
+    * For example: `sudo chown -R tautulli:tautulli /path/to/Tautulli`
+5. Start Tautulli
 
 #### <a id="general-q6">Q:</a> When I try to update Tautulli, it keeps telling me "Please commit your changes or stash them before you can merge."
 **A:** See the answer to the previous question.
