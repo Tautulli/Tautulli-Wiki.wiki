@@ -5,11 +5,10 @@
 ### Operating Systems:
 
 * [Windows](#windows)
-* [Linux (systemd)](#linux-systemd)
+* [macOS](#macos)
+* [Linux](#linux)
 * [FreeBSD](#freebsd)
 * [FreeNAS](#freenas)
-* [macOS](#macos)
-* [Ubuntu (<15.10)](#ubuntu-1510)
 
 ----
 
@@ -86,7 +85,7 @@ If you need to specify a version of Python, edit `com.Tautulli.tautulli.plist`
       launchctl unload ~/Library/LaunchAgents/com.Tautulli.tautulli.plist
 
 
-## Linux (systemd)
+## Linux
 
 Use the following service script for CentOS, Fedora, Debian, Ubuntu, etc. that uses systemd. The instructions are in the script file.
 * https://github.com/Tautulli/Tautulli/blob/master/init-scripts/init.systemd
@@ -131,8 +130,6 @@ Optional:
 
 ## FreeNAS
 
-Instructions by [Supa on the FreeNAS forums](https://forums.freenas.org/index.php?threads/how-to-install-plexpy-in-a-freenas-9-3-jail.38589/#post-234202).
-
 This assumes Tautulli is installed to `/usr/local/share/Tautulli` as per installation instructions, and user is `root`.
 
 To automate the Tautulli script just do this in the jail shell (in root directory):
@@ -171,26 +168,3 @@ Optional:
 * Run from another directory:
 
       sysrc tautulli_dir="DIRECTORY"
-
-
-## Ubuntu (<15.10)
-
-This installation assumes Tautulli is installed to `/opt/Tautulli`. Make sure all paths are correct and accessible. A common mistake is that a daemon user has no read and/or write permissions.
-
-For other versions of Ubuntu:
-* Make sure Tautulli is shutdown. `Tautulli > Settings > Shutdown`
-
-      cd /opt/Tautulli
-      sudo touch /etc/default/tautulli
-
-* Optional:
-
-      sudo adduser --system --no-create-home tautulli
-      sudo chown tautulli:nogroup -R /opt/Tautulli
-
-* Adjust settings in `/etc/default/tautulli`. See the comments in [`/opt/Tautulli/init-scripts/init.ubuntu`](https://github.com/Tautulli/Tautulli/blob/master/init-scripts/init.ubuntu) for the list of parameters.
-
-      sudo chmod +x /opt/Tautulli/init-scripts/init.ubuntu
-      sudo cp /opt/Tautulli/init-scripts/init.ubuntu /etc/init.d/tautulli
-      sudo update-rc.d tautulli defaults
-      sudo service tautulli [start | stop | reload | restart]
