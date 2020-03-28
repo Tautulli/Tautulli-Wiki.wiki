@@ -5,10 +5,10 @@
 ### Operating Systems:
 
 * [Windows](#windows)
+* [macOS](#macos)
 * [Linux](#linux)
 * [FreeBSD](#freebsd)
 * [FreeNAS](#freenas)
-* [macOS](#macos)
 * [Docker](#docker)
 * [Synology](#synology)
 * [Western Digital](#western-digital) (Third party)
