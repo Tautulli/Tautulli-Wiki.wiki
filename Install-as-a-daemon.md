@@ -140,7 +140,7 @@ To automate the Tautulli script just do this in the jail shell (in root director
 
 * Copy init script:
 
-      cp /usr/local/share/Tautulli/init-scripts/init.freenas /usr/local/etc/rc.d/tautulli
+      cp /usr/local/share/Tautulli/init-scripts/init.freebsd /usr/local/etc/rc.d/tautulli
 
 * Set user to run:
 
