@@ -210,7 +210,7 @@ _Optional_: If you want to be able to view the Plex logs inside Tautulli you wil
 
 1. Go to **Control Panel - Shared Folders**
 2. Edit the `Plex` share.
-3. Add your username as **R/W** permission
+3. Add your username as **R** permission
 4. Save the changes
 
 Obviously, the important folder here is `/root/docker/tautulli/config`. You should ensure that the permissions on this folder allows the user you picked earlier, and will set later, has _full_ rights to the folder. You can fix the permissions by right-clicking on your folders and going to `Properties` and then the `Permission` tab. Assign the appropriate user/group Full Control and if necessary Enable the option *Apply to this folder, sub-folders and files*.
