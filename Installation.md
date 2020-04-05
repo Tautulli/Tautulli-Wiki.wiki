@@ -217,7 +217,7 @@ Obviously, the important folder here is `/root/docker/tautulli/config`. You shou
 
 You may need to restart your DiskStation for the change to take effect.
 
-Next, back in the Docker window, double click your `tautulli/tautulli:latest` image to open the *Create Container* window. On the first menu, name your container whatever you want as long as it is identifiable to you and enable [*Execute container using high privilege*](https://github.com/Tautulli/Tautulli-Wiki/wiki/images/high_privilege_container.png). Next, click *Advanced Settings* to open a new window. Next, follow the instructions for the following tabs:
+Next, back in the Docker window, double click your `tautulli/tautulli:latest` image to open the *Create Container* window. On the first menu, name your container whatever you want as long as it is identifiable to you. Next, click *Advanced Settings* to open a new window. Next, follow the instructions for the following tabs:
 
 - **Advanced Settings**:
     - Enable *Enable auto-restart*
