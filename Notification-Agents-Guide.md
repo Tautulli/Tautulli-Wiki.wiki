@@ -15,6 +15,7 @@
 * [MQTT](#mqtt)
 * [Notify My Android](#nma)
 * [Plex Home Theater](#plex)
+* [Plex Android / iOS App](#plexmobileapp)
 * [Prowl](#prowl)
 * [Pushbullet](#pushbullet)
 * [Pushover](#pushover)
@@ -197,6 +198,25 @@ There only currently known workaround is that Zapier also allows posting to Face
 1. Fill in the **Username** and **Password**, if required, in the Tautulli settings.
 
 ---
+
+### <a id="plexmobileapp">Plex Android / iOS App</a>
+
+1. Open the Plex Android or iOS app, go to Settings > Notifications and enable the following notifications matching the triggers in the Tautulli notification agent:
+    1. **New Content Added to Library** - Tautulli trigger: Recently Added
+        * Note: Make sure to *uncheck* all libraries for the server connected to Tautulli.
+    1. **Playback Started** - Tautulli trigger: Playback Start
+        * Note: Make sure to *uncheck* the server and all users connected to Tautulli.
+    1. **New Devices** - Tautulli trigger: User New Device
+        * Note: Make sure to *uncheck* the server connected to Tautulli.
+
+**Note:** The user(s) receiving the notifications must have notifications enabled for the matching Tautulli triggers in their Plex mobile app.
+
+**Note:** The user(s) must *uncheck* all the servers, libraries, and users connected to Tautulli in the Plex mobile app settings otherwise they may receive duplicate notifications from Plex and Tautulli. Use the [custom notification agent conditions](Custom-Notification-Conditions) in Tautulli to filter the notifications instead.
+
+**Note:** Push notifications do not need to be enabled in your Plex server Settings > General page. However, you may leave it enabled to receive the other notifications types from Plex (new server shared with you, new item on deck, database corruption detected, database backed up, etc.).
+
+---
+
 ### <a id="prowl">Prowl</a>
 
 1. Go to [Prowl](https://www.prowlapp.com/api_settings.php), and generate a new API key by clicking `Generate Key`.
