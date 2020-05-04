@@ -208,6 +208,7 @@ There only currently known workaround is that Zapier also allows posting to Face
         * Note: Make sure to *uncheck* the server and all users connected to Tautulli.
     1. **New Devices** - Tautulli trigger: User New Device
         * Note: Make sure to *uncheck* the server connected to Tautulli.
+1. Send a Test Notification from Tautulli and you should receive one test notification *for each notification* you have enabled in the Plex App.
 
 **Note:** The user(s) receiving the notifications must have notifications enabled for the matching Tautulli triggers in their Plex mobile app.
 
