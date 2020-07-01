@@ -1,6 +1,7 @@
 ### Operating Systems:
 
 * [Windows and macOS](#windows-and-macos)
+* [Linux / FreeBSD / FreeNAS](#linux--freebsd--freenas)
 
 ----
 
@@ -27,3 +28,10 @@
     * **Warning**: Make sure to remove any previous Tautulli shortcut from your startup folder or task in Windows Task Scheduler on Windows, or `.plist` files in your `LaunchAgents` folder on macOS, to prevent conflicts with the Tautulli setting!
 
 * To update Tautulli using the app installer, just download and run the new installer when a new update is available.
+
+
+## Linux / FreeBSD / FreeNAS
+
+* Depending on how you have Python 2 or 3 installed on your system, Tautulli _may_ fail to start up as a daemon and you might need to create a symlink to your `python` environment path.
+  * To create a symlink: `ln -s python3.7 /usr/local/bin/python` (replace `python3.7` with your version of Python)
+  * Check your `python` variable: `python -V`
