@@ -17,7 +17,7 @@
 
 ## Windows
 
-* Download and run the latest Windows exe installer from the [Release page](https://github.com/Tautulli/Tautulli/releases/latest).
+* Download and run the latest Windows `.exe` installer from the [Release page](https://github.com/Tautulli/Tautulli/releases/latest).
 
 <details>
 <summary>Alternate installation instructions</summary>
@@ -49,7 +49,7 @@
 
 ## macOS
 
-* Download and run the latest MacOS pkg installer from the [Release page](https://github.com/Tautulli/Tautulli/releases/latest).
+* Download and run the latest MacOS `.pkg` installer from the [Release page](https://github.com/Tautulli/Tautulli/releases/latest).
 
 <details>
 <summary>Alternate installation instructions</summary>
