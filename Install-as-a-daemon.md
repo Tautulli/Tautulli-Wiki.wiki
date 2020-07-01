@@ -14,6 +14,13 @@
 
 ## Windows
 
+* Running Tautulli in the background on startup can be enabled in the Tautulli Settings > Web Interface.
+
+* **Warning**: Make sure to remove any previous Tautulli shortcut from your startup folder or task in Windows Task Scheduler (see deprecated instructions below) to prevent conflicts with the Tautulli setting!
+
+<details>
+<summary>Deprecated instructions</summary>
+
 ### Interactive
 This will start Tautulli in the background when you login to Windows without the command prompt.
 
@@ -60,8 +67,16 @@ This will start Tautulli in the background when your computer starts, regardless
 * Double click on the task, then [click "Run" on the right hand side](https://github.com/Tautulli/Tautulli-Wiki/wiki/images/click_run_on_right.png). The status will change the "Running".
 * Once Tautulli has started, the [status should change back to "Ready" and the last run result should say "The operation completed successfully (0x0)"](https://github.com/Tautulli/Tautulli-Wiki/wiki/images/status_is_ready.png).
 * In your Windows Task Manager, there should be a ["pythonw.exe" background process running](https://github.com/Tautulli/Tautulli-Wiki/wiki/images/pythonw_background_process.png).
+</details>
 
 ## macOS
+
+* Running Tautulli in the background on startup can be enabled in the Tautulli Settings > Web Interface.
+
+* **Warning**: Make sure to remove any previous Tautulli `.plist` files in your `LaunchAgents` folder (see deprecated instructions below) to prevent conflicts with the Tautulli setting!
+
+<details>
+<summary>Deprecated instructions</summary>
 
 Tested on Mac OS X 10.11.3. Assumes Tautulli is installed to `/Applications/Tautulli`
 
@@ -83,6 +98,7 @@ If you need to specify a version of Python, edit `com.Tautulli.tautulli.plist`
 * To stop Tautulli run the following command:
 
       launchctl unload ~/Library/LaunchAgents/com.Tautulli.tautulli.plist
+</details>
 
 
 ## Linux
@@ -96,6 +112,14 @@ Use the following service script for CentOS, Fedora, Debian, Ubuntu, etc. that u
 This assumes Tautulli is installed to `/usr/local/share/Tautulli` as per installation instructions, and user is `tautulli`. You can make your own user using: `sudo adduser`
 
 * Make sure Tautulli is shutdown. `Tautulli > Settings > Shutdown`
+* Check `python3` exists (it should say `Python 3.7.X`):
+
+      python3 -V
+
+  * If `python3` is not found, then run:
+
+        ln -s /usr/local/bin/python3.7 /usr/local/bin/python3
+
 * Ensure user permissions are correct:
 
       sudo chown -R tautulli:tautulli /usr/local/share/Tautulli
@@ -137,6 +161,14 @@ To automate the Tautulli script just do this in the jail shell (in root director
 * Ensure user permissions are correct:
 
       chown -R root:wheel /usr/local/share/Tautulli
+
+* Check `python3` exists (it should say `Python 3.7.X`):
+
+      python3 -V
+
+  * If `python3` is not found, then run:
+
+        ln -s /usr/local/bin/python3.7 /usr/local/bin/python3
 
 * Copy init script:
 
