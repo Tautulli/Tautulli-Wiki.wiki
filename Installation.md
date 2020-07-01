@@ -49,7 +49,7 @@
 
 ## macOS
 
-* Download and run the latest MacOS `.pkg` installer from the [Release page](https://github.com/Tautulli/Tautulli/releases/latest).
+* Download and run the latest macOS `.pkg` installer from the [Release page](https://github.com/Tautulli/Tautulli/releases/latest).
 
 <details>
 <summary>Alternate installation instructions</summary>
