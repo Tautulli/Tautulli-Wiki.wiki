@@ -1,7 +1,3 @@
-### This guide assume you have [Python 2.7](https://www.python.org/downloads/release/python-2717/) installed already. Python 3.x is not supported.
-
-----
-
 ### Operating Systems:
 
 * [Windows](#windows)
@@ -21,16 +17,20 @@
 
 ## Windows
 
-* Install the latest version of [Python 2.7.18](https://www.python.org/downloads/release/python-2718/). Download the `Windows x86-64 MSI installer` and complete the installation with all the default options.
+* Download and run the latest Windows exe installer from the [Release page](https://github.com/Tautulli/Tautulli/releases/latest).
 
-* Method 1 (easy):
+<details>
+<summary>Alternate installation instructions</summary>
+
+* Download the latest version of [Python](https://www.python.org/downloads/) and complete the installation with all the default options.
+
+* Option 1 (easy):
   * Download Tautulli from GitHub: https://github.com/Tautulli/Tautulli/zipball/master
   * Extract the ZIP file.
-  * Double click `Tautulli.py`.
+  * Double click `start.bat` to run Tautulli.
   * Tautulli will be loaded in your browser or listening on http://localhost:8181.
-  * To run Tautulli in the background on startup without the console window, refer to [Install as a daemon](Install-as-a-daemon#windows).
 
-* Method 2 (preferred):
+* Option 2 (preferred):
   > **NOTE**: This will install extra shell extensions and make adjustments to your path environment.
 
   * Go to https://gitforwindows.org/ and download `git`.
@@ -43,42 +43,42 @@
   * Click "Clone".
   * When it's finished a Git Gui windows will appear, just close this Window.
   * Browse to where you cloned the Tautulli repository (e.g. `C:\Tautulli`) in Windows Explorer.
-  * Double click `Tautulli.py` to start Tautulli.
+  * Double click `start.bat` to run Tautulli.
   * Tautulli will be loaded in your browser or listening on http://localhost:8181.
-  * To run Tautulli in the background on startup without the console window, refer to [Install as a daemon](Install-as-a-daemon#windows).
-
+</details>
 
 ## macOS
 
+* Download and run the latest MacOS pkg installer from the [Release page](https://github.com/Tautulli/Tautulli/releases/latest).
+
+<details>
+<summary>Alternate installation instructions</summary>
+
 Tautulli will be installed to `/Applications/Tautulli`
 
-* Method 1 (easy):
+* Option 1 (easy):
   * Download Tautulli from GitHub: https://github.com/Tautulli/Tautulli/zipball/master
   * Extract the zip to `/Applications/Tautulli`. Make sure you extract the files directly in the root.
   * Open a terminal
   * Type: `cd /Applications/Tautulli`
-* Method 2 (preferred):
+* Option 2 (preferred):
   * Open a terminal
   * Install Git. This can be done via `xcode-select --install`
   * Type: `cd /Applications/`
   * Type: `git clone https://github.com/Tautulli/Tautulli.git`
   * Type: `cd Tautulli`
-* Type: `python Tautulli.py` to start Tautulli
+* Type: `./start.sh` to run Tautulli.
 * Tautulli will be loaded in your browser or listening on http://localhost:8181.
-* To run Tautulli in the background on startup, refer to [Install as a daemon](Install-as-a-daemon#macos)
-
+</details>
 
 ## Linux
 
 Tautulli will be installed to `/opt/Tautulli`.
 
 * Open a terminal
-* Install Git
-  * Ubuntu/Debian: `sudo apt-get install git-core`
-  * Fedora: `sudo yum install git`
-* Install prerequisites:
-  * Ubuntu/Debian: `sudo apt-get install python python-setuptools tzdata`
-  * Fedora: `sudo yum install python python2-setuptools`
+* Install prerequisites
+  * Ubuntu/Debian: `sudo apt-get install git-core python3`
+  * Fedora: `sudo yum install git python3`
 * Type: `cd /opt`
 * Type: `sudo git clone https://github.com/Tautulli/Tautulli.git`
 * Optional:
@@ -86,7 +86,7 @@ Tautulli will be installed to `/opt/Tautulli`.
   * CentOS/Fedora: `sudo adduser --system --no-create-home tautulli`
   * `sudo chown tautulli:tautulli -R /opt/Tautulli`
 * Type: `cd Tautulli`
-* Type: `python Tautulli.py` to start Tautulli
+* Type: `python3 Tautulli.py` to run Tautulli.
 * Tautulli will be loaded in your browser or listening on http://localhost:8181
 * To run Tautulli in the background on startup, refer to [Install as a daemon](Install-as-a-daemon#linux-systemd)
 
@@ -97,7 +97,7 @@ Tautulli will be installed to `/usr/local/share/Tautulli`.
 
 * Open a terminal
 * Install prerequisites:
-`sudo pkg install python2 py27-setuptools py27-sqlite3 py27-openssl py27-pycryptodome security/ca_root_nss git-lite`
+`sudo pkg install python37 py37-setuptools py37-sqlite3 py37-openssl py37-pycryptodomex security/ca_root_nss git-lite`
 * Type: `cd /usr/local/share/`
 * Type: `sudo git clone https://github.com/Tautulli/Tautulli.git`
 * Fix permissions:
@@ -107,21 +107,19 @@ Tautulli will be installed to `/usr/local/share/Tautulli`.
     _OR_
     * If using the pkg version of plexmediaserver use: `sudo chown -R plex:plex Tautulli`
 * Type: `cd Tautulli`
-* Type: `python2 Tautulli.py` to start Tautulli
+* Type: `python3.7 Tautulli.py` to run Tautulli.
 * Tautulli will be loaded in your browser or listening on http://localhost:8181
 * To run Tautulli in the background on startup, refer to [Install as a daemon](Install-as-a-daemon#freebsd)
 
 
 ## FreeNAS
 
-Instructions by [Supa on the FreeNAS forums](https://forums.freenas.org/index.php?threads/how-to-install-plexpy-in-a-freenas-9-3-jail.38589/#post-234202).
-
 Tautulli will be installed to `/usr/local/share/Tautulli`.
 
 * Create a new jail for Tautulli (you can also install it within the PMS jail if you wish)
 * Open the jail shell.
 * Install prerequisites:
-`pkg install python2 py27-setuptools py27-sqlite3 py27-openssl py27-pycryptodome security/ca_root_nss git-lite`
+`pkg install python37 py37-setuptools py37-sqlite3 py37-openssl py37-pycryptodomex security/ca_root_nss git-lite`
 * Type: `cd /usr/local/share/`
 * Type: `git clone https://github.com/Tautulli/Tautulli.git`
 * Fix permissions:
@@ -129,7 +127,7 @@ Tautulli will be installed to `/usr/local/share/Tautulli`.
     _OR_
     * Allow only a certain user to run: `chown -R user:group Tautulli`
 * Type: `cd Tautulli`
-* Type: `python2 Tautulli.py` to start Tautulli
+* Type: `python3.7 Tautulli.py` to run Tautulli.
 * You should be able to access Tautulli from your computer by going to `http://[JAIL-IP]:8181`. You can find the jail's IP address using `ifconfig`.
 * To run Tautulli in the background on startup, refer to [Install as a daemon](Install-as-a-daemon#freenas)
 
@@ -138,34 +136,49 @@ Tautulli will be installed to `/usr/local/share/Tautulli`.
 
 ### Usage
 
-```
+* To create the container:
+```sh
 docker create \
   --name=tautulli \
   -v <path to data>:/config \
-  -v <path to plexlogs>:/plex_logs:ro \
   -e PGID=<gid> -e PUID=<uid>  \
   -e TZ=<timezone> \
   -p 8181:8181 \
   tautulli/tautulli
 ```
-For shell access while the container is running run `docker exec -it tautulli bash`.
+* To start the container:
+```sh
+docker start tautulli
+```
+* To update the container it must be removed and recreated:
+```sh
+# Stop the Tautulli container
+docker stop tautulli
+# Remove the Tautulli container
+docker rm tautulli
+# Pull the latest update
+docker pull tautulli/tautulli
+# Recreate the Tautulli container with the same parameters as before
+docker create ...
+# Start the Tautulli container
+docker start tautulli
+```
 
 ### Parameters
 
 Parameters are split into two halves separated by a colon. The left side represents the host and the right side the container.
 
 **Example**: `-p external:internal` - This shows the port mapping from internal to external of the container.
-So `-p 8181:8181` would expose port `8181` from inside the container to be accessible from the host's IP on port `8181`.
-`http://<host_ip>:8181` would show you what's running INSIDE the container on port `8181`.
+So `-p 8181:8181` would expose port `8181` from inside the container to be accessible from the host's IP on port `8181` (e.g. `http://<host_ip>:8181`). The internal port *must be* `8181`, but the external port may be changed (e.g. `-p 8080:8181`).
 
-| Parameter | Function |
-| :---: | --- |
-| `-p 8181` | Port for webui |
-| `-v /config` | Contains tautulli config and database |
-| `-v /plex_logs` | Map this to [Plex log directory](https://support.plex.tv/articles/200250417-plex-media-server-log-files/) |
-| `-e PGID` | GroupID (see below) |
-| `-e PUID` | UserID (see below) |
-| `-e TZ` | For setting timezone (ex. America/Toronto) |
+| Parameter | Function | Optional |
+| :---: | --- | :---: | 
+| `-p 8181` | Port for webui | Required |
+| `-v /config` | Contains tautulli config and database | Required |
+| `-v /plex_logs` | Optional: Map this to [Plex log directory](https://support.plex.tv/articles/200250417-plex-media-server-log-files/) | Optional |
+| `-e PGID` | GroupID (see below) | Optional |
+| `-e PUID` | UserID (see below) | Optional |
+| `-e TZ` | [Lookup **TZ** value here](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones) (e.g. America/Toronto) | Required |
 
 ### User / Group Identifiers:
 
@@ -223,12 +236,13 @@ Next, back in the Docker window, double click your `tautulli/tautulli:latest` im
     - Enable *Enable auto-restart*
     - If you wish, create a shortcut on the desktop
 - **Volume**:
-    - Click *Add Folder* and add the following paths and corresponding Mount Paths. Only enable read-only on the Plex logs mount.
+    - Click *Add Folder* and add the following paths and corresponding Mount Paths.
+    - Plex logs are **optional**. Only enable read-only on the Plex logs mount.
 
 | File/Folder | Mount Path | ☐ Read-Only|
 | :------- | :---- | :---: |
-| Plex/Library/Application Support/Plex Media Server/Logs | /logs | ☑ |
 | docker/tautulli/config | /config | ☐ |
+| Plex/Library/Application Support/Plex Media Server/Logs | /plex_logs | ☑ |
 
 - **Port Settings**:
     - Change the *Local Port* to `8181` to match the *Container Port*. For some reason the default vale of `Auto` almost never works.
@@ -244,12 +258,15 @@ Next, back in the Docker window, double click your `tautulli/tautulli:latest` im
 | :------- | :---- |
 | PUID | `uid` from your ssh session, eg. `1001` |
 | PGID | `gid` from your ssh session, eg. `1001` |
-| TZ | [Lookup **TZ** value here](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones), eg. `America/Los_Angeles` |
+| TZ | [Lookup **TZ** value here](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones) (eg. `America/Los_Angeles`) |
 
 Finalize the container by applying the *advanced settings* and then following the remaining prompts.
 
 If your container doesn't immediately run, launch it from the Docker window and give it a few dozen seconds to start completely. Your *Tautulli* installation should now be accessible via port `8181` on your DiskStation's local IP address. You can find this under Control Panel -> Network -> Network Interface under `LAN1` or `LAN2`. For example if it shows `192.168.0.5`, then Tautulli can be found at `http://192.168.0.5:8181/`.
 
+### How to update the container
+
+* See [here](https://mendesconsulting.net/2018/03/26/updating-docker-containers-on-synology/) for instructions on updating a Docker container on Synology.
 
 ---
 
