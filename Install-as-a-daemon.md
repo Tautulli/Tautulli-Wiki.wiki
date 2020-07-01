@@ -14,7 +14,7 @@
 
 ## Windows
 
-* Running Tautulli in the background on startup can be enabled in the Tautulli Settings > Web Interface.
+* Running Tautulli in the background on startup can be enabled by checking Tautulli Settings > Web Interface > Launch at System Startup.
   * **Warning**: Make sure to remove any previous Tautulli shortcut from your startup folder or task in Windows Task Scheduler to prevent conflicts with the Tautulli setting! Refer to deprecated instructions below.
 
 <details>
@@ -70,7 +70,7 @@ This will start Tautulli in the background when your computer starts, regardless
 
 ## macOS
 
-* Running Tautulli in the background on startup can be enabled in the Tautulli Settings > Web Interface.
+* Running Tautulli in the background on startup can be enabled by checking Tautulli Settings > Web Interface > Launch at System Startup.
   * **Warning**: Make sure to remove any previous Tautulli `.plist` files in your `LaunchAgents` folder to prevent conflicts with the Tautulli setting! Refer to deprecated instructions below.
 
 <details>
