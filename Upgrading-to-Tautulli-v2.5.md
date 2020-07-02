@@ -38,3 +38,8 @@ Running Tautulli in the background on startup can be enabled by checking Tautull
 Depending on how you have Python 2 or 3 installed on your system, Tautulli _may_ fail to start up as a daemon and you might need to create a symlink to your `python` environment path.
   * To create a symlink: `ln -s python3.7 /usr/local/bin/python` (replace `python3.7` with your version of Python)
   * Check your `python` variable: `python -V`
+
+If Tautulli will not start with the error `ImportError: bad magic number in 'pkg_resources': b'\x03\xf3\r\n'`, run the `clean_pyc.sh` file inside the Tautulli `contrib` folder.
+
+    cd /path/to/Tautulli/contrib
+    ./clean_pyc.sh
