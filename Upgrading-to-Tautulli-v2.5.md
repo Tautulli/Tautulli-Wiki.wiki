@@ -9,8 +9,8 @@
 
 ### Important changes:
 
-* Running Tautulli in the background on startup can be enabled by checking Tautulli Settings > Web Interface > Launch at System Startup.
-    * **Warning**: Make sure to remove any previous Tautulli shortcut from your startup folder or task in Windows Task Scheduler on Windows, or `.plist` files in your `LaunchAgents` folder on macOS, to prevent conflicts with the Tautulli setting!
+Running Tautulli in the background on startup can be enabled by checking Tautulli Settings > Web Interface > Launch at System Startup.
+  * **Warning**: Make sure to remove any previous Tautulli shortcut from your startup folder or task in Windows Task Scheduler on Windows, or `.plist` files in your `LaunchAgents` folder on macOS, to prevent conflicts with the Tautulli setting!
 
 ### Instructions for reinstalling Tautulli using the app installer:
 
@@ -35,6 +35,6 @@
 
 ### Important changes:
 
-* Depending on how you have Python 2 or 3 installed on your system, Tautulli _may_ fail to start up as a daemon and you might need to create a symlink to your `python` environment path.
+Depending on how you have Python 2 or 3 installed on your system, Tautulli _may_ fail to start up as a daemon and you might need to create a symlink to your `python` environment path.
   * To create a symlink: `ln -s python3.7 /usr/local/bin/python` (replace `python3.7` with your version of Python)
   * Check your `python` variable: `python -V`
