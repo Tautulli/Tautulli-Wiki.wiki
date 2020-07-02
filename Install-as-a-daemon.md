@@ -14,7 +14,7 @@
 
 ## Windows
 
-* Running Tautulli in the background on startup can be enabled by checking Tautulli Settings > Web Interface > Launch at System Startup.
+Running Tautulli in the background on startup can be enabled by checking Tautulli Settings > Web Interface > Launch at System Startup.
   * **Warning**: Make sure to remove any previous Tautulli shortcut from your startup folder or task in Windows Task Scheduler to prevent conflicts with the Tautulli setting! Refer to deprecated instructions below.
 
 <details>
@@ -70,7 +70,7 @@ This will start Tautulli in the background when your computer starts, regardless
 
 ## macOS
 
-* Running Tautulli in the background on startup can be enabled by checking Tautulli Settings > Web Interface > Launch at System Startup.
+Running Tautulli in the background on startup can be enabled by checking Tautulli Settings > Web Interface > Launch at System Startup.
   * **Warning**: Make sure to remove any previous Tautulli `.plist` files in your `LaunchAgents` folder to prevent conflicts with the Tautulli setting! Refer to deprecated instructions below.
 
 <details>
@@ -108,7 +108,7 @@ Use the following service script for CentOS, Fedora, Debian, Ubuntu, etc. that u
 
       python -V
 
-  * If `python` is not found, then create a symlink with:
+  * If `python` is not found, then create a symlink (replace `python3.7` with your version of Python):
 
         ln -s python3.7 /usr/local/bin/python
 
@@ -121,7 +121,7 @@ This assumes Tautulli is installed to `/usr/local/share/Tautulli` as per install
 
       python -V
 
-  * If `python` is not found, then create a symlink with:
+  * If `python` is not found, then create a symlink (replace `python3.7` with your version of Python):
 
         ln -s python3.7 /usr/local/bin/python
 
@@ -167,7 +167,7 @@ To automate the Tautulli script just do this in the jail shell (in root director
 
       python -V
 
-  * If `python` is not found, then create a symlink with:
+  * If `python` is not found, then create a symlink (replace `python3.7` with your version of Python):
 
         ln -s python3.7 /usr/local/bin/python
 
