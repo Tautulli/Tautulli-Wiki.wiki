@@ -17,7 +17,7 @@
 
 ## Windows
 
-* Download and run the latest Windows `.exe` installer from the [GitHub Releases page](https://github.com/Tautulli/Tautulli/releases/latest).
+Download and run the latest Windows `.exe` installer from the [GitHub Releases page](https://github.com/Tautulli/Tautulli/releases/latest).
 
 <details>
 <summary>Alternate installation instructions</summary>
@@ -49,7 +49,7 @@
 
 ## macOS
 
-* Download and run the latest macOS `.pkg` installer from the [GitHub Releases page](https://github.com/Tautulli/Tautulli/releases/latest).
+Download and run the latest macOS `.pkg` installer from the [GitHub Releases page](https://github.com/Tautulli/Tautulli/releases/latest).
 
 <details>
 <summary>Alternate installation instructions</summary>
@@ -136,7 +136,7 @@ Tautulli will be installed to `/usr/local/share/Tautulli`.
 
 ### Usage
 
-* To create the container:
+To create the container:
 ```sh
 docker create \
   --name=tautulli \
@@ -146,11 +146,13 @@ docker create \
   -p 8181:8181 \
   tautulli/tautulli
 ```
-* To start the container:
+
+To start the container:
 ```sh
 docker start tautulli
 ```
-* To update the container it must be removed and recreated:
+
+To update the container it must be removed and recreated:
 ```sh
 # Stop the Tautulli container
 docker stop tautulli
@@ -171,14 +173,14 @@ Parameters are split into two halves separated by a colon. The left side represe
 **Example**: `-p external:internal` - This shows the port mapping from internal to external of the container.
 So `-p 8181:8181` would expose port `8181` from inside the container to be accessible from the host's IP on port `8181` (e.g. `http://<host_ip>:8181`). The internal port *must be* `8181`, but the external port may be changed (e.g. `-p 8080:8181`).
 
-| Parameter | Function | Optional |
+| Parameter | Function | Required / Optional |
 | :---: | --- | :---: | 
 | `-p 8181` | Port for webui | Required |
-| `-v /config` | Contains tautulli config and database | Required |
-| `-v /plex_logs` | Optional: Map this to [Plex log directory](https://support.plex.tv/articles/200250417-plex-media-server-log-files/) | Optional |
+| `-v /config` | Contains Tautulli config and database | Required |
+| `-v /plex_logs` | Map this to [Plex log directory](https://support.plex.tv/articles/200250417-plex-media-server-log-files/) | Optional |
 | `-e PGID` | GroupID (see below) | Optional |
 | `-e PUID` | UserID (see below) | Optional |
-| `-e TZ` | [Lookup **TZ** value here](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones) (e.g. America/Toronto) | Required |
+| `-e TZ` | Lookup `TZ` value [here](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones) (e.g. America/Toronto) | Required |
 
 ### User / Group Identifiers:
 
@@ -258,7 +260,7 @@ Next, back in the Docker window, double click your `tautulli/tautulli:latest` im
 | :------- | :---- |
 | PUID | `uid` from your ssh session, eg. `1001` |
 | PGID | `gid` from your ssh session, eg. `1001` |
-| TZ | [Lookup **TZ** value here](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones) (eg. `America/Los_Angeles`) |
+| TZ | Lookup `TZ` value [here](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones) (eg. `America/Los_Angeles`) |
 
 Finalize the container by applying the *advanced settings* and then following the remaining prompts.
 
