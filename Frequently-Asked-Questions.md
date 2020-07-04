@@ -92,6 +92,7 @@
 
 * [When trying to update, the logs say "Agreeing to the Xcode/iOS license requires admin privileges, please re-run as root via sudo."](#osx-q1)
 * [I'm getting a `ValueError: unknown locale: UTF-8` message](#osx-unknown-locale)
+* [How do I get rid of the Python rocket icon in my dock?](#osx-python-dock)
 
 ## QNAP
 
@@ -215,7 +216,7 @@ location /tautulli/ {
 Don't forget to clear your web browser's cache *every* time you update your web server configuration.
 
 #### <a id="general-q11">Q:</a> I need to move/reinstall Tautulli. Can I keep my history and statistics?
-**A:** Yes, all you need to do is copy your `tautulli.db` database file somewhere safe (make sure Tautulli is shut down when doing this). Then after reinstalling, open the settings and import the old `tautulli.db`. This will work between any OS.
+**A:** Yes, all you need to do is download a copy your `tautulli.db` database file by clicking on the "Database File" link on the Settings > Help & Info page. Then after reinstalling, go to the Settings > Import & Backup page to import the old `tautulli.db`. This will work between any OS.
 
 Although not necessary to keep the history and statistics, you can copy the `config.ini` file while Tautulli is shut down. You will need to edit any file and folder paths within the configuration to point to their new location **before** starting Tautulli back up.
 
@@ -270,7 +271,14 @@ http://localhost:8181/undelete_library?section_name=Anime
 **A:** You can import your PlexWatch/Plexivity history into Tautulli by going to Settings > Import & Backups.
 
 #### <a id="general-q14">Q:</a> Where can I find my Tautulli logs?
-**A:** You can view the Tautulli logs from the web interface by clicking on "View Logs" in the settings menu. Clicking on the "Download logs" button on this page will allow you to save a copy of the log file. If Tautulli is unable to start, then the log file is located at `logs/tautulli.log` in the folder where you have Tautulli installed. When reporting an issue, please provide a link to this log file by pasting it on [Gist](http://gist.github.com), *do not* upload the file as an attachment.
+**A:** You can view the Tautulli logs from the web interface by clicking on "View Logs" in the settings menu. Clicking on the "Download logs" button on this page will allow you to save a copy of the log file. The location of the log file is also listed on the Settings > Help & Info page.
+
+If Tautulli is unable to start, then the log file is located in the following locations:
+* Git or zip based installation: `<Tautulli-install-directory>/logs/tautulli.log`
+* Windows exe installation: `%LOCALAPPDATA%\Tautulli\logs\tautulli.log`
+* macOS pkg installations: `~/Library/Application Support/Tautulli/logs/tautulli.log`
+
+When reporting an issue, please provide a link to this log file by pasting it on [Gist](http://gist.github.com), *do not* upload the file as an attachment.
 
 #### <a id="general-q16">Q:</a> Tautulli says "There was an error communicating with your Plex Server", and the logs say "Status code 401".
 **A:** Go into the Tautulli Settings > Plex Media Server and fetch a new Plex.tv token.
@@ -574,7 +582,7 @@ You can view all the raw JSON data available to be used in the newsletter templa
 **A:** The pyOpenSSL module is not bundled with Python. Run the following in the command line to install it.
 
 ```
-pip install pyopenssl
+python -m pip install pyopenssl
 ```
 
 If that doesn't work:
@@ -633,6 +641,10 @@ To make this change active you can either restart Terminal, or run the following
 ```sh
 source ~/.bash_profile
 ```
+
+#### <a id="osx-python-dock">Q:</a> How do I get rid of the Python rocket icon in my dock?
+**A:** Unfortunately, the Python dock icon is required when the menu bar icon is enabled and you are running Tautulli using Python directly. You can either disable the menu bar icon, or reinstall Tautulli using the macOS pkg instead (refer to this [wiki page](https://github.com/Tautulli/Tautulli-Wiki/wiki/Upgrading-to-Tautulli-v2.5#windows--macos) for details). The pkg install will not show any dock icons regardless if the menu bar icon is enabled or disabled.
+
 
 ---
 
