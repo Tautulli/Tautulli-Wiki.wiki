@@ -10,7 +10,7 @@
 ### Important changes:
 
 Running Tautulli in the background on startup can be enabled by checking Tautulli Settings > Web Interface > Launch at System Startup.
-  * **Warning**: Make sure to remove any previous Tautulli shortcut from your startup folder or task in Windows Task Scheduler on Windows, or `.plist` files in your `LaunchAgents` folder on macOS, to prevent conflicts with the Tautulli setting!
+  * **Warning**: Make sure to remove any previous Tautulli shortcut from your startup folder or task in Windows Task Scheduler on Windows, or `.plist` files in your `LaunchAgents` folder on macOS, to prevent conflicts with the Tautulli setting! Refer to the deprecated instructions in the [[Install as a Daemon]] page.
 
 ### Instructions for reinstalling Tautulli using the app installer:
 
@@ -35,11 +35,37 @@ Running Tautulli in the background on startup can be enabled by checking Tautull
 
 ### Important changes:
 
-Depending on how you have Python 2 or 3 installed on your system, Tautulli _may_ fail to start up as a daemon and you might need to create a symlink to your `python` environment path.
-  * To create a symlink: `ln -s python3.7 /usr/local/bin/python` (replace `python3.7` with your version of Python)
-  * Check your `python` variable: `python -V`
+Depending on how you have Python 2 or 3 installed on your system, Tautulli _may_ fail to start up as a daemon and you might need to edit your system startup script with the path to your `python3` interpreter. You can either redo the [[Install as a Daemon]] instructions or modify your existing startup script with the steps below.
 
-If Tautulli will not start with the error `ImportError: bad magic number in 'pkg_resources': b'\x03\xf3\r\n'`, run the `clean_pyc.sh` file inside the Tautulli `contrib` folder.
+#### Linux:
 
-    cd /path/to/Tautulli/contrib
-    ./clean_pyc.sh
+1. Get the path to your `python3` interpreter using `command -v python3`.
+1. Edit `/lib/systemd/system/tautulli.service`.
+1. Add `/usr/bin/python3` to the start of the `ExecStart=` command.
+    * Example:
+      ```
+      ExecStart=/usr/bin/python3 /opt/Tautulli/Tautulli.py --config /opt/Tautulli/config.ini --datadir /opt/Tautulli --quiet --daemon --nolaunch`
+      ```
+1. Start Tautulli with `systemctl start tautulli.service`.
+
+#### FreeBSD / FreeNAS
+
+1. Get the path to your `python3` interpreter using `command -v python3`.
+1. Edit `/usr/local/etc/rc.d/tautulli`.
+1. Add the line `command_interpreter="/usr/local/bin/python3"` above the `command` line (line 41).
+    * Example:
+      ```
+      command_interpreter="/usr/local/bin/python3"
+      command="${tautulli_dir}/Tautulli.py"
+      command_args="--daemon --pidfile ${tautulli_pid} --quiet --nolaunch ${tautulli_flags}"
+      ```
+1. Start Tautulli with `service tautulli start`
+    * **Note:** You may ignore the warning `/usr/local/etc/rc.d/tautulli: WARNING: $command_interpreter /usr/local/bin/python3 != python`.
+
+#### Notes:
+
+* If Tautulli will not start with the error `ImportError: bad magic number in 'pkg_resources'`, run the `clean_pyc.sh` file inside the Tautulli `contrib` folder.
+  ```
+  cd /path/to/Tautulli/contrib
+  ./clean_pyc.sh
+  ```
