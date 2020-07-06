@@ -127,6 +127,7 @@ This assumes Tautulli is installed to `/usr/local/share/Tautulli` as per install
       sudo service tautulli start
 
   * You can use `service tautulli [start | stop | restart | status]` to start/stop/restart or check the status of the Tautulli service
+  * **Note:** You may ignore the warning `/usr/local/etc/rc.d/tautulli: WARNING: $command_interpreter /usr/local/bin/python3 != python`.
 
 Optional:
 * If you need to change user:
@@ -169,6 +170,7 @@ To automate the Tautulli script just do this in the jail shell (in root director
       service tautulli start
 
   * You can use `service tautulli [start | stop | restart | status]` to start/stop/restart or check the status of the Tautulli service
+  * **Note:** You may ignore the warning `/usr/local/etc/rc.d/tautulli: WARNING: $command_interpreter /usr/local/bin/python3 != python`.
 
 Optional:
 * If you need to change user:
