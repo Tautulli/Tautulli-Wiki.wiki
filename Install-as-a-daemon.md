@@ -104,27 +104,12 @@ If you need to specify a version of Python, edit `com.Tautulli.tautulli.plist`
 Use the following service script for CentOS, Fedora, Debian, Ubuntu, etc. that uses systemd. The instructions are in the script file.
 * https://github.com/Tautulli/Tautulli/blob/master/init-scripts/init.systemd
 
-* Check `python` exists and is pointing to `Python 3.x.x`:
-
-      python -V
-
-  * If `python` is not found, then create a symlink (replace `python3.7` with your version of Python):
-
-        ln -s python3.7 /usr/local/bin/python
 
 ## FreeBSD
 
 This assumes Tautulli is installed to `/usr/local/share/Tautulli` as per installation instructions, and user is `tautulli`. You can make your own user using: `sudo adduser`
 
 * Make sure Tautulli is shutdown. `Tautulli > Settings > Shutdown`
-* Check `python` exists and is pointing to `Python 3.x.x`:
-
-      python -V
-
-  * If `python` is not found, then create a symlink (replace `python3.7` with your version of Python):
-
-        ln -s python3.7 /usr/local/bin/python
-
 * Ensure user permissions are correct:
 
       sudo chown -R tautulli:tautulli /usr/local/share/Tautulli
@@ -163,14 +148,6 @@ This assumes Tautulli is installed to `/usr/local/share/Tautulli` as per install
 
 To automate the Tautulli script just do this in the jail shell (in root directory):
 * Make sure Tautulli is shutdown. `Tautulli > Settings > Shutdown`
-* Check `python` exists and is pointing to `Python 3.x.x`:
-
-      python -V
-
-  * If `python` is not found, then create a symlink (replace `python3.7` with your version of Python):
-
-        ln -s python3.7 /usr/local/bin/python
-
 * Ensure user permissions are correct:
 
       chown -R root:wheel /usr/local/share/Tautulli
