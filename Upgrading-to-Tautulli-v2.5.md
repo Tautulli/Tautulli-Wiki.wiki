@@ -40,19 +40,21 @@ Depending on how you have Python 2 or 3 installed on your system, Tautulli _may_
 #### Linux:
 
 1. Get the path to your `python3` interpreter using `command -v python3`.
+    * Note: You may need to replace `python3` with the correct value for your system (e.g.  `python3.7`).
 1. Edit `/lib/systemd/system/tautulli.service`.
-1. Add `/usr/bin/python3` to the start of the `ExecStart=` command.
+1. Add the path to your `python3` interpreter from step 1 to the start of the `ExecStart=` command (e.g. `/usr/bin/python3`).
     * Example:
       ```
-      ExecStart=/usr/bin/python3 /opt/Tautulli/Tautulli.py --config /opt/Tautulli/config.ini --datadir /opt/Tautulli --quiet --daemon --nolaunch`
+      ExecStart=/usr/bin/python3 /opt/Tautulli/Tautulli.py --config /opt/Tautulli/config.ini --datadir /opt/Tautulli --quiet --daemon --nolaunch
       ```
 1. Start Tautulli with `systemctl start tautulli.service`.
 
 #### FreeBSD / FreeNAS
 
 1. Get the path to your `python3` interpreter using `command -v python3`.
+    * Note: You may need to replace `python3` with the correct value for your system (e.g.  `python3.7`).
 1. Edit `/usr/local/etc/rc.d/tautulli`.
-1. Add the line `command_interpreter="/usr/local/bin/python3"` above the `command` line (line 41).
+1. Add the path to your `python3` interpreter from step 1 above the `command` line (line 41) (e.g. `command_interpreter="/usr/local/bin/python3"`).
     * Example:
       ```
       command_interpreter="/usr/local/bin/python3"
