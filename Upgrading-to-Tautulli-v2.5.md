@@ -14,7 +14,7 @@ Running Tautulli in the background on startup can be enabled by checking Tautull
 
 ### Instructions for reinstalling Tautulli using the app installer:
 
-* Tautulli v2.5 and above can be installed on Windows or macOS _without_ needing to install Python. You can download the new Windows `.exe` or macOS `.pkg` installer from the [GitHub Releases page](https://github.com/Tautulli/Tautulli/releases/latest).
+* Tautulli v2.5 and above can be installed on Windows or macOS (10.14 or newer) _without_ needing to install Python. You can download the new Windows `.exe` or macOS `.pkg` installer from the [GitHub Releases page](https://github.com/Tautulli/Tautulli/releases/latest).
 
 1. Go to the Tautulli Settings > Help & Info page and click on the "Database File" link to download a copy of your Tautulli database.
     * You may also want to write down/take screenshots of your Tautulli settings pages so that you can reconfigure it after reinstalling.
@@ -35,7 +35,7 @@ Running Tautulli in the background on startup can be enabled by checking Tautull
 
 ### Important changes:
 
-Depending on how you have Python 2 or 3 installed on your system, Tautulli _may_ fail to start up as a daemon and you might need to edit your system startup script with the path to your `python3` interpreter. You can either redo the [[Install as a Daemon]] instructions or modify your existing startup script with the steps below.
+Depending on how you have Python 2 or 3 installed on your system, Tautulli _may_ fail to start up as a daemon and you might need to edit your system startup script with the path to your `python3` interpreter. You can _either_ remove your existing startup script and redo the [[Install as a Daemon]] instructions or modify your existing startup script with the steps below.
 
 #### Linux:
 
