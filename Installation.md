@@ -51,6 +51,8 @@ Download and run the latest Windows `.exe` installer from the [GitHub Releases p
 
 Download and run the latest macOS `.pkg` installer from the [GitHub Releases page](https://github.com/Tautulli/Tautulli/releases/latest).
 
+* Note: The `.pkg` installer requires macOS 10.14 (Mojave) or newer. For macOS 10.13 (High Sierra) please use the alternate installation instructions below.
+
 <details>
 <summary>Alternate installation instructions</summary>
 
