@@ -99,7 +99,7 @@ Tautulli will be installed to `/usr/local/share/Tautulli`.
 
 * Open a terminal
 * Install prerequisites:
-`sudo pkg install python37 py37-setuptools py37-sqlite3 py37-openssl py37-pycryptodomex security/ca_root_nss git-lite bash`
+`sudo pkg install python37 py37-setuptools py37-sqlite3 py37-openssl py37-pycryptodomex python3 security/ca_root_nss git-lite bash`
 * Type: `cd /usr/local/share/`
 * Type: `sudo git clone https://github.com/Tautulli/Tautulli.git`
 * Fix permissions:
@@ -121,7 +121,7 @@ Tautulli will be installed to `/usr/local/share/Tautulli`.
 * Create a new jail for Tautulli (you can also install it within the PMS jail if you wish)
 * Open the jail shell.
 * Install prerequisites:
-`pkg install python37 py37-setuptools py37-sqlite3 py37-openssl py37-pycryptodomex security/ca_root_nss git-lite bash`
+`pkg install python37 py37-setuptools py37-sqlite3 py37-openssl py37-pycryptodomex python3 security/ca_root_nss git-lite bash`
 * Type: `cd /usr/local/share/`
 * Type: `git clone https://github.com/Tautulli/Tautulli.git`
 * Fix permissions:
