@@ -3,8 +3,7 @@
 * [Windows](#windows)
 * [macOS](#macos)
 * [Linux](#linux)
-* [FreeBSD](#freebsd)
-* [FreeNAS](#freenas)
+* [FreeBSD / FreeNAS](#freebsd--freenas)
 * [Docker](#docker)
 * [Synology](#synology)
 * [Western Digital](#western-digital) (Third party)
@@ -77,61 +76,45 @@ Tautulli will be installed to `/Applications/Tautulli`
 
 Tautulli will be installed to `/opt/Tautulli`.
 
-* Open a terminal
-* Install prerequisites
-  * Ubuntu/Debian: `sudo apt-get install git-core python3.7`
-  * Fedora: `sudo yum install git python3`
-* Type: `cd /opt`
-* Type: `sudo git clone https://github.com/Tautulli/Tautulli.git`
-* Optional:
-  * Ubuntu/Debian: `sudo addgroup tautulli && sudo adduser --system --no-create-home tautulli --ingroup tautulli`
-  * CentOS/Fedora: `sudo adduser --system --no-create-home tautulli`
-  * `sudo chown tautulli:tautulli -R /opt/Tautulli`
-* Type: `cd Tautulli`
-* Type: `./start.sh` to run Tautulli.
-* Tautulli will be loaded in your browser or listening on http://localhost:8181
-* To run Tautulli in the background on startup, refer to [Install as a daemon](Install-as-a-daemon#linux-systemd)
+1. Open a terminal.
+1. Install prerequisites:
+    * Ubuntu/Debian: `sudo apt-get install git-core python3.7`
+    * Fedora: `sudo yum install git python3`
+1. Change directory: `cd /opt`
+1. Clone Tautulli: `sudo git clone https://github.com/Tautulli/Tautulli.git`
+1. Add the Tautulli user:
+    * Ubuntu/Debian: `sudo addgroup tautulli && sudo adduser --system --no-create-home tautulli --ingroup tautulli`
+    * CentOS/Fedora: `sudo adduser --system --no-create-home tautulli`
+1. Change ownership: `sudo chown -R tautulli:tautulli /opt/Tautulli`
+1. Copy the service file: `sudo cp /opt/Tautulli/init-scripts/init.systemd /lib/systemd/system/tautulli.service`
+1. Enable the service: `systemctl daemon-reload && systemctl enable tautulli.service`
+1. Start Tautulli: `systemctl start tautulli.service`
+1. Tautulli will be loaded in your browser or listening on http://localhost:8181
+
+#### Note:
+* To run Tautulli using a different user or move your Tautulli data to a different location, refer to the instructions in the service file:
+  * https://github.com/Tautulli/Tautulli/blob/master/init-scripts/init.systemd
 
 
-## FreeBSD
-
-Tautulli will be installed to `/usr/local/share/Tautulli`.
-
-* Open a terminal
-* Install prerequisites:
-`sudo pkg install python python3 py37-setuptools py37-sqlite3 py37-openssl py37-pycryptodomex security/ca_root_nss git-lite bash`
-* Type: `cd /usr/local/share/`
-* Type: `sudo git clone https://github.com/Tautulli/Tautulli.git`
-* Fix permissions:
-    * Allow _all_ users to run: `sudo chmod -R 777 Tautulli`
-    _OR_
-    * Allow only a certain user to run: `sudo chown -R tautulli:tautulli Tautulli`
-    _OR_
-    * If using the pkg version of plexmediaserver use: `sudo chown -R plex:plex Tautulli`
-* Type: `cd Tautulli`
-* Type: `./start.sh` to run Tautulli.
-* Tautulli will be loaded in your browser or listening on http://localhost:8181
-* To run Tautulli in the background on startup, refer to [Install as a daemon](Install-as-a-daemon#freebsd)
-
-
-## FreeNAS
+## FreeBSD / FreeNAS
 
 Tautulli will be installed to `/usr/local/share/Tautulli`.
 
-* Create a new jail for Tautulli (you can also install it within the PMS jail if you wish)
-* Open the jail shell.
-* Install prerequisites:
-`pkg install python python3 py37-setuptools py37-sqlite3 py37-openssl py37-pycryptodomex security/ca_root_nss git-lite bash`
-* Type: `cd /usr/local/share/`
-* Type: `git clone https://github.com/Tautulli/Tautulli.git`
-* Fix permissions:
-    * Allow all users to run: `chmod -R 777 Tautulli`
-    _OR_
-    * Allow only a certain user to run: `chown -R user:group Tautulli`
-* Type: `cd Tautulli`
-* Type: `./start.sh` to run Tautulli.
-* You should be able to access Tautulli from your computer by going to `http://[JAIL-IP]:8181`. You can find the jail's IP address using `ifconfig`.
-* To run Tautulli in the background on startup, refer to [Install as a daemon](Install-as-a-daemon#freenas)
+1. Create a new jail for Tautulli and open a terminal for the jail.
+1. Install prerequisites:
+`pkg install python py37-setuptools py37-sqlite3 py37-openssl py37-pycryptodomex security/ca_root_nss git-lite`
+1. Change directory: `cd /usr/local/share`
+1. Clone Tautulli: `git clone https://github.com/Tautulli/Tautulli.git`
+1. Add the Tautulli user: `pw useradd -n tautulli -c "Tautulli" -s /sbin/nologin -w no`
+1. Change ownership: `chown -R tautulli:tautulli Tautulli`
+1. Copy the service file: `mkdir -p /usr/local/etc/rc.d && cp /usr/local/share/Tautulli/init-scripts/init.freenas /usr/local/etc/rc.d/tautulli`
+1. Enable the service: `sysrc -f /etc/rc.conf tautulli_user="tautulli" && sysrc -f /etc/rc.conf tautulli_enable="YES"`
+1. Start Tautulli: `service tautulli start`
+1. Tautulli will be loaded in your browser or listening on http://localhost:8181
+
+#### Note:
+* To run Tautulli using a different user or move your Tautulli data to a different location, refer to the instructions in the service file:
+  * https://github.com/Tautulli/Tautulli/blob/master/init-scripts/init.freebsd
 
 
 ## Docker
