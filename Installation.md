@@ -92,7 +92,8 @@ Tautulli will be installed to `/opt/Tautulli`.
 1. Tautulli will be loaded in your browser or listening on http://localhost:8181
 
 #### Note:
-* To run Tautulli using a different user or move your Tautulli data to a different location, refer to the instructions in the service file:
+
+* Refer to the instructions in the service file to run Tautulli using a different user or move your Tautulli data to a different location:
   * https://github.com/Tautulli/Tautulli/blob/master/init-scripts/init.systemd
 
 
@@ -113,7 +114,8 @@ Tautulli will be installed to `/usr/local/share/Tautulli`.
 1. Tautulli will be loaded in your browser or listening on http://localhost:8181
 
 #### Note:
-* To run Tautulli using a different user or move your Tautulli data to a different location, refer to the instructions in the service file:
+
+* Refer to the instructions in the service file to run Tautulli using a different user or move your Tautulli data to a different location:
   * https://github.com/Tautulli/Tautulli/blob/master/init-scripts/init.freebsd
 
 
