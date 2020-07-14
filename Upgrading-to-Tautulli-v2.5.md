@@ -47,7 +47,7 @@ Depending on how you have Python 2 or 3 installed on your system, Tautulli _may_
       ```
       ExecStart=/usr/bin/python3 /opt/Tautulli/Tautulli.py --config /opt/Tautulli/config.ini --datadir /opt/Tautulli --quiet --daemon --nolaunch
       ```
-1. Start Tautulli with `systemctl start tautulli.service`.
+1. Start Tautulli with `sudo systemctl daemon-reload && sudo systemctl start tautulli.service`.
 
 #### FreeBSD / FreeNAS
 
