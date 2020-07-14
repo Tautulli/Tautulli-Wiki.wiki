@@ -87,8 +87,8 @@ Tautulli will be installed to `/opt/Tautulli`.
     * CentOS/Fedora: `sudo adduser --system --no-create-home tautulli`
 1. Change ownership: `sudo chown -R tautulli:tautulli /opt/Tautulli`
 1. Copy the service file: `sudo cp /opt/Tautulli/init-scripts/init.systemd /lib/systemd/system/tautulli.service`
-1. Enable the service: `systemctl daemon-reload && systemctl enable tautulli.service`
-1. Start Tautulli: `systemctl start tautulli.service`
+1. Enable the service: `sudo systemctl daemon-reload && sudo systemctl enable tautulli.service`
+1. Start Tautulli: `sudo systemctl start tautulli.service`
 1. Tautulli will be loaded in your browser or listening on http://localhost:8181
 
 #### Note:
