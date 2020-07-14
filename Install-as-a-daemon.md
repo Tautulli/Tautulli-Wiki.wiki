@@ -101,11 +101,22 @@ If you need to specify a version of Python, edit `com.Tautulli.tautulli.plist`
 
 ## Linux
 
+Refer to the main [[Installation]] instructions.
+
+<details>
+<summary>Deprecated instructions</summary>
+
 Use the following service script for CentOS, Fedora, Debian, Ubuntu, etc. that uses systemd. The instructions are in the script file.
 * https://github.com/Tautulli/Tautulli/blob/master/init-scripts/init.systemd
+</details>
 
 
 ## FreeBSD
+
+Refer to the main [[Installation]] instructions.
+
+<details>
+<summary>Deprecated instructions</summary>
 
 This assumes Tautulli is installed to `/usr/local/share/Tautulli` as per installation instructions, and user is `tautulli`. You can make your own user using: `sudo adduser`
 
@@ -141,9 +152,15 @@ Optional:
 * Run from another directory:
 
       sudo sysrc tautulli_dir="DIRECTORY"
+</details>
 
 
 ## FreeNAS
+
+Refer to the main [[Installation]] instructions.
+
+<details>
+<summary>Deprecated instructions</summary>
 
 This assumes Tautulli is installed to `/usr/local/share/Tautulli` as per installation instructions, and user is `root`.
 
@@ -184,3 +201,4 @@ Optional:
 * Run from another directory:
 
       sysrc tautulli_dir="DIRECTORY"
+</details>
