@@ -35,12 +35,16 @@ Running Tautulli in the background on startup can be enabled by checking Tautull
 
 ### Important changes:
 
-Depending on how you have Python 2 or 3 installed on your system, Tautulli _may_ fail to start up as a daemon and you might need to edit your system startup script with the path to your `python3` interpreter. You can _either_ remove your existing startup script and redo the [[Install as a Daemon]] instructions or modify your existing startup script with the steps below.
+Depending on how you have Python 2 or 3 installed on your system, Tautulli _may_ fail to start up as a daemon. To fix this, you can _either_:
+
+1. Remove your existing service script and copy the new service script according to the [[Installation | Installation#linux]] instructions, or
+    * Note: This will overwrite any previous modifications you made to the service script.
+2. Update your existing service script to include the correct `python3` interpreter with the steps below.
 
 #### Linux:
 
 1. Get the path to your `python3` interpreter using `command -v python3`.
-    * Note: You may need to replace `python3` with the correct value for your system (e.g.  `python3.7`).
+    * Note: You may need to replace `python3` with the correct value for your system (e.g. `python3.7`).
 1. Edit `/lib/systemd/system/tautulli.service`.
 1. Add the path to your `python3` interpreter from step 1 to the start of the `ExecStart=` command (e.g. `/usr/bin/python3`).
     * Example:
@@ -51,18 +55,16 @@ Depending on how you have Python 2 or 3 installed on your system, Tautulli _may_
 
 #### FreeBSD / FreeNAS
 
-1. Get the path to your `python3` interpreter using `command -v python3`.
-    * Note: You may need to replace `python3` with the correct value for your system (e.g.  `python3.7`).
+1. Install all the prerequisites from the [[Installation | Installation#freebsd--freenas]] instructions.
 1. Edit `/usr/local/etc/rc.d/tautulli`.
-1. Add the path to your `python3` interpreter from step 1 above the `command` line (line 41) (e.g. `command_interpreter="/usr/local/bin/python3"`).
+1. Add `command_interpreter="python"` above the `command` line (line 41).
     * Example:
       ```
-      command_interpreter="/usr/local/bin/python3"
+      command_interpreter="python"
       command="${tautulli_dir}/Tautulli.py"
       command_args="--daemon --pidfile ${tautulli_pid} --quiet --nolaunch ${tautulli_flags}"
       ```
 1. Start Tautulli with `service tautulli start`
-    * **Note:** You may ignore the warning `/usr/local/etc/rc.d/tautulli: WARNING: $command_interpreter /usr/local/bin/python3 != python`.
 
 #### Notes:
 
