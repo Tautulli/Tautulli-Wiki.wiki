@@ -7,7 +7,7 @@ Want to run Tautulli in the background?
 * [[Install as a Daemon]]
 
 Something isn't working properly?
-* [[Upgrading to Tautulli v2.5]]
+* [[Upgrading to Python 3 (Tautulli v2.5)]]
 * [[Asking for Support]]
 * [[Frequently Asked Questions]]
 * [[Notification Agents Guide]]
