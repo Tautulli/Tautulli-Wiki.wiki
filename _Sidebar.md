@@ -1,7 +1,7 @@
 * [[Home]]
 * [[Installation]]
 * [[Install as a Daemon]]
-* [[Upgrading to Tautulli v2.5]]
+* [[Upgrading to Python 3 (Tautulli v2.5)]]
 * [[Asking for Support]]
 * [[Frequently Asked Questions]]
 * [[Notification Agents Guide]]
