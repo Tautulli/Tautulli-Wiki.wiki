@@ -314,10 +314,23 @@ If restoring a backup won't work for you, or you want to retain as much history 
 7. Go to "File > Close Database".
 8. Go to "File > Import > Database from SQL file..."
 9. Select the `.sql` file you saved from step 4, and save the new file as `tautulli.db`. Do not overwrite your original file!
+** If you run into an error during the above step see the note below!
 10. Save the changes to the database when prompted
 10. _(Optional)_ Go to the "Execute SQL" tab and run `pragma integrity_check;` and it should say "ok".
 11. Go to "File > Close Database".
 12. Replace your Tautulli database (`tautulli.db`) file with this new one.
+
+_Note:_
+If you run into issues during step 9 above when building a new database from your exported SQL file the first thing to try would be a minimal export that _only_ saves your history and settings. To do this:
+1. Follow the steps above, however during step 5 instead of selecting all tables you will want to change that to only export the following tables:
+    * mobile_devices
+    * newsletters
+    * notifiers
+    * session_history
+    * session_history_media_info
+    * session_history_metadata
+
+2. Continue running through the steps above. If you run into issues again with the minimal table list it's still possible to recover data, but the process is very involved so we ask that you contact [support in Discord](https://tautulli.com/discord) in order to proceed.
 
 #### <a id="general-q19">Q:</a> Tautulli cannot read my Plex log file.
 **A:** Tautulli does not require your Plex logs to function. You can add your Plex logs folder to Tautulli in order to use it as a convenient log viewer. If you are installing Tautulli in a Docker container or jail, then you will need to mount/share the Plex log folder into the Tautulli container. You must also specify the full path to the Plex logs folder (shortcuts will not work).
