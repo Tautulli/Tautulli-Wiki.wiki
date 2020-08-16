@@ -314,7 +314,7 @@ If restoring a backup won't work for you, or you want to retain as much history 
 7. Go to "File > Close Database".
 8. Go to "File > Import > Database from SQL file..."
 9. Select the `.sql` file you saved from step 4, and save the new file as `tautulli.db`. Do not overwrite your original file!
-** If you run into an error during the above step see the note below!
+    * If you run into an error during the above step see the note below!
 10. Save the changes to the database when prompted
 10. _(Optional)_ Go to the "Execute SQL" tab and run `pragma integrity_check;` and it should say "ok".
 11. Go to "File > Close Database".
