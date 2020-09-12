@@ -307,7 +307,7 @@ If restoring a backup won't work for you, or you want to retain as much history 
 
 1. Backup your Tautulli database (`tautulli.db`) by making a copy and saving it somewhere safe.
 2. Open your database with [DB Browser for SQLite](http://sqlitebrowser.org/).
-3. Go to the "Execute SQL" tab and run `pragma integrity_check;` ([screenshot](https://github.com/Tautulli/Tautulli-Wiki/wiki/images/pragma_integrity_check.png)). If it does not say "ok" then you need to repair your database.
+3. Go to "Tools > Integrity Check", then click "OK" to run `PRAGMA pragma integrity_check;` ([screenshot](https://github.com/Tautulli/Tautulli-Wiki/wiki/images/pragma_integrity_check.png)). If it does not say "ok" then you need to repair your database.
 4. Go to "File > Export > Database to SQL file..."
 5. Make sure the box that says "Multiple rows (VALUES) per INSERT statement" is checked ([screenshot](https://github.com/Tautulli/Tautulli-Wiki/wiki/images/multiple_rows_per_insert.png)).
 6. Click "OK" and save the `.sql` file on your computer.
