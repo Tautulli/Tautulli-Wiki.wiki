@@ -19,7 +19,7 @@
 * [I can't connect to my Plex server with "Use SSL" checked.](#general-q17)
 * [My Tautulli database got corrupted: "DatabaseError: database disk image is malformed."](#general-q18)
 * [Tautulli cannot read my Plex log file.](#general-q19)
-* [Tautulli won't start with the error: "configobj.ParseError".](#general-q20)
+* [Tautulli won't start due to a corrupted config file.](#general-q20)
 * [What data is being collected using Google Analytics?](#general-q21)
 * [I'm seeing an "Unable to connect to remote host because of a SSL error." message when trying to update.](#ssl-update)
 * [I've got a great feature request for Tautulli, where do I share it?](#feature-requests)
@@ -335,7 +335,7 @@ If you run into issues during step 9 above when building a new database from you
 #### <a id="general-q19">Q:</a> Tautulli cannot read my Plex log file.
 **A:** Tautulli does not require your Plex logs to function. You can add your Plex logs folder to Tautulli in order to use it as a convenient log viewer. If you are installing Tautulli in a Docker container or jail, then you will need to mount/share the Plex log folder into the Tautulli container. You must also specify the full path to the Plex logs folder (shortcuts will not work).
 
-#### <a id="general-q20">Q:</a> Tautulli won't start with the error: "configobj.ParseError".
+#### <a id="general-q20">Q:</a> Tautulli won't start due to a corrupted config file
 **A:** Your `config.ini` file is corrupted. Either delete the file (you will have to reconfigure your Tautulli settings) or try restoring a config file from the backups folder.
 
 #### <a id="general-q21">Q:</a> What data is being collected using Google Analytics?
