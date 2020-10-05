@@ -16,13 +16,13 @@ Running Tautulli in the background on startup can be enabled by checking Tautull
 
 * Tautulli v2.5 and above can be installed on Windows or macOS (10.14 or newer) _without_ needing to install Python. You can download the new Windows `.exe` or macOS `.pkg` installer from the [GitHub Releases page](https://github.com/Tautulli/Tautulli/releases/latest).
 
-1. Go to the Tautulli Settings > Help & Info page and click on the "Database File" link to download a copy of your Tautulli database.
-    * You may also want to write down/take screenshots of your Tautulli settings pages so that you can reconfigure it after reinstalling.
-    * Libraries, Users, Notification Agents, Newsletter Agents, and Mobile Devices are stored in the database so those will be automatically re-imported after reinstalling.
+1. Go to the Tautulli Settings > Help & Info page.
+1. Click on the "Database File" link to download a copy of your Tautulli database.
+1. Click on the "Configuration File" link to download a copy of your Tautulli configuration.
 1. Shutdown Tautulli.
 1. Install Tautulli using the Windows `.exe` or macOS `.pkg` installer.
 1. Start Tautulli and complete the setup wizard.
-1. Go to the Tautulli Settings > Import & Backup page and re-import the database file you saved in step 1.
+1. Go to the Tautulli Settings > Import & Backup page and re-import the database file and configuration file that you saved in the steps above.
 1. Once you have the database imported and Tautulli successfully configured, you may uninstall the previous version of Tautulli by deleting the old folder.
 
 #### Notes:
