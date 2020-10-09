@@ -1,0 +1,1140 @@
+## Exporter Guide
+
+### Media Type Fields:
+
+* [Movies](#movie)
+* [Shows](#show)
+* [Seasons](#season)
+* [Episodes](#episode)
+* [Artists](#artist)
+* [Albums](#album)
+* [Tracks](#track)
+* [Photo Albums](#photoalbum)
+* [Photos](#photo)
+* [Clips](#clip)
+* [Collections](#collection)
+* [Playlists](#playlist)
+
+### Image Exports:
+
+* [Image Exports](#image-export)
+
+---
+
+### <a id="movie">Movies</a>
+
+<details>
+<summary><strong>Metadata Fields</strong></summary><br>
+
+| Metadata Field | Level 0 | Level 1 | Level 2 | Level 3 | Level 9 |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| `addedAt` |  | ✓ | ✓ | ✓ | ✓ |
+| `art` |  |  |  | ✓ | ✓ |
+| `artFile` | Refer to [Image Exports](#image-export) |  |  |  |  |
+| `audienceRating` |  | ✓ | ✓ | ✓ | ✓ |
+| `audienceRatingImage` |  | ✓ | ✓ | ✓ | ✓ |
+| `chapterSource` |  |  |  | ✓ | ✓ |
+| `contentRating` |  | ✓ | ✓ | ✓ | ✓ |
+| `duration` |  | ✓ | ✓ | ✓ | ✓ |
+| `durationHuman` |  | ✓ | ✓ | ✓ | ✓ |
+| `guid` |  | ✓ | ✓ | ✓ | ✓ |
+| `key` |  |  |  | ✓ | ✓ |
+| `lastViewedAt` |  |  |  | ✓ | ✓ |
+| `librarySectionID` |  |  |  |  | ✓ |
+| `librarySectionKey` |  |  |  |  | ✓ |
+| `librarySectionTitle` |  |  |  |  | ✓ |
+| `originalTitle` |  | ✓ | ✓ | ✓ | ✓ |
+| `originallyAvailableAt` |  | ✓ | ✓ | ✓ | ✓ |
+| `rating` |  | ✓ | ✓ | ✓ | ✓ |
+| `ratingImage` |  | ✓ | ✓ | ✓ | ✓ |
+| `ratingKey` |  | ✓ | ✓ | ✓ | ✓ |
+| `studio` |  | ✓ | ✓ | ✓ | ✓ |
+| `summary` |  | ✓ | ✓ | ✓ | ✓ |
+| `tagline` |  | ✓ | ✓ | ✓ | ✓ |
+| `thumb` |  |  |  | ✓ | ✓ |
+| `thumbFile` | Refer to [Image Exports](#image-export) |  |  |  |  |
+| `title` |  | ✓ | ✓ | ✓ | ✓ |
+| `titleSort` |  | ✓ | ✓ | ✓ | ✓ |
+| `type` |  | ✓ | ✓ | ✓ | ✓ |
+| `updatedAt` |  |  |  | ✓ | ✓ |
+| `userRating` |  | ✓ | ✓ | ✓ | ✓ |
+| `viewCount` |  |  |  | ✓ | ✓ |
+| `year` |  | ✓ | ✓ | ✓ | ✓ |
+| `chapters.end` |  |  |  | ✓ | ✓ |
+| `chapters.id` |  |  |  |  | ✓ |
+| `chapters.index` |  |  |  | ✓ | ✓ |
+| `chapters.start` |  |  |  | ✓ | ✓ |
+| `chapters.tag` |  |  |  | ✓ | ✓ |
+| `chapters.thumb` |  |  |  | ✓ | ✓ |
+| `collections.id` |  |  |  |  | ✓ |
+| `collections.tag` |  |  | ✓ | ✓ | ✓ |
+| `countries.id` |  |  |  |  | ✓ |
+| `countries.tag` |  |  | ✓ | ✓ | ✓ |
+| `directors.id` |  |  |  |  | ✓ |
+| `directors.tag` |  |  | ✓ | ✓ | ✓ |
+| `fields.locked` |  |  | ✓ | ✓ | ✓ |
+| `fields.name` |  |  | ✓ | ✓ | ✓ |
+| `genres.id` |  |  |  |  | ✓ |
+| `genres.tag` |  |  | ✓ | ✓ | ✓ |
+| `guids.id` |  |  | ✓ | ✓ | ✓ |
+| `labels.id` |  |  |  |  | ✓ |
+| `labels.tag` |  |  | ✓ | ✓ | ✓ |
+| `producers.id` |  |  |  |  | ✓ |
+| `producers.tag` |  |  | ✓ | ✓ | ✓ |
+| `roles.id` |  |  |  |  | ✓ |
+| `roles.role` |  |  | ✓ | ✓ | ✓ |
+| `roles.tag` |  |  | ✓ | ✓ | ✓ |
+| `roles.thumb` |  |  |  |  | ✓ |
+| `writers.id` |  |  |  |  | ✓ |
+| `writers.tag` |  |  | ✓ | ✓ | ✓ |
+</details>
+
+<details>
+<summary><strong>Media Info Fields</strong></summary><br>
+
+| Media Info Field | Level 0 | Level 1 | Level 2 | Level 3 | Level 9 |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| `locations` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.aspectRatio` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.audioChannels` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.audioCodec` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.audioProfile` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.bitrate` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.container` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.duration` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.has64bitOffsets` |  |  |  |  | ✓ |
+| `media.hdr` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.height` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.id` |  |  |  |  | ✓ |
+| `media.optimizedForStreaming` |  |  |  |  | ✓ |
+| `media.optimizedVersion` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.target` |  |  |  |  | ✓ |
+| `media.title` |  |  |  |  | ✓ |
+| `media.videoCodec` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.videoFrameRate` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.videoProfile` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.videoResolution` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.width` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.parts.accessible` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.audioProfile` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.container` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.deepAnalysisVersion` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.duration` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.exists` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.file` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.has64bitOffsets` |  |  |  |  | ✓ |
+| `media.parts.id` |  |  |  |  | ✓ |
+| `media.parts.indexes` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.key` |  |  |  |  | ✓ |
+| `media.parts.optimizedForStreaming` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.requiredBandwidths` |  |  |  |  | ✓ |
+| `media.parts.size` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.sizeHuman` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.syncItemId` |  |  |  |  | ✓ |
+| `media.parts.syncState` |  |  |  |  | ✓ |
+| `media.parts.videoProfile` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.audioStreams.audioChannelLayout` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.bitDepth` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.bitrate` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.bitrateMode` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.channels` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.codec` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.codecID` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.default` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.dialogNorm` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.displayTitle` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.duration` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.extendedDisplayTitle` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.id` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.index` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.language` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.languageCode` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.profile` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.requiredBandwidths` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.samplingRate` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.selected` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.streamType` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.title` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.type` |  |  |  |  | ✓ |
+| `media.parts.subtitleStreams.codec` |  |  |  | ✓ | ✓ |
+| `media.parts.subtitleStreams.codecID` |  |  |  |  | ✓ |
+| `media.parts.subtitleStreams.default` |  |  |  | ✓ | ✓ |
+| `media.parts.subtitleStreams.displayTitle` |  |  |  | ✓ | ✓ |
+| `media.parts.subtitleStreams.extendedDisplayTitle` |  |  |  | ✓ | ✓ |
+| `media.parts.subtitleStreams.forced` |  |  |  | ✓ | ✓ |
+| `media.parts.subtitleStreams.format` |  |  |  | ✓ | ✓ |
+| `media.parts.subtitleStreams.headerCompression` |  |  |  |  | ✓ |
+| `media.parts.subtitleStreams.id` |  |  |  |  | ✓ |
+| `media.parts.subtitleStreams.index` |  |  |  |  | ✓ |
+| `media.parts.subtitleStreams.key` |  |  |  |  | ✓ |
+| `media.parts.subtitleStreams.language` |  |  |  | ✓ | ✓ |
+| `media.parts.subtitleStreams.languageCode` |  |  |  | ✓ | ✓ |
+| `media.parts.subtitleStreams.requiredBandwidths` |  |  |  |  | ✓ |
+| `media.parts.subtitleStreams.selected` |  |  |  |  | ✓ |
+| `media.parts.subtitleStreams.streamType` |  |  |  |  | ✓ |
+| `media.parts.subtitleStreams.title` |  |  |  | ✓ | ✓ |
+| `media.parts.subtitleStreams.type` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.bitDepth` |  |  |  | ✓ | ✓ |
+| `media.parts.videoStreams.bitrate` |  |  |  | ✓ | ✓ |
+| `media.parts.videoStreams.cabac` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.chromaLocation` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.chromaSubsampling` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.codec` |  |  |  | ✓ | ✓ |
+| `media.parts.videoStreams.codecID` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.colorPrimaries` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.colorRange` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.colorSpace` |  |  |  | ✓ | ✓ |
+| `media.parts.videoStreams.colorTrc` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.default` |  |  |  | ✓ | ✓ |
+| `media.parts.videoStreams.displayTitle` |  |  |  | ✓ | ✓ |
+| `media.parts.videoStreams.duration` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.extendedDisplayTitle` |  |  |  | ✓ | ✓ |
+| `media.parts.videoStreams.frameRate` |  |  |  | ✓ | ✓ |
+| `media.parts.videoStreams.frameRateMode` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.hasScalingMatrix` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.hdr` |  |  |  | ✓ | ✓ |
+| `media.parts.videoStreams.height` |  |  |  | ✓ | ✓ |
+| `media.parts.videoStreams.id` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.index` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.language` |  |  |  | ✓ | ✓ |
+| `media.parts.videoStreams.languageCode` |  |  |  | ✓ | ✓ |
+| `media.parts.videoStreams.level` |  |  |  | ✓ | ✓ |
+| `media.parts.videoStreams.pixelAspectRatio` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.pixelFormat` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.profile` |  |  |  | ✓ | ✓ |
+| `media.parts.videoStreams.refFrames` |  |  |  | ✓ | ✓ |
+| `media.parts.videoStreams.requiredBandwidths` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.scanType` |  |  |  | ✓ | ✓ |
+| `media.parts.videoStreams.selected` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.streamIdentifier` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.streamType` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.title` |  |  |  | ✓ | ✓ |
+| `media.parts.videoStreams.type` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.width` |  |  |  | ✓ | ✓ |
+</details>
+
+---
+
+### <a id="show">Shows</a>
+
+<details>
+<summary><strong>Metadata Fields</strong></summary><br>
+
+| Metadata Field | Level 0 | Level 1 | Level 2 | Level 3 | Level 9 |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| `addedAt` |  | ✓ | ✓ | ✓ | ✓ |
+| `art` |  |  |  | ✓ | ✓ |
+| `artFile` | Refer to [Image Exports](#image-export) |  |  |  |  |
+| `banner` |  |  |  | ✓ | ✓ |
+| `childCount` |  | ✓ | ✓ | ✓ | ✓ |
+| `contentRating` |  | ✓ | ✓ | ✓ | ✓ |
+| `duration` |  | ✓ | ✓ | ✓ | ✓ |
+| `durationHuman` |  | ✓ | ✓ | ✓ | ✓ |
+| `guid` |  | ✓ | ✓ | ✓ | ✓ |
+| `index` |  |  |  |  | ✓ |
+| `key` |  |  |  | ✓ | ✓ |
+| `lastViewedAt` |  |  |  | ✓ | ✓ |
+| `leafCount` |  |  |  |  | ✓ |
+| `librarySectionID` |  |  |  |  | ✓ |
+| `librarySectionKey` |  |  |  |  | ✓ |
+| `librarySectionTitle` |  |  |  |  | ✓ |
+| `originallyAvailableAt` |  | ✓ | ✓ | ✓ | ✓ |
+| `rating` |  | ✓ | ✓ | ✓ | ✓ |
+| `ratingKey` |  | ✓ | ✓ | ✓ | ✓ |
+| `studio` |  | ✓ | ✓ | ✓ | ✓ |
+| `summary` |  | ✓ | ✓ | ✓ | ✓ |
+| `theme` |  |  |  | ✓ | ✓ |
+| `thumb` |  |  |  | ✓ | ✓ |
+| `thumbFile` | Refer to [Image Exports](#image-export) |  |  |  |  |
+| `title` |  | ✓ | ✓ | ✓ | ✓ |
+| `titleSort` |  | ✓ | ✓ | ✓ | ✓ |
+| `type` |  | ✓ | ✓ | ✓ | ✓ |
+| `updatedAt` |  |  |  | ✓ | ✓ |
+| `userRating` |  | ✓ | ✓ | ✓ | ✓ |
+| `viewCount` |  |  |  | ✓ | ✓ |
+| `viewedLeafCount` |  |  |  |  | ✓ |
+| `year` |  | ✓ | ✓ | ✓ | ✓ |
+| `collections.id` |  |  |  |  | ✓ |
+| `collections.tag` |  |  | ✓ | ✓ | ✓ |
+| `fields.locked` |  |  | ✓ | ✓ | ✓ |
+| `fields.name` |  |  | ✓ | ✓ | ✓ |
+| `genres.id` |  |  |  |  | ✓ |
+| `genres.tag` |  |  | ✓ | ✓ | ✓ |
+| `labels.id` |  |  |  |  | ✓ |
+| `labels.tag` |  |  | ✓ | ✓ | ✓ |
+| `roles.id` |  |  |  |  | ✓ |
+| `roles.role` |  |  | ✓ | ✓ | ✓ |
+| `roles.tag` |  |  | ✓ | ✓ | ✓ |
+| `roles.thumb` |  |  |  |  | ✓ |
+| `seasons` |  | ✓<br>Includes [Seasons](#season) Level 1 | ✓<br>Includes [Seasons](#season) Level 2 | ✓<br>Includes [Seasons](#season) Level 3 | ✓<br>Includes [Seasons](#season) Level 9 |
+</details>
+
+<details>
+<summary><strong>Media Info Fields</strong></summary><br>
+
+| Media Info Field | Level 0 | Level 1 | Level 2 | Level 3 | Level 9 |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| `locations` |  |  |  |  | ✓ |
+| `seasons` |  | ✓<br>Includes [Seasons](#season) Level 1 | ✓<br>Includes [Seasons](#season) Level 2 | ✓<br>Includes [Seasons](#season) Level 3 | ✓<br>Includes [Seasons](#season) Level 9 |
+</details>
+
+---
+
+### <a id="season">Seasons</a>
+
+<details>
+<summary><strong>Metadata Fields</strong></summary><br>
+
+| Metadata Field | Level 0 | Level 1 | Level 2 | Level 3 | Level 9 |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| `addedAt` |  | ✓ | ✓ | ✓ | ✓ |
+| `art` |  |  |  | ✓ | ✓ |
+| `artFile` | Refer to [Image Exports](#image-export) |  |  |  |  |
+| `guid` |  | ✓ | ✓ | ✓ | ✓ |
+| `index` |  | ✓ | ✓ | ✓ | ✓ |
+| `key` |  |  |  | ✓ | ✓ |
+| `lastViewedAt` |  |  |  | ✓ | ✓ |
+| `leafCount` |  |  |  |  | ✓ |
+| `librarySectionID` |  |  |  |  | ✓ |
+| `librarySectionKey` |  |  |  |  | ✓ |
+| `librarySectionTitle` |  |  |  |  | ✓ |
+| `parentGuid` |  | ✓ | ✓ | ✓ | ✓ |
+| `parentIndex` |  |  |  |  | ✓ |
+| `parentKey` |  |  |  | ✓ | ✓ |
+| `parentRatingKey` |  | ✓ | ✓ | ✓ | ✓ |
+| `parentTheme` |  |  |  | ✓ | ✓ |
+| `parentThumb` |  |  |  | ✓ | ✓ |
+| `parentTitle` |  | ✓ | ✓ | ✓ | ✓ |
+| `ratingKey` |  | ✓ | ✓ | ✓ | ✓ |
+| `summary` |  | ✓ | ✓ | ✓ | ✓ |
+| `thumb` |  |  |  | ✓ | ✓ |
+| `thumbFile` | Refer to [Image Exports](#image-export) |  |  |  |  |
+| `title` |  | ✓ | ✓ | ✓ | ✓ |
+| `titleSort` |  | ✓ | ✓ | ✓ | ✓ |
+| `type` |  | ✓ | ✓ | ✓ | ✓ |
+| `updatedAt` |  |  |  | ✓ | ✓ |
+| `userRating` |  | ✓ | ✓ | ✓ | ✓ |
+| `viewCount` |  |  |  | ✓ | ✓ |
+| `viewedLeafCount` |  |  |  |  | ✓ |
+| `fields.locked` |  |  | ✓ | ✓ | ✓ |
+| `fields.name` |  |  | ✓ | ✓ | ✓ |
+| `episodes` |  | ✓<br>Includes [Episodes](#episode) Level 1 | ✓<br>Includes [Episodes](#episode) Level 2 | ✓<br>Includes [Episodes](#episode) Level 3 | ✓<br>Includes [Episodes](#episode) Level 9 |
+</details>
+
+<details>
+<summary><strong>Media Info Fields</strong></summary><br>
+
+| Media Info Field | Level 0 | Level 1 | Level 2 | Level 3 | Level 9 |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| `episodes` |  | ✓<br>Includes [Episodes](#episode) Level 1 | ✓<br>Includes [Episodes](#episode) Level 2 | ✓<br>Includes [Episodes](#episode) Level 3 | ✓<br>Includes [Episodes](#episode) Level 9 |
+</details>
+
+---
+
+### <a id="episode">Episodes</a>
+
+<details>
+<summary><strong>Metadata Fields</strong></summary><br>
+
+| Metadata Field | Level 0 | Level 1 | Level 2 | Level 3 | Level 9 |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| `addedAt` |  | ✓ | ✓ | ✓ | ✓ |
+| `art` |  |  |  | ✓ | ✓ |
+| `artFile` |  |  |  |  | ✓ |
+| `chapterSource` |  |  |  | ✓ | ✓ |
+| `contentRating` |  | ✓ | ✓ | ✓ | ✓ |
+| `duration` |  | ✓ | ✓ | ✓ | ✓ |
+| `durationHuman` |  | ✓ | ✓ | ✓ | ✓ |
+| `grandparentArt` |  |  |  | ✓ | ✓ |
+| `grandparentGuid` |  | ✓ | ✓ | ✓ | ✓ |
+| `grandparentKey` |  |  |  | ✓ | ✓ |
+| `grandparentRatingKey` |  | ✓ | ✓ | ✓ | ✓ |
+| `grandparentTheme` |  |  |  | ✓ | ✓ |
+| `grandparentThumb` |  |  |  | ✓ | ✓ |
+| `grandparentTitle` |  | ✓ | ✓ | ✓ | ✓ |
+| `guid` |  | ✓ | ✓ | ✓ | ✓ |
+| `index` |  | ✓ | ✓ | ✓ | ✓ |
+| `key` |  |  |  | ✓ | ✓ |
+| `lastViewedAt` |  |  |  | ✓ | ✓ |
+| `librarySectionID` |  |  |  |  | ✓ |
+| `librarySectionKey` |  |  |  |  | ✓ |
+| `librarySectionTitle` |  |  |  |  | ✓ |
+| `originallyAvailableAt` |  | ✓ | ✓ | ✓ | ✓ |
+| `parentGuid` |  | ✓ | ✓ | ✓ | ✓ |
+| `parentIndex` |  | ✓ | ✓ | ✓ | ✓ |
+| `parentKey` |  |  |  | ✓ | ✓ |
+| `parentRatingKey` |  | ✓ | ✓ | ✓ | ✓ |
+| `parentThumb` |  |  |  | ✓ | ✓ |
+| `parentTitle` |  | ✓ | ✓ | ✓ | ✓ |
+| `rating` |  | ✓ | ✓ | ✓ | ✓ |
+| `ratingKey` |  | ✓ | ✓ | ✓ | ✓ |
+| `summary` |  | ✓ | ✓ | ✓ | ✓ |
+| `thumb` |  |  |  | ✓ | ✓ |
+| `thumbFile` |  |  |  |  | ✓ |
+| `title` |  | ✓ | ✓ | ✓ | ✓ |
+| `titleSort` |  | ✓ | ✓ | ✓ | ✓ |
+| `type` |  | ✓ | ✓ | ✓ | ✓ |
+| `updatedAt` |  |  |  | ✓ | ✓ |
+| `userRating` |  | ✓ | ✓ | ✓ | ✓ |
+| `viewCount` |  |  |  | ✓ | ✓ |
+| `year` |  | ✓ | ✓ | ✓ | ✓ |
+| `directors.id` |  |  |  |  | ✓ |
+| `directors.tag` |  |  | ✓ | ✓ | ✓ |
+| `fields.locked` |  |  | ✓ | ✓ | ✓ |
+| `fields.name` |  |  | ✓ | ✓ | ✓ |
+| `writers.id` |  |  |  |  | ✓ |
+| `writers.tag` |  |  | ✓ | ✓ | ✓ |
+</details>
+
+<details>
+<summary><strong>Media Info Fields</strong></summary><br>
+
+| Media Info Field | Level 0 | Level 1 | Level 2 | Level 3 | Level 9 |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| `locations` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.aspectRatio` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.audioChannels` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.audioCodec` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.audioProfile` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.bitrate` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.container` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.duration` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.has64bitOffsets` |  |  |  |  | ✓ |
+| `media.hdr` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.height` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.id` |  |  |  |  | ✓ |
+| `media.optimizedForStreaming` |  |  |  |  | ✓ |
+| `media.optimizedVersion` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.target` |  |  |  |  | ✓ |
+| `media.title` |  |  |  |  | ✓ |
+| `media.videoCodec` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.videoFrameRate` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.videoProfile` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.videoResolution` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.width` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.parts.accessible` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.audioProfile` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.container` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.deepAnalysisVersion` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.duration` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.exists` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.file` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.has64bitOffsets` |  |  |  |  | ✓ |
+| `media.parts.id` |  |  |  |  | ✓ |
+| `media.parts.indexes` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.key` |  |  |  |  | ✓ |
+| `media.parts.optimizedForStreaming` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.requiredBandwidths` |  |  |  |  | ✓ |
+| `media.parts.size` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.sizeHuman` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.syncItemId` |  |  |  |  | ✓ |
+| `media.parts.syncState` |  |  |  |  | ✓ |
+| `media.parts.videoProfile` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.audioStreams.audioChannelLayout` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.bitDepth` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.bitrate` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.bitrateMode` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.channels` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.codec` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.codecID` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.default` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.dialogNorm` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.displayTitle` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.duration` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.extendedDisplayTitle` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.id` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.index` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.language` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.languageCode` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.profile` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.requiredBandwidths` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.samplingRate` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.selected` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.streamType` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.title` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.type` |  |  |  |  | ✓ |
+| `media.parts.subtitleStreams.codec` |  |  |  | ✓ | ✓ |
+| `media.parts.subtitleStreams.codecID` |  |  |  |  | ✓ |
+| `media.parts.subtitleStreams.default` |  |  |  | ✓ | ✓ |
+| `media.parts.subtitleStreams.displayTitle` |  |  |  | ✓ | ✓ |
+| `media.parts.subtitleStreams.extendedDisplayTitle` |  |  |  | ✓ | ✓ |
+| `media.parts.subtitleStreams.forced` |  |  |  | ✓ | ✓ |
+| `media.parts.subtitleStreams.format` |  |  |  | ✓ | ✓ |
+| `media.parts.subtitleStreams.headerCompression` |  |  |  |  | ✓ |
+| `media.parts.subtitleStreams.id` |  |  |  |  | ✓ |
+| `media.parts.subtitleStreams.index` |  |  |  |  | ✓ |
+| `media.parts.subtitleStreams.key` |  |  |  |  | ✓ |
+| `media.parts.subtitleStreams.language` |  |  |  | ✓ | ✓ |
+| `media.parts.subtitleStreams.languageCode` |  |  |  | ✓ | ✓ |
+| `media.parts.subtitleStreams.requiredBandwidths` |  |  |  |  | ✓ |
+| `media.parts.subtitleStreams.selected` |  |  |  |  | ✓ |
+| `media.parts.subtitleStreams.streamType` |  |  |  |  | ✓ |
+| `media.parts.subtitleStreams.title` |  |  |  | ✓ | ✓ |
+| `media.parts.subtitleStreams.type` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.bitDepth` |  |  |  | ✓ | ✓ |
+| `media.parts.videoStreams.bitrate` |  |  |  | ✓ | ✓ |
+| `media.parts.videoStreams.cabac` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.chromaLocation` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.chromaSubsampling` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.codec` |  |  |  | ✓ | ✓ |
+| `media.parts.videoStreams.codecID` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.colorPrimaries` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.colorRange` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.colorSpace` |  |  |  | ✓ | ✓ |
+| `media.parts.videoStreams.colorTrc` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.default` |  |  |  | ✓ | ✓ |
+| `media.parts.videoStreams.displayTitle` |  |  |  | ✓ | ✓ |
+| `media.parts.videoStreams.duration` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.extendedDisplayTitle` |  |  |  | ✓ | ✓ |
+| `media.parts.videoStreams.frameRate` |  |  |  | ✓ | ✓ |
+| `media.parts.videoStreams.frameRateMode` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.hasScalingMatrix` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.hdr` |  |  |  | ✓ | ✓ |
+| `media.parts.videoStreams.height` |  |  |  | ✓ | ✓ |
+| `media.parts.videoStreams.id` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.index` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.language` |  |  |  | ✓ | ✓ |
+| `media.parts.videoStreams.languageCode` |  |  |  | ✓ | ✓ |
+| `media.parts.videoStreams.level` |  |  |  | ✓ | ✓ |
+| `media.parts.videoStreams.pixelAspectRatio` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.pixelFormat` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.profile` |  |  |  | ✓ | ✓ |
+| `media.parts.videoStreams.refFrames` |  |  |  | ✓ | ✓ |
+| `media.parts.videoStreams.requiredBandwidths` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.scanType` |  |  |  | ✓ | ✓ |
+| `media.parts.videoStreams.selected` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.streamIdentifier` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.streamType` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.title` |  |  |  | ✓ | ✓ |
+| `media.parts.videoStreams.type` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.width` |  |  |  | ✓ | ✓ |
+</details>
+
+---
+
+### <a id="artist">Artists</a>
+
+<details>
+<summary><strong>Metadata Fields</strong></summary><br>
+
+| Metadata Field | Level 0 | Level 1 | Level 2 | Level 3 | Level 9 |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| `addedAt` |  | ✓ | ✓ | ✓ | ✓ |
+| `art` |  |  |  | ✓ | ✓ |
+| `artFile` | Refer to [Image Exports](#image-export) |  |  |  |  |
+| `guid` |  | ✓ | ✓ | ✓ | ✓ |
+| `index` |  |  |  |  | ✓ |
+| `key` |  |  |  | ✓ | ✓ |
+| `lastViewedAt` |  |  |  | ✓ | ✓ |
+| `librarySectionID` |  |  |  |  | ✓ |
+| `librarySectionKey` |  |  |  |  | ✓ |
+| `librarySectionTitle` |  |  |  |  | ✓ |
+| `rating` |  | ✓ | ✓ | ✓ | ✓ |
+| `ratingKey` |  | ✓ | ✓ | ✓ | ✓ |
+| `summary` |  | ✓ | ✓ | ✓ | ✓ |
+| `thumb` |  |  |  | ✓ | ✓ |
+| `thumbFile` | Refer to [Image Exports](#image-export) |  |  |  |  |
+| `title` |  | ✓ | ✓ | ✓ | ✓ |
+| `titleSort` |  | ✓ | ✓ | ✓ | ✓ |
+| `type` |  | ✓ | ✓ | ✓ | ✓ |
+| `updatedAt` |  |  |  | ✓ | ✓ |
+| `userRating` |  | ✓ | ✓ | ✓ | ✓ |
+| `viewCount` |  |  |  | ✓ | ✓ |
+| `collections.id` |  |  |  |  | ✓ |
+| `collections.tag` |  |  | ✓ | ✓ | ✓ |
+| `countries.id` |  |  |  |  | ✓ |
+| `countries.tag` |  |  | ✓ | ✓ | ✓ |
+| `fields.locked` |  |  | ✓ | ✓ | ✓ |
+| `fields.name` |  |  | ✓ | ✓ | ✓ |
+| `genres.id` |  |  |  |  | ✓ |
+| `genres.tag` |  |  | ✓ | ✓ | ✓ |
+| `moods.id` |  |  |  |  | ✓ |
+| `moods.tag` |  |  | ✓ | ✓ | ✓ |
+| `styles.id` |  |  |  |  | ✓ |
+| `styles.tag` |  |  | ✓ | ✓ | ✓ |
+| `albums` |  | ✓<br>Includes [Albums](#album) Level 1 | ✓<br>Includes [Albums](#album) Level 2 | ✓<br>Includes [Albums](#album) Level 3 | ✓<br>Includes [Albums](#album) Level 9 |
+</details>
+
+<details>
+<summary><strong>Media Info Fields</strong></summary><br>
+
+| Media Info Field | Level 0 | Level 1 | Level 2 | Level 3 | Level 9 |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| `locations` |  |  |  |  | ✓ |
+| `albums` |  | ✓<br>Includes [Albums](#album) Level 1 | ✓<br>Includes [Albums](#album) Level 2 | ✓<br>Includes [Albums](#album) Level 3 | ✓<br>Includes [Albums](#album) Level 9 |
+</details>
+
+---
+
+### <a id="album">Albums</a>
+
+<details>
+<summary><strong>Metadata Fields</strong></summary><br>
+
+| Metadata Field | Level 0 | Level 1 | Level 2 | Level 3 | Level 9 |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| `addedAt` |  | ✓ | ✓ | ✓ | ✓ |
+| `art` |  |  |  | ✓ | ✓ |
+| `artFile` | Refer to [Image Exports](#image-export) |  |  |  |  |
+| `guid` |  | ✓ | ✓ | ✓ | ✓ |
+| `index` |  | ✓ | ✓ | ✓ | ✓ |
+| `key` |  |  |  | ✓ | ✓ |
+| `lastViewedAt` |  |  |  | ✓ | ✓ |
+| `leafCount` |  |  |  |  | ✓ |
+| `librarySectionID` |  |  |  |  | ✓ |
+| `librarySectionKey` |  |  |  |  | ✓ |
+| `librarySectionTitle` |  |  |  |  | ✓ |
+| `loudnessAnalysisVersion` |  |  |  |  | ✓ |
+| `originallyAvailableAt` |  | ✓ | ✓ | ✓ | ✓ |
+| `parentGuid` |  | ✓ | ✓ | ✓ | ✓ |
+| `parentKey` |  |  |  | ✓ | ✓ |
+| `parentRatingKey` |  | ✓ | ✓ | ✓ | ✓ |
+| `parentThumb` |  |  |  | ✓ | ✓ |
+| `parentTitle` |  | ✓ | ✓ | ✓ | ✓ |
+| `rating` |  | ✓ | ✓ | ✓ | ✓ |
+| `ratingKey` |  | ✓ | ✓ | ✓ | ✓ |
+| `summary` |  | ✓ | ✓ | ✓ | ✓ |
+| `thumb` |  |  |  | ✓ | ✓ |
+| `thumbFile` | Refer to [Image Exports](#image-export) |  |  |  |  |
+| `title` |  | ✓ | ✓ | ✓ | ✓ |
+| `titleSort` |  | ✓ | ✓ | ✓ | ✓ |
+| `type` |  | ✓ | ✓ | ✓ | ✓ |
+| `updatedAt` |  |  |  | ✓ | ✓ |
+| `userRating` |  | ✓ | ✓ | ✓ | ✓ |
+| `viewCount` |  |  |  | ✓ | ✓ |
+| `viewedLeafCount` |  |  |  |  | ✓ |
+| `collections.id` |  |  |  |  | ✓ |
+| `collections.tag` |  |  | ✓ | ✓ | ✓ |
+| `fields.locked` |  |  | ✓ | ✓ | ✓ |
+| `fields.name` |  |  | ✓ | ✓ | ✓ |
+| `genres.id` |  |  |  |  | ✓ |
+| `genres.tag` |  |  | ✓ | ✓ | ✓ |
+| `labels.id` |  |  |  |  | ✓ |
+| `labels.tag` |  |  | ✓ | ✓ | ✓ |
+| `moods.id` |  |  |  |  | ✓ |
+| `moods.tag` |  |  | ✓ | ✓ | ✓ |
+| `styles.id` |  |  |  |  | ✓ |
+| `styles.tag` |  |  | ✓ | ✓ | ✓ |
+| `tracks` |  | ✓<br>Includes [Tracks](#track) Level 1 | ✓<br>Includes [Tracks](#track) Level 2 | ✓<br>Includes [Tracks](#track) Level 3 | ✓<br>Includes [Tracks](#track) Level 9 |
+</details>
+
+<details>
+<summary><strong>Media Info Fields</strong></summary><br>
+
+| Media Info Field | Level 0 | Level 1 | Level 2 | Level 3 | Level 9 |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| `tracks` |  | ✓<br>Includes [Tracks](#track) Level 1 | ✓<br>Includes [Tracks](#track) Level 2 | ✓<br>Includes [Tracks](#track) Level 3 | ✓<br>Includes [Tracks](#track) Level 9 |
+</details>
+
+---
+
+### <a id="track">Tracks</a>
+
+<details>
+<summary><strong>Metadata Fields</strong></summary><br>
+
+| Metadata Field | Level 0 | Level 1 | Level 2 | Level 3 | Level 9 |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| `addedAt` |  | ✓ | ✓ | ✓ | ✓ |
+| `art` |  |  |  | ✓ | ✓ |
+| `duration` |  | ✓ | ✓ | ✓ | ✓ |
+| `durationHuman` |  | ✓ | ✓ | ✓ | ✓ |
+| `grandparentArt` |  |  |  | ✓ | ✓ |
+| `grandparentGuid` |  | ✓ | ✓ | ✓ | ✓ |
+| `grandparentKey` |  |  |  | ✓ | ✓ |
+| `grandparentRatingKey` |  | ✓ | ✓ | ✓ | ✓ |
+| `grandparentThumb` |  |  |  | ✓ | ✓ |
+| `grandparentTitle` |  | ✓ | ✓ | ✓ | ✓ |
+| `guid` |  | ✓ | ✓ | ✓ | ✓ |
+| `index` |  | ✓ | ✓ | ✓ | ✓ |
+| `key` |  |  |  | ✓ | ✓ |
+| `lastViewedAt` |  |  |  | ✓ | ✓ |
+| `librarySectionID` |  |  |  |  | ✓ |
+| `librarySectionKey` |  |  |  |  | ✓ |
+| `librarySectionTitle` |  |  |  |  | ✓ |
+| `originalTitle` |  | ✓ | ✓ | ✓ | ✓ |
+| `parentGuid` |  | ✓ | ✓ | ✓ | ✓ |
+| `parentIndex` |  | ✓ | ✓ | ✓ | ✓ |
+| `parentKey` |  |  |  | ✓ | ✓ |
+| `parentRatingKey` |  | ✓ | ✓ | ✓ | ✓ |
+| `parentThumb` |  |  |  | ✓ | ✓ |
+| `parentTitle` |  | ✓ | ✓ | ✓ | ✓ |
+| `ratingCount` |  | ✓ | ✓ | ✓ | ✓ |
+| `ratingKey` |  | ✓ | ✓ | ✓ | ✓ |
+| `summary` |  | ✓ | ✓ | ✓ | ✓ |
+| `thumb` |  |  |  | ✓ | ✓ |
+| `title` |  | ✓ | ✓ | ✓ | ✓ |
+| `titleSort` |  | ✓ | ✓ | ✓ | ✓ |
+| `type` |  | ✓ | ✓ | ✓ | ✓ |
+| `updatedAt` |  |  |  | ✓ | ✓ |
+| `userRating` |  | ✓ | ✓ | ✓ | ✓ |
+| `viewCount` |  |  |  | ✓ | ✓ |
+| `year` |  | ✓ | ✓ | ✓ | ✓ |
+| `fields.locked` |  |  | ✓ | ✓ | ✓ |
+| `fields.name` |  |  | ✓ | ✓ | ✓ |
+| `moods.id` |  |  |  |  | ✓ |
+| `moods.tag` |  |  | ✓ | ✓ | ✓ |
+</details>
+
+<details>
+<summary><strong>Media Info Fields</strong></summary><br>
+
+| Media Info Field | Level 0 | Level 1 | Level 2 | Level 3 | Level 9 |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| `locations` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.audioChannels` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.audioCodec` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.audioProfile` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.bitrate` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.container` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.duration` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.id` |  |  |  |  | ✓ |
+| `media.title` |  |  |  |  | ✓ |
+| `media.parts.accessible` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.audioProfile` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.container` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.deepAnalysisVersion` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.duration` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.exists` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.file` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.hasThumbnail` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.id` |  |  |  |  | ✓ |
+| `media.parts.key` |  |  |  |  | ✓ |
+| `media.parts.requiredBandwidths` |  |  |  |  | ✓ |
+| `media.parts.size` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.sizeHuman` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.syncItemId` |  |  |  |  | ✓ |
+| `media.parts.syncState` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.albumGain` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.albumPeak` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.albumRange` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.audioChannelLayout` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.bitrate` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.channels` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.codec` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.codecID` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.default` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.displayTitle` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.duration` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.endRamp` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.extendedDisplayTitle` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.gain` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.id` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.index` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.loudness` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.lra` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.peak` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.requiredBandwidths` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.samplingRate` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.selected` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.startRamp` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.streamType` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.title` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.type` |  |  |  |  | ✓ |
+| `media.parts.lyricStreams.codec` |  |  |  | ✓ | ✓ |
+| `media.parts.lyricStreams.codecID` |  |  |  |  | ✓ |
+| `media.parts.lyricStreams.default` |  |  |  | ✓ | ✓ |
+| `media.parts.lyricStreams.displayTitle` |  |  |  | ✓ | ✓ |
+| `media.parts.lyricStreams.extendedDisplayTitle` |  |  |  | ✓ | ✓ |
+| `media.parts.lyricStreams.format` |  |  |  | ✓ | ✓ |
+| `media.parts.lyricStreams.id` |  |  |  |  | ✓ |
+| `media.parts.lyricStreams.index` |  |  |  |  | ✓ |
+| `media.parts.lyricStreams.key` |  |  |  |  | ✓ |
+| `media.parts.lyricStreams.minLines` |  |  |  | ✓ | ✓ |
+| `media.parts.lyricStreams.provider` |  |  |  | ✓ | ✓ |
+| `media.parts.lyricStreams.streamType` |  |  |  |  | ✓ |
+| `media.parts.lyricStreams.timed` |  |  |  | ✓ | ✓ |
+| `media.parts.lyricStreams.title` |  |  |  | ✓ | ✓ |
+| `media.parts.lyricStreams.type` |  |  |  |  | ✓ |
+</details>
+
+---
+
+### <a id="photoalbum">Photo Albums</a>
+
+<details>
+<summary><strong>Metadata Fields</strong></summary><br>
+
+| Metadata Field | Level 0 | Level 1 | Level 2 | Level 3 | Level 9 |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| `addedAt` |  | ✓ | ✓ | ✓ | ✓ |
+| `art` |  |  |  | ✓ | ✓ |
+| `composite` |  |  |  |  | ✓ |
+| `guid` |  | ✓ | ✓ | ✓ | ✓ |
+| `index` |  | ✓ | ✓ | ✓ | ✓ |
+| `key` |  |  |  | ✓ | ✓ |
+| `librarySectionID` |  |  |  |  | ✓ |
+| `librarySectionKey` |  |  |  |  | ✓ |
+| `librarySectionTitle` |  |  |  |  | ✓ |
+| `ratingKey` |  | ✓ | ✓ | ✓ | ✓ |
+| `summary` |  | ✓ | ✓ | ✓ | ✓ |
+| `thumb` |  |  |  | ✓ | ✓ |
+| `title` |  | ✓ | ✓ | ✓ | ✓ |
+| `titleSort` |  | ✓ | ✓ | ✓ | ✓ |
+| `type` |  | ✓ | ✓ | ✓ | ✓ |
+| `updatedAt` |  |  |  | ✓ | ✓ |
+| `fields.locked` |  |  | ✓ | ✓ | ✓ |
+| `fields.name` |  |  | ✓ | ✓ | ✓ |
+| `photoalbums` |  | ✓<br>Includes [Photo Albums](#photoalbum) Level 1 | ✓<br>Includes [Photo Albums](#photoalbum) Level 2 | ✓<br>Includes [Photo Albums](#photoalbum) Level 3 | ✓<br>Includes [Photo Albums](#photoalbum) Level 9 |
+| `photos` |  | ✓<br>Includes [Photos](#photo) Level 1 | ✓<br>Includes [Photos](#photo) Level 2 | ✓<br>Includes [Photos](#photo) Level 3 | ✓<br>Includes [Photos](#photo) Level 9 |
+| `clips` |  | ✓<br>Includes [Clips](#clip) Level 1 | ✓<br>Includes [Clips](#clip) Level 2 | ✓<br>Includes [Clips](#clip) Level 3 | ✓<br>Includes [Clips](#clip) Level 9 |
+</details>
+
+<details>
+<summary><strong>Media Info Fields</strong></summary><br>
+
+| Media Info Field | Level 0 | Level 1 | Level 2 | Level 3 | Level 9 |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| `photoalbums` |  | ✓<br>Includes [Photo Albums](#photoalbum) Level 1 | ✓<br>Includes [Photo Albums](#photoalbum) Level 2 | ✓<br>Includes [Photo Albums](#photoalbum) Level 3 | ✓<br>Includes [Photo Albums](#photoalbum) Level 9 |
+| `photos` |  | ✓<br>Includes [Photos](#photo) Level 1 | ✓<br>Includes [Photos](#photo) Level 2 | ✓<br>Includes [Photos](#photo) Level 3 | ✓<br>Includes [Photos](#photo) Level 9 |
+| `clips` |  | ✓<br>Includes [Clips](#clip) Level 1 | ✓<br>Includes [Clips](#clip) Level 2 | ✓<br>Includes [Clips](#clip) Level 3 | ✓<br>Includes [Clips](#clip) Level 9 |
+</details>
+
+---
+
+### <a id="photo">Photos</a>
+
+<details>
+<summary><strong>Metadata Fields</strong></summary><br>
+
+| Metadata Field | Level 0 | Level 1 | Level 2 | Level 3 | Level 9 |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| `addedAt` |  | ✓ | ✓ | ✓ | ✓ |
+| `createdAtAccuracy` |  | ✓ | ✓ | ✓ | ✓ |
+| `createdAtTZOffset` |  | ✓ | ✓ | ✓ | ✓ |
+| `guid` |  | ✓ | ✓ | ✓ | ✓ |
+| `index` |  | ✓ | ✓ | ✓ | ✓ |
+| `key` |  |  |  | ✓ | ✓ |
+| `librarySectionID` |  |  |  |  | ✓ |
+| `librarySectionKey` |  |  |  |  | ✓ |
+| `librarySectionTitle` |  |  |  |  | ✓ |
+| `originallyAvailableAt` |  | ✓ | ✓ | ✓ | ✓ |
+| `parentGuid` |  | ✓ | ✓ | ✓ | ✓ |
+| `parentIndex` |  | ✓ | ✓ | ✓ | ✓ |
+| `parentKey` |  |  |  | ✓ | ✓ |
+| `parentRatingKey` |  | ✓ | ✓ | ✓ | ✓ |
+| `parentThumb` |  |  |  | ✓ | ✓ |
+| `parentTitle` |  | ✓ | ✓ | ✓ | ✓ |
+| `ratingKey` |  | ✓ | ✓ | ✓ | ✓ |
+| `summary` |  | ✓ | ✓ | ✓ | ✓ |
+| `thumb` |  |  |  | ✓ | ✓ |
+| `title` |  | ✓ | ✓ | ✓ | ✓ |
+| `titleSort` |  | ✓ | ✓ | ✓ | ✓ |
+| `type` |  | ✓ | ✓ | ✓ | ✓ |
+| `updatedAt` |  |  |  | ✓ | ✓ |
+| `year` |  | ✓ | ✓ | ✓ | ✓ |
+| `fields.locked` |  |  |  |  | ✓ |
+| `fields.name` |  |  |  |  | ✓ |
+| `tag.id` |  |  |  |  | ✓ |
+| `tag.tag` |  |  | ✓ | ✓ | ✓ |
+| `tag.title` |  |  | ✓ | ✓ | ✓ |
+</details>
+
+<details>
+<summary><strong>Media Info Fields</strong></summary><br>
+
+| Media Info Field | Level 0 | Level 1 | Level 2 | Level 3 | Level 9 |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| `media.aperture` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.aspectRatio` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.container` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.height` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.id` |  |  |  |  | ✓ |
+| `media.iso` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.lens` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.make` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.model` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.width` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.parts.accessible` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.container` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.exists` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.file` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.id` |  |  |  |  | ✓ |
+| `media.parts.key` |  |  |  |  | ✓ |
+| `media.parts.size` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.sizeHuman` |  |  | ✓ | ✓ | ✓ |
+</details>
+
+---
+
+### <a id="clip">Clips</a>
+
+<details>
+<summary><strong>Metadata Fields</strong></summary><br>
+
+| Metadata Field | Level 0 | Level 1 | Level 2 | Level 3 | Level 9 |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| `addedAt` |  | ✓ | ✓ | ✓ | ✓ |
+| `art` |  |  |  | ✓ | ✓ |
+| `artFile` |  |  |  |  | ✓ |
+| `chapterSource` |  |  |  | ✓ | ✓ |
+| `contentRating` |  | ✓ | ✓ | ✓ | ✓ |
+| `duration` |  | ✓ | ✓ | ✓ | ✓ |
+| `durationHuman` |  | ✓ | ✓ | ✓ | ✓ |
+| `grandparentArt` |  |  |  | ✓ | ✓ |
+| `grandparentGuid` |  | ✓ | ✓ | ✓ | ✓ |
+| `grandparentKey` |  |  |  | ✓ | ✓ |
+| `grandparentRatingKey` |  | ✓ | ✓ | ✓ | ✓ |
+| `grandparentTheme` |  |  |  | ✓ | ✓ |
+| `grandparentThumb` |  |  |  | ✓ | ✓ |
+| `grandparentTitle` |  | ✓ | ✓ | ✓ | ✓ |
+| `guid` |  | ✓ | ✓ | ✓ | ✓ |
+| `index` |  | ✓ | ✓ | ✓ | ✓ |
+| `key` |  |  |  | ✓ | ✓ |
+| `lastViewedAt` |  |  |  | ✓ | ✓ |
+| `librarySectionID` |  |  |  |  | ✓ |
+| `librarySectionKey` |  |  |  |  | ✓ |
+| `librarySectionTitle` |  |  |  |  | ✓ |
+| `originallyAvailableAt` |  | ✓ | ✓ | ✓ | ✓ |
+| `parentGuid` |  | ✓ | ✓ | ✓ | ✓ |
+| `parentIndex` |  | ✓ | ✓ | ✓ | ✓ |
+| `parentKey` |  |  |  | ✓ | ✓ |
+| `parentRatingKey` |  | ✓ | ✓ | ✓ | ✓ |
+| `parentThumb` |  |  |  | ✓ | ✓ |
+| `parentTitle` |  | ✓ | ✓ | ✓ | ✓ |
+| `rating` |  | ✓ | ✓ | ✓ | ✓ |
+| `ratingKey` |  | ✓ | ✓ | ✓ | ✓ |
+| `summary` |  | ✓ | ✓ | ✓ | ✓ |
+| `thumb` |  |  |  | ✓ | ✓ |
+| `thumbFile` |  |  |  |  | ✓ |
+| `title` |  | ✓ | ✓ | ✓ | ✓ |
+| `titleSort` |  | ✓ | ✓ | ✓ | ✓ |
+| `type` |  | ✓ | ✓ | ✓ | ✓ |
+| `updatedAt` |  |  |  | ✓ | ✓ |
+| `userRating` |  | ✓ | ✓ | ✓ | ✓ |
+| `viewCount` |  |  |  | ✓ | ✓ |
+| `year` |  | ✓ | ✓ | ✓ | ✓ |
+| `directors.id` |  |  |  |  | ✓ |
+| `directors.tag` |  |  | ✓ | ✓ | ✓ |
+| `fields.locked` |  |  | ✓ | ✓ | ✓ |
+| `fields.name` |  |  | ✓ | ✓ | ✓ |
+| `writers.id` |  |  |  |  | ✓ |
+| `writers.tag` |  |  | ✓ | ✓ | ✓ |
+</details>
+
+<details>
+<summary><strong>Media Info Fields</strong></summary><br>
+
+| Media Info Field | Level 0 | Level 1 | Level 2 | Level 3 | Level 9 |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| `locations` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.aspectRatio` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.audioChannels` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.audioCodec` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.audioProfile` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.bitrate` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.container` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.duration` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.has64bitOffsets` |  |  |  |  | ✓ |
+| `media.hdr` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.height` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.id` |  |  |  |  | ✓ |
+| `media.optimizedForStreaming` |  |  |  |  | ✓ |
+| `media.optimizedVersion` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.target` |  |  |  |  | ✓ |
+| `media.title` |  |  |  |  | ✓ |
+| `media.videoCodec` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.videoFrameRate` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.videoProfile` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.videoResolution` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.width` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.parts.accessible` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.audioProfile` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.container` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.deepAnalysisVersion` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.duration` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.exists` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.file` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.has64bitOffsets` |  |  |  |  | ✓ |
+| `media.parts.id` |  |  |  |  | ✓ |
+| `media.parts.indexes` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.key` |  |  |  |  | ✓ |
+| `media.parts.optimizedForStreaming` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.requiredBandwidths` |  |  |  |  | ✓ |
+| `media.parts.size` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.sizeHuman` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.syncItemId` |  |  |  |  | ✓ |
+| `media.parts.syncState` |  |  |  |  | ✓ |
+| `media.parts.videoProfile` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.audioStreams.audioChannelLayout` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.bitDepth` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.bitrate` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.bitrateMode` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.channels` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.codec` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.codecID` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.default` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.dialogNorm` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.displayTitle` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.duration` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.extendedDisplayTitle` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.id` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.index` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.language` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.languageCode` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.profile` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.requiredBandwidths` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.samplingRate` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.selected` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.streamType` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.title` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.type` |  |  |  |  | ✓ |
+| `media.parts.subtitleStreams.codec` |  |  |  | ✓ | ✓ |
+| `media.parts.subtitleStreams.codecID` |  |  |  |  | ✓ |
+| `media.parts.subtitleStreams.default` |  |  |  | ✓ | ✓ |
+| `media.parts.subtitleStreams.displayTitle` |  |  |  | ✓ | ✓ |
+| `media.parts.subtitleStreams.extendedDisplayTitle` |  |  |  | ✓ | ✓ |
+| `media.parts.subtitleStreams.forced` |  |  |  | ✓ | ✓ |
+| `media.parts.subtitleStreams.format` |  |  |  | ✓ | ✓ |
+| `media.parts.subtitleStreams.headerCompression` |  |  |  |  | ✓ |
+| `media.parts.subtitleStreams.id` |  |  |  |  | ✓ |
+| `media.parts.subtitleStreams.index` |  |  |  |  | ✓ |
+| `media.parts.subtitleStreams.key` |  |  |  |  | ✓ |
+| `media.parts.subtitleStreams.language` |  |  |  | ✓ | ✓ |
+| `media.parts.subtitleStreams.languageCode` |  |  |  | ✓ | ✓ |
+| `media.parts.subtitleStreams.requiredBandwidths` |  |  |  |  | ✓ |
+| `media.parts.subtitleStreams.selected` |  |  |  |  | ✓ |
+| `media.parts.subtitleStreams.streamType` |  |  |  |  | ✓ |
+| `media.parts.subtitleStreams.title` |  |  |  | ✓ | ✓ |
+| `media.parts.subtitleStreams.type` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.bitDepth` |  |  |  | ✓ | ✓ |
+| `media.parts.videoStreams.bitrate` |  |  |  | ✓ | ✓ |
+| `media.parts.videoStreams.cabac` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.chromaLocation` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.chromaSubsampling` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.codec` |  |  |  | ✓ | ✓ |
+| `media.parts.videoStreams.codecID` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.colorPrimaries` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.colorRange` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.colorSpace` |  |  |  | ✓ | ✓ |
+| `media.parts.videoStreams.colorTrc` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.default` |  |  |  | ✓ | ✓ |
+| `media.parts.videoStreams.displayTitle` |  |  |  | ✓ | ✓ |
+| `media.parts.videoStreams.duration` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.extendedDisplayTitle` |  |  |  | ✓ | ✓ |
+| `media.parts.videoStreams.frameRate` |  |  |  | ✓ | ✓ |
+| `media.parts.videoStreams.frameRateMode` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.hasScalingMatrix` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.hdr` |  |  |  | ✓ | ✓ |
+| `media.parts.videoStreams.height` |  |  |  | ✓ | ✓ |
+| `media.parts.videoStreams.id` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.index` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.language` |  |  |  | ✓ | ✓ |
+| `media.parts.videoStreams.languageCode` |  |  |  | ✓ | ✓ |
+| `media.parts.videoStreams.level` |  |  |  | ✓ | ✓ |
+| `media.parts.videoStreams.pixelAspectRatio` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.pixelFormat` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.profile` |  |  |  | ✓ | ✓ |
+| `media.parts.videoStreams.refFrames` |  |  |  | ✓ | ✓ |
+| `media.parts.videoStreams.requiredBandwidths` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.scanType` |  |  |  | ✓ | ✓ |
+| `media.parts.videoStreams.selected` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.streamIdentifier` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.streamType` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.title` |  |  |  | ✓ | ✓ |
+| `media.parts.videoStreams.type` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.width` |  |  |  | ✓ | ✓ |
+</details>
+
+---
+
+### <a id="collection">Collections</a>
+
+<details>
+<summary><strong>Metadata Fields</strong></summary><br>
+
+| Metadata Field | Level 0 | Level 1 | Level 2 | Level 3 | Level 9 |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| `addedAt` |  | ✓ | ✓ | ✓ | ✓ |
+| `art` |  |  |  | ✓ | ✓ |
+| `artFile` | Refer to [Image Exports](#image-export) |  |  |  |  |
+| `childCount` |  | ✓ | ✓ | ✓ | ✓ |
+| `collectionMode` |  | ✓ | ✓ | ✓ | ✓ |
+| `collectionSort` |  | ✓ | ✓ | ✓ | ✓ |
+| `contentRating` |  | ✓ | ✓ | ✓ | ✓ |
+| `guid` |  | ✓ | ✓ | ✓ | ✓ |
+| `index` |  |  |  |  | ✓ |
+| `key` |  |  |  | ✓ | ✓ |
+| `librarySectionID` |  |  |  |  | ✓ |
+| `librarySectionKey` |  |  |  |  | ✓ |
+| `librarySectionTitle` |  |  |  |  | ✓ |
+| `maxYear` |  | ✓ | ✓ | ✓ | ✓ |
+| `minYear` |  | ✓ | ✓ | ✓ | ✓ |
+| `ratingKey` |  | ✓ | ✓ | ✓ | ✓ |
+| `subtype` |  | ✓ | ✓ | ✓ | ✓ |
+| `summary` |  | ✓ | ✓ | ✓ | ✓ |
+| `thumb` |  |  |  | ✓ | ✓ |
+| `thumbFile` | Refer to [Image Exports](#image-export) |  |  |  |  |
+| `title` |  | ✓ | ✓ | ✓ | ✓ |
+| `titleSort` |  | ✓ | ✓ | ✓ | ✓ |
+| `type` |  | ✓ | ✓ | ✓ | ✓ |
+| `updatedAt` |  |  |  | ✓ | ✓ |
+| `fields.locked` |  |  | ✓ | ✓ | ✓ |
+| `fields.name` |  |  | ✓ | ✓ | ✓ |
+| `labels.id` |  |  |  |  | ✓ |
+| `labels.tag` |  |  | ✓ | ✓ | ✓ |
+| `children` |  | ✓<br>Includes [Children](#children) Level 1 | ✓<br>Includes [Children](#children) Level 2 | ✓<br>Includes [Children](#children) Level 3 | ✓<br>Includes [Children](#children) Level 9 |
+</details>
+
+<details>
+<summary><strong>Media Info Fields</strong></summary><br>
+
+| Media Info Field | Level 0 | Level 1 | Level 2 | Level 3 | Level 9 |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| `children` |  | ✓<br>Includes [Children](#children) Level 1 | ✓<br>Includes [Children](#children) Level 2 | ✓<br>Includes [Children](#children) Level 3 | ✓<br>Includes [Children](#children) Level 9 |
+</details>
+
+* **Note:** `children` can be [Movies](#movie) or [Shows](#show) depending on the collection
+
+---
+
+### <a id="playlist">Playlists</a>
+
+<details>
+<summary><strong>Metadata Fields</strong></summary><br>
+
+| Metadata Field | Level 0 | Level 1 | Level 2 | Level 3 | Level 9 |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| `addedAt` |  | ✓ | ✓ | ✓ | ✓ |
+| `composite` |  |  |  | ✓ | ✓ |
+| `duration` |  | ✓ | ✓ | ✓ | ✓ |
+| `durationHuman` |  | ✓ | ✓ | ✓ | ✓ |
+| `guid` |  | ✓ | ✓ | ✓ | ✓ |
+| `key` |  |  |  | ✓ | ✓ |
+| `leafCount` |  |  |  |  | ✓ |
+| `playlistType` |  | ✓ | ✓ | ✓ | ✓ |
+| `ratingKey` |  | ✓ | ✓ | ✓ | ✓ |
+| `smart` |  | ✓ | ✓ | ✓ | ✓ |
+| `summary` |  | ✓ | ✓ | ✓ | ✓ |
+| `title` |  | ✓ | ✓ | ✓ | ✓ |
+| `type` |  | ✓ | ✓ | ✓ | ✓ |
+| `updatedAt` |  |  |  | ✓ | ✓ |
+| `items` |  | ✓<br>Includes [Items](#item) Level 1 | ✓<br>Includes [Items](#item) Level 2 | ✓<br>Includes [Items](#item) Level 3 | ✓<br>Includes [Items](#item) Level 9 |
+</details>
+
+<details>
+<summary><strong>Media Info Fields</strong></summary><br>
+
+| Media Info Field | Level 0 | Level 1 | Level 2 | Level 3 | Level 9 |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| `items` |  | ✓<br>Includes [Items](#item) Level 1 | ✓<br>Includes [Items](#item) Level 2 | ✓<br>Includes [Items](#item) Level 3 | ✓<br>Includes [Items](#item) Level 9 |
+</details>
+
+* **Note:** `items` can be [Movies](#movie), [Episodes](#episode), [Tracks](#track), or [Photos](#photo) depending on the playlist
+
+---
+
+### <a id="image-export">Image Exports</a>
+* Images will be exported to a `.images` folder alongside the data file with the extension `.thumb.jpg` for posters/covers and `.art.jpg` for background artwork.
+  * **Warning:** Exporting images may take a long time!
+* Images will only be exported by the selected image export level for the following media types:
+  * Movies, shows, seasons, artists, albums, collections and collection children, playlist items
+* Additional images for _any_ media type can be exported by adding `thumbFile` for posters/covers and `artFile` for background artwork to the custom metadata fields.
+  * **Note:** Adding the custom field will export _all_ images of that type regardless of the selected level.
+
+#### Image Export Levels
+
+| Image Type | Level 0 | Level 1 | Level 2 | Level 9 |
+| --- | --- | --- | --- | --- |
+| Posters and Covers<br>`thumbFile` | No poster/cover images | All custom poster/cover images which have been uploaded manually and are currently selected as the active poster/cover | All currently selected poster/cover images which have been changed from the default poster/cover | All poster/cover images |
+| Background Artwork<br>`artFile` | No background artwork images | All custom background artwork images which have been uploaded manually and are currently selected as the active artwork | All currently selected background artwork images which have been changed from the default artwork | All background artwork images |
