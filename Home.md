@@ -12,11 +12,13 @@ Something isn't working properly?
 * [[Frequently Asked Questions]]
 * [[Notification Agents Guide]]
 * [[Custom Notification Conditions]]
+* [[Exporter Guide]]
 * [[3rd Party APIs Guide]]
 * [[Debugging]]
 
 Looking to extend your Tautulli functionality?
 * [[Custom Scripts]]
+* [[Tautulli API Reference]]
 
 ## Tautulli Remote Wiki
 
