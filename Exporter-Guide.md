@@ -15,8 +15,10 @@
 * [Collections](#collection)
 * [Playlists](#playlist)
 
-### Image Exports:
+### Additional Information:
 
+* [Custom Fields](#custom-field)
+* [File Formats](#file-format)
 * [Image Exports](#image-export)
 
 ---
@@ -1084,7 +1086,7 @@
 | `children` |  | ✓<br>Includes [Children](#children) Level 1 | ✓<br>Includes [Children](#children) Level 2 | ✓<br>Includes [Children](#children) Level 3 | ✓<br>Includes [Children](#children) Level 9 |
 </details>
 
-* **Note:** `children` can be [Movies](#movie) or [Shows](#show) depending on the collection
+* <a id="children">**Note:**</a> `children` can be [Movies](#movie) or [Shows](#show) depending on the collection
 
 ---
 
@@ -1120,7 +1122,28 @@
 | `items` |  | ✓<br>Includes [Items](#item) Level 1 | ✓<br>Includes [Items](#item) Level 2 | ✓<br>Includes [Items](#item) Level 3 | ✓<br>Includes [Items](#item) Level 9 |
 </details>
 
-* **Note:** `items` can be [Movies](#movie), [Episodes](#episode), [Tracks](#track), or [Photos](#photo) depending on the playlist
+* <a id="item">**Note:**</a> `items` can be [Movies](#movie), [Episodes](#episode), [Tracks](#track), or [Photos](#photo) depending on the playlist
+
+---
+
+### <a id="custom-field">Custom Fields</a>
+
+* Custom fields can be added *in addition* to any export level. All fields from the selected metadata or media info level *plus* the custom fields will be exported.
+* Custom fields for child media types are prefixed with the media type.
+  * e.g. When exporting a TV show, the custom field `seasons.episodes.title` will export the episode title for all seasons and all episodes.
+* For [Collections](#collection) and [Playlists](#playlist), the `children` and `items` prefix can be different media types depending on the context. Refer to the sections above for the possible media types.
+  * e.g. `children.title` will be the movie title in a movie collection or `children.seasons.episodes.title` will be the episode titles for a TV show collection.
+
+---
+
+### <a id="file-format">File Formats</a>
+
+| Format | Notes |
+| --- | --- |
+| `csv` | <ul><li>Each row in the `csv` file is unique so there may be multiple rows for the same media item.</li><li>e.g. Each `genres.tag` will be on it's own row so a single movie may have multiple rows.</li></ul> |
+| `json` | <ul><li>Standard `json` format.</li></ul> |
+| `xml` | <ul><li>The `xml` export is different than the [Plex XML data](https://support.plex.tv/articles/201998867-investigate-media-information-and-formats/).</li></ul> |
+| `m3u8` | <ul><li>Export level selections are not allowed for `m3u8` files.</li><li>Only exports a `m3u8` playlist file with the paths to all the media items without any additional metadata.</li></ul> |
 
 ---
 
