@@ -1,5 +1,3 @@
-# Tautulli API Reference
-
 ## General structure
 The API endpoint is
 ```
