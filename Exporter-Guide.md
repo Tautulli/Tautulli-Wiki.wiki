@@ -129,6 +129,7 @@
 | `media.parts.indexes` |  |  | ✓ | ✓ | ✓ |
 | `media.parts.key` |  |  |  |  | ✓ |
 | `media.parts.optimizedForStreaming` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.packetLength` |  |  |  |  | ✓ |
 | `media.parts.requiredBandwidths` |  |  |  |  | ✓ |
 | `media.parts.size` |  |  | ✓ | ✓ | ✓ |
 | `media.parts.sizeHuman` |  |  | ✓ | ✓ | ✓ |
@@ -176,6 +177,14 @@
 | `media.parts.subtitleStreams.streamType` |  |  |  |  | ✓ |
 | `media.parts.subtitleStreams.title` |  |  |  | ✓ | ✓ |
 | `media.parts.subtitleStreams.type` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.DOVIBLCompatID` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.DOVIBLPresent` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.DOVIELPresent` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.DOVILevel` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.DOVIPresent` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.DOVIProfile` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.DOVIRPUPresent` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.DOVIVersion` |  |  |  |  | ✓ |
 | `media.parts.videoStreams.bitDepth` |  |  |  | ✓ | ✓ |
 | `media.parts.videoStreams.bitrate` |  |  |  | ✓ | ✓ |
 | `media.parts.videoStreams.cabac` |  |  |  |  | ✓ |
@@ -426,6 +435,7 @@
 | `media.parts.indexes` |  |  | ✓ | ✓ | ✓ |
 | `media.parts.key` |  |  |  |  | ✓ |
 | `media.parts.optimizedForStreaming` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.packetLength` |  |  |  |  | ✓ |
 | `media.parts.requiredBandwidths` |  |  |  |  | ✓ |
 | `media.parts.size` |  |  | ✓ | ✓ | ✓ |
 | `media.parts.sizeHuman` |  |  | ✓ | ✓ | ✓ |
@@ -473,6 +483,14 @@
 | `media.parts.subtitleStreams.streamType` |  |  |  |  | ✓ |
 | `media.parts.subtitleStreams.title` |  |  |  | ✓ | ✓ |
 | `media.parts.subtitleStreams.type` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.DOVIBLCompatID` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.DOVIBLPresent` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.DOVIELPresent` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.DOVILevel` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.DOVIPresent` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.DOVIProfile` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.DOVIRPUPresent` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.DOVIVersion` |  |  |  |  | ✓ |
 | `media.parts.videoStreams.bitDepth` |  |  |  | ✓ | ✓ |
 | `media.parts.videoStreams.bitrate` |  |  |  | ✓ | ✓ |
 | `media.parts.videoStreams.cabac` |  |  |  |  | ✓ |
@@ -952,6 +970,7 @@
 | `media.parts.indexes` |  |  | ✓ | ✓ | ✓ |
 | `media.parts.key` |  |  |  |  | ✓ |
 | `media.parts.optimizedForStreaming` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.packetLength` |  |  |  |  | ✓ |
 | `media.parts.requiredBandwidths` |  |  |  |  | ✓ |
 | `media.parts.size` |  |  | ✓ | ✓ | ✓ |
 | `media.parts.sizeHuman` |  |  | ✓ | ✓ | ✓ |
@@ -999,6 +1018,14 @@
 | `media.parts.subtitleStreams.streamType` |  |  |  |  | ✓ |
 | `media.parts.subtitleStreams.title` |  |  |  | ✓ | ✓ |
 | `media.parts.subtitleStreams.type` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.DOVIBLCompatID` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.DOVIBLPresent` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.DOVIELPresent` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.DOVILevel` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.DOVIPresent` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.DOVIProfile` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.DOVIRPUPresent` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.DOVIVersion` |  |  |  |  | ✓ |
 | `media.parts.videoStreams.bitDepth` |  |  |  | ✓ | ✓ |
 | `media.parts.videoStreams.bitrate` |  |  |  | ✓ | ✓ |
 | `media.parts.videoStreams.cabac` |  |  |  |  | ✓ |
@@ -1086,7 +1113,7 @@
 | `children` |  | ✓<br>Includes [Children](#children) Level 1 | ✓<br>Includes [Children](#children) Level 2 | ✓<br>Includes [Children](#children) Level 3 | ✓<br>Includes [Children](#children) Level 9 |
 </details>
 
-* <a id="children">**Note:**</a> `children` can be [Movies](#movie) or [Shows](#show) depending on the collection
+* <a id="children">**Note:**</a> `children` can be [Movies](#movie) or [Shows](#show) depending on the collection.
 
 ---
 
@@ -1122,7 +1149,7 @@
 | `items` |  | ✓<br>Includes [Items](#item) Level 1 | ✓<br>Includes [Items](#item) Level 2 | ✓<br>Includes [Items](#item) Level 3 | ✓<br>Includes [Items](#item) Level 9 |
 </details>
 
-* <a id="item">**Note:**</a> `items` can be [Movies](#movie), [Episodes](#episode), [Tracks](#track), or [Photos](#photo) depending on the playlist
+* <a id="item">**Note:**</a> `items` can be [Movies](#movie), [Episodes](#episode), [Tracks](#track), or [Photos](#photo) depending on the playlist.
 
 ---
 
