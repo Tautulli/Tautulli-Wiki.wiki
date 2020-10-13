@@ -78,8 +78,8 @@ Tautulli will be installed to `/opt/Tautulli`.
 
 1. Open a terminal.
 1. Install prerequisites:
-    * Ubuntu/Debian: `sudo apt-get install git-core python3.7`
-    * Fedora: `sudo yum install git python3`
+    * Ubuntu/Debian: `sudo apt-get install git python3.7 python3-setuptools`
+    * Fedora: `sudo yum install git python3 python3-setuptools`
 1. Change directory: `cd /opt`
 1. Clone Tautulli: `sudo git clone https://github.com/Tautulli/Tautulli.git`
 1. Add the Tautulli user:
