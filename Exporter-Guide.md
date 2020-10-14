@@ -1,5 +1,13 @@
 ## Exporter Guide
 
+### Contents
+
+* [Introduction](#introduction)
+* [File Formats](#file-format)
+* [Export Levels](#export-level)
+* [Custom Fields](#custom-field)
+* [Image Exports](#image-export)
+
 ### Media Type Fields:
 
 * [Movies](#movie)
@@ -15,11 +23,54 @@
 * [Collections](#collection)
 * [Playlists](#playlist)
 
-### Additional Information:
+---
 
-* [Custom Fields](#custom-field)
-* [File Formats](#file-format)
-* [Image Exports](#image-export)
+### <a id="introduction">Introduction</a>
+
+
+---
+
+### <a id="file-format">File Formats</a>
+
+| Format | Notes |
+| --- | --- |
+| `csv` | <ul><li>Each row in the `csv` file is unique so there may be multiple rows for the same media item.</li><li>e.g. Each `genres.tag` will be on it's own row so a single movie may have multiple rows.</li></ul> |
+| `json` | <ul><li>Standard `json` format.</li></ul> |
+| `xml` | <ul><li>The `xml` export is different than the [Plex XML data](https://support.plex.tv/articles/201998867-investigate-media-information-and-formats/).</li></ul> |
+| `m3u8` | <ul><li>Export level selections are not allowed for `m3u8` files.</li><li>Only exports a `m3u8` playlist file with the paths to all the media items without any additional metadata.</li></ul> |
+
+---
+
+### <a id="export-level">Export Levels</a>
+
+
+---
+
+### <a id="custom-field">Custom Fields</a>
+
+* Custom fields can be added *in addition* to any export level. All fields from the selected metadata or media info level *plus* the custom fields will be exported.
+* Custom fields for child media types are prefixed with the media type.
+  * e.g. When exporting a TV show, the custom field `seasons.episodes.title` will export the episode title for all seasons and all episodes.
+* For [Collections](#collection) and [Playlists](#playlist), the `children` and `items` prefix can be different media types depending on the context. Refer to the sections above for the possible media types.
+  * e.g. `children.title` will be the movie title in a movie collection or `children.seasons.episodes.title` will be the episode titles for a TV show collection.
+
+---
+
+### <a id="image-export">Image Exports</a>
+* Images will be exported to a `.images` folder alongside the data file with the extension `.thumb.jpg` for posters/covers and `.art.jpg` for background artwork.
+  * **Warning:** Exporting images may take a long time!
+* Images will only be exported by the selected image export level for the following media types:
+  * Movies, shows, seasons, artists, albums, collections and collection children, playlist items
+* Additional images for _any_ media type can be exported by adding `thumbFile` for posters/covers and `artFile` for background artwork to the custom metadata fields.
+  * e.g. Adding `episodes.thumbFile` to the custom metadata fields will export all episode thumbnails even though it is not included in any of the image export levels.
+  * **Note:** Adding the custom field will export _all_ images of that type regardless of the selected level.
+
+#### Image Export Levels
+
+| Image Type | Level 0 | Level 1 | Level 2 | Level 9 |
+| --- | --- | --- | --- | --- |
+| Posters and Covers<br>`thumbFile` | No poster/cover images | All custom poster/cover images which have been uploaded manually and are currently selected as the active poster/cover | All currently selected poster/cover images which have been changed from the default poster/cover | All poster/cover images |
+| Background Artwork<br>`artFile` | No background artwork images | All custom background artwork images which have been uploaded manually and are currently selected as the active artwork | All currently selected background artwork images which have been changed from the default artwork | All background artwork images |
 
 ---
 
@@ -1150,42 +1201,3 @@
 </details>
 
 * <a id="item">**Note:**</a> `items` can be [Movies](#movie), [Episodes](#episode), [Tracks](#track), or [Photos](#photo) depending on the playlist.
-
----
-
-### <a id="custom-field">Custom Fields</a>
-
-* Custom fields can be added *in addition* to any export level. All fields from the selected metadata or media info level *plus* the custom fields will be exported.
-* Custom fields for child media types are prefixed with the media type.
-  * e.g. When exporting a TV show, the custom field `seasons.episodes.title` will export the episode title for all seasons and all episodes.
-* For [Collections](#collection) and [Playlists](#playlist), the `children` and `items` prefix can be different media types depending on the context. Refer to the sections above for the possible media types.
-  * e.g. `children.title` will be the movie title in a movie collection or `children.seasons.episodes.title` will be the episode titles for a TV show collection.
-
----
-
-### <a id="file-format">File Formats</a>
-
-| Format | Notes |
-| --- | --- |
-| `csv` | <ul><li>Each row in the `csv` file is unique so there may be multiple rows for the same media item.</li><li>e.g. Each `genres.tag` will be on it's own row so a single movie may have multiple rows.</li></ul> |
-| `json` | <ul><li>Standard `json` format.</li></ul> |
-| `xml` | <ul><li>The `xml` export is different than the [Plex XML data](https://support.plex.tv/articles/201998867-investigate-media-information-and-formats/).</li></ul> |
-| `m3u8` | <ul><li>Export level selections are not allowed for `m3u8` files.</li><li>Only exports a `m3u8` playlist file with the paths to all the media items without any additional metadata.</li></ul> |
-
----
-
-### <a id="image-export">Image Exports</a>
-* Images will be exported to a `.images` folder alongside the data file with the extension `.thumb.jpg` for posters/covers and `.art.jpg` for background artwork.
-  * **Warning:** Exporting images may take a long time!
-* Images will only be exported by the selected image export level for the following media types:
-  * Movies, shows, seasons, artists, albums, collections and collection children, playlist items
-* Additional images for _any_ media type can be exported by adding `thumbFile` for posters/covers and `artFile` for background artwork to the custom metadata fields.
-  * e.g. Adding `episodes.thumbFile` to the custom metadata fields will export all episode thumbnails even though it is not included in any of the image export levels.
-  * **Note:** Adding the custom field will export _all_ images of that type regardless of the selected level.
-
-#### Image Export Levels
-
-| Image Type | Level 0 | Level 1 | Level 2 | Level 9 |
-| --- | --- | --- | --- | --- |
-| Posters and Covers<br>`thumbFile` | No poster/cover images | All custom poster/cover images which have been uploaded manually and are currently selected as the active poster/cover | All currently selected poster/cover images which have been changed from the default poster/cover | All poster/cover images |
-| Background Artwork<br>`artFile` | No background artwork images | All custom background artwork images which have been uploaded manually and are currently selected as the active artwork | All currently selected background artwork images which have been changed from the default artwork | All background artwork images |
