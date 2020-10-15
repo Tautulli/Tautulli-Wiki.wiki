@@ -1,12 +1,14 @@
 ## Exporter Guide
 
-### Contents
+### Contents:
 
 * [Introduction](#introduction)
 * [File Formats](#file-format)
+  * [Export Individual Files](#individual-files)
 * [Export Levels](#export-level)
-* [Custom Fields](#custom-field)
+  * [Custom Fields](#custom-field)
 * [Image Exports](#image-export)
+  * [Image Export Levels](#image-export-level)
 
 ### Media Type Fields:
 
@@ -25,38 +27,70 @@
 
 ---
 
-### <a id="introduction">Introduction</a>
+## <a id="introduction">Introduction</a>
+
+The exporter feature of Tautulli allows you to export metadata and media info from your Plex library. The exporter can be accessed from various locations:
+
+1. On any library page from the [Collections](../images/exporter_library_collections.png), [Playlists](../images/exporter_library_playlists.png), or [Export](../images/exporter_library_export.png) tabs. This will allow you to export all of your collections, playlists or all items for any library on your Plex server.
+1. On any user page from the [Playlists](../images/exporter_user_playlists.png) tab. This will allow you to export all of a user's playlists for any user on your Plex server.
+1. On any media info page from the [Export](../images/exporter_media_info.png) tab. This will allow you to export the metadata for any single media item on your Plex server.
+
+Clicking on the export button on any of those pages will open up the [Export Metadata modal](../images/exporter_modal.png) where you can customize your export. All the customization options are described in the sections below.
+
+The [Metadata Exports table](../images/exporter_table.png) on the library, user, or media info page will list all your previous exports and allow you to view or download a copy of the exported files. The download will return the exported file if only a single data file is exported, otherwise the download will return a `zip` archive containing all the exported data files and images.
 
 
----
+## <a id="file-format">File Formats</a>
 
-### <a id="file-format">File Formats</a>
+Metadata can be exported to various file formats. Notes about each file format is listed in the following table.
 
-| Format | Notes |
-| --- | --- |
+| File Format | Notes |
+| :---: | --- |
 | `csv` | <ul><li>Each row in the `csv` file is unique so there may be multiple rows for the same media item.</li><li>e.g. Each `genres.tag` will be on it's own row so a single movie may have multiple rows.</li></ul> |
 | `json` | <ul><li>Standard `json` format.</li></ul> |
 | `xml` | <ul><li>The `xml` export is different than the [Plex XML data](https://support.plex.tv/articles/201998867-investigate-media-information-and-formats/).</li></ul> |
 | `m3u8` | <ul><li>Export level selections are not allowed for `m3u8` files.</li><li>Only exports a `m3u8` playlist file with the paths to all the media items without any additional metadata.</li></ul> |
 
----
+### <a id="individual-files">Export Individual Files</a>
 
-### <a id="export-level">Export Levels</a>
+Enable this option to export one file for each item instead of a single file containing all items.
+* **Note:** This option is only available when exporting collections, playlists or all items from the library or user page.
 
 
----
+## <a id="export-level">Export Levels</a>
+
+The exporter has several predefined export levels. The export levels are separated into _metadata levels_ which include fields about the metadata of the item (e.g. `title`, `year`, `summary`, etc.) and _media info levels_ which include fields about the media file (e.g. `media.videoResolution`, `media.audioCodec`, `media.hdr`, etc.). The metadata level and media info level can be different, and the same level *does not* need to be selected for both. Higher levels will include all the fields from the lower levels. The fields that will be exported for each level are listed in the [Media Type Fields](#media-type-fields) sections below.
+
+The currently available export levels are listed in the following tables.
+
+| Matadata Level | Description |
+| :---: | --- |
+| **Level 0** | None / Custom |
+| **Level 1** | Basic Metadata |
+| **Level 2** | Extended Metadata |
+| **Level 3** | Advanced Metadata |
+| **Level 9** | All Metadata |
+
+| Media Info Level | Description |
+| :---: | --- |
+| **Level 0** | None / Custom |
+| **Level 1** | Basic Media Info|
+| **Level 2** | Extended Media Info |
+| **Level 3** | Advanced Media Info |
+| **Level 9** | All Media Info |
 
 ### <a id="custom-field">Custom Fields</a>
 
-* Custom fields can be added *in addition* to any export level. All fields from the selected metadata or media info level *plus* the custom fields will be exported.
-* Custom fields for child media types are prefixed with the media type.
-  * e.g. When exporting a TV show, the custom field `seasons.episodes.title` will export the episode title for all seasons and all episodes.
-* For [Collections](#collection) and [Playlists](#playlist), the `children` and `items` prefix can be different media types depending on the context. Refer to the sections above for the possible media types.
-  * e.g. `children.title` will be the movie title in a movie collection or `children.seasons.episodes.title` will be the episode titles for a TV show collection.
+[Custom fields](../images/exporter_custom_fields.png) can be added *in addition* to any export level. All fields from the selected metadata or media info level *plus* the custom fields will be exported. Start typing in the custom field box to search for a specific field to add. Some fields will be disabled to indicate that it is already included in the selected export level. All the available fields are listed in the [Media Type Fields](#media-type-fields) sections below.
 
----
+* **Note:** Custom fields for child media types are prefixed with the media type and separated with periods (`.`). The periods also delineate the tree structure in the `json` or `xml` file.
+  * e.g. The `seasons.episodes.title` field will export the episode title for all seasons and all episodes for a TV show.
 
-### <a id="image-export">Image Exports</a>
+* **Note:** For [Collections](#collection) and [Playlists](#playlist), the `children` and `items` prefix can be different media types depending on the context. Refer to the [Media Type Fields](#media-type-fields) sections below for all the possible media types.
+  * e.g. The `children.title` field will be the movie title in a movie collection or TV show titles in a TV show collection.
+
+
+## <a id="image-export">Image Exports</a>
 * Images will be exported to a `.images` folder alongside the data file with the extension `.thumb.jpg` for posters/covers and `.art.jpg` for background artwork.
   * **Warning:** Exporting images may take a long time!
 * Images will only be exported by the selected image export level for the following media types:
@@ -65,7 +99,14 @@
   * e.g. Adding `episodes.thumbFile` to the custom metadata fields will export all episode thumbnails even though it is not included in any of the image export levels.
   * **Note:** Adding the custom field will export _all_ images of that type regardless of the selected level.
 
-#### Image Export Levels
+### <a id="image-export-level">Image Export Levels</a>
+
+| Image Export Level |  Posters and Covers<br>`thumbFile` | Background Artwork<br>`artFile` | 
+| :---: | --- | --- |
+| **Level 0** |  |  |
+| **Level 0** |  |  |
+| **Level 0** |  |  |
+| **Level 0** |  |  |
 
 | Image Type | Level 0 | Level 1 | Level 2 | Level 9 |
 | --- | --- | --- | --- | --- |
