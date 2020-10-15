@@ -113,6 +113,21 @@ Returns:
 Delete and recreate the cache directory.
 
 
+### delete_export
+Delete exports from Tautulli.
+
+```
+Required parameters:
+    export_id (int):          The row id of the exported file to delete
+
+Optional parameters:
+    delete_all (bool):        'true' to delete all exported files
+
+Returns:
+    None
+```
+
+
 ### delete_history
 Delete history rows from Tautulli.
 
@@ -223,7 +238,8 @@ Remove a mobile device from the database.
 
 ```
 Required parameters:
-    mobile_device_id (int):        The device id to delete
+    mobile_device_id (int):        The mobile device database id to delete, OR
+    device_id (str):               The unique device identifier for the mobile device
 
 Optional parameters:
     None
@@ -332,6 +348,21 @@ Download the Tautulli configuration file.
 Download the Tautulli database file.
 
 
+### download_export
+Download an exported metadata file
+
+```
+Required parameters:
+    export_id (int):          The row id of the exported file to download
+
+Optional parameters:
+    None
+
+Returns:
+    download
+```
+
+
 ### download_log
 Download the Tautulli log file.
 
@@ -372,6 +403,35 @@ Optional paramters:
 
 Returns:
     None
+```
+
+
+### export_metadata
+Export library or media metadata to a file
+
+```
+Required parameters:
+    section_id (int):          The section id of the library items to export, OR
+    user_id (int):             The user id of the playlist items to export, OR
+    rating_key (int):          The rating key of the media item to export
+
+Optional parameters:
+    file_format (str):         csv (default), json, xml, or m3u8
+    metadata_level (int):      The level of metadata to export (default 1)
+    media_info_level (int):    The level of media info to export (default 1)
+    thumb_level (int):         The level of poster/cover images to export (default 0)
+    art_level (int):           The level of background artwork images to export (default 0)
+    custom_fields (str):       Comma separated list of custom fields to export
+                               in addition to the export level selected
+    export_type (str):         'collection' or 'playlist' for library/user export,
+                               otherwise default to all library items
+    individual_files (bool):   Export each item as an individual file for library/user export.
+
+Returns:
+    json:
+        {"result": "success",
+         "message": "Metadata export has started."
+         }
 ```
 
 
@@ -652,6 +712,26 @@ Returns:
 ```
 
 
+### get_collections_table
+Get the data on the Tautulli collections tables.
+
+```
+Required parameters:
+    section_id (str):               The id of the Plex library section
+
+Optional parameters:
+    None
+
+Returns:
+    json:
+        {"draw": 1,
+         "recordsTotal": 5,
+         "data":
+            [...]
+         }
+```
+
+
 ### get_date_formats
 Get the date and time formats used by Tautulli.
 
@@ -666,6 +746,72 @@ Returns:
     json:
         {"date_format": "YYYY-MM-DD",
          "time_format": "HH:mm",
+         }
+```
+
+
+### get_export_fields
+Get a list of available custom export fields.
+
+```
+Required parameters:
+    media_type (str):          The media type of the fields to return
+
+Optional parameters:
+    sub_media_type (str):      The child media type for
+                               collections (movie, show, artist, album, photoalbum),
+                               or playlists (video, audio, photo)
+
+Returns:
+    json:
+        {"metadata_fields":
+            [{"field": "addedAt", "level": 1},
+             ...
+             ],
+         "media_info_fields":
+            [{"field": "media.aspectRatio", "level": 1},
+             ...
+             ]
+        }
+```
+
+
+### get_exports_table
+Get the data on the Tautulli export tables.
+
+```
+Required parameters:
+    section_id (str):               The id of the Plex library section, OR
+    user_id (str):                  The id of the Plex user, OR
+    rating_key (str):               The rating key of the exported item
+
+Optional parameters:
+    order_column (str):             "added_at", "sort_title", "container", "bitrate", "video_codec",
+                                    "video_resolution", "video_framerate", "audio_codec", "audio_channels",
+                                    "file_size", "last_played", "play_count"
+    order_dir (str):                "desc" or "asc"
+    start (int):                    Row to start from, 0
+    length (int):                   Number of items to return, 25
+    search (str):                   A string to search for, "Thrones"
+
+Returns:
+    json:
+        {"draw": 1,
+         "recordsTotal": 10,
+         "recordsFiltered": 3,
+         "data":
+            [{"row_id": 2,
+              "timestamp": 1596484600,
+              "section_id": 1,
+              "rating_key": 270716,
+              "media_type": "movie",
+              "media_type_title": "Movie",
+              "filename": "Movie - Frozen II [270716].20200803125640.json",
+              "complete": 1
+              },
+             {...},
+             {...}
+             ]
          }
 ```
 
@@ -704,6 +850,7 @@ Required parameters:
 
 Optional parameters:
     grouping (int):                 0 or 1
+    include_activity (int):         0 or 1
     user (str):                     "Jon Snow"
     user_id (int):                  133788
     rating_key (int):               4348
@@ -783,9 +930,13 @@ Required parameters:
 
 Optional parameters:
     grouping (int):         0 or 1
-    time_range (str):       The time range to calculate statistics, '30'
-    stats_type (str):       plays or duration
-    stats_count (str):      The number of top items to list, '5'
+    time_range (int):       The time range to calculate statistics, 30
+    stats_type (str):       'plays' or 'duration'
+    stats_start (int)       The row number of the stat item to start at, 0
+    stats_count (int):      The number of stat items to return, 5
+    stat_id (str):          A single stat to return, 'top_movies', 'popular_movies',
+                            'top_tv', 'popular_tv', 'top_music', 'popular_music',
+                            'top_users', 'top_platforms', 'last_watched', 'most_concurrent'
 
 Returns:
     json:
@@ -1067,7 +1218,7 @@ Returns:
           "user_thumb": "https://plex.tv/users/k10w42309cynaopq/avatar",
           "username": "LordCommanderSnow"
           },
-         {"platform_type": "DanyKhaleesi69",
+         {"friendly_name": "DanyKhaleesi69",
           "total_plays": 42,
           "user_id": 8008135,
           "user_thumb": "https://plex.tv/users/568gwwoib5t98a3a/avatar",
@@ -1552,6 +1703,27 @@ Optional parameters:
 Returns:
     json:
         {}
+```
+
+
+### get_playlists_table
+Get the data on the Tautulli playlists tables.
+
+```
+Required parameters:
+    section_id (str):               The section id of the Plex library, OR
+    user_id (str):                  The user id of the Plex user
+
+Optional parameters:
+    None
+
+Returns:
+    json:
+        {"draw": 1,
+         "recordsTotal": 5,
+         "data":
+            [...]
+         }
 ```
 
 
@@ -2734,6 +2906,7 @@ Required parameters:
 Optional parameters:
     friendly_name (str):      A friendly name to identify the mobile device
     onesignal_id (str):       The OneSignal id for the mobile device
+    min_version (str):        The minimum Tautulli version supported by the mobile device, e.g. v2.5.6
 
 Returns:
     json:
@@ -2957,3 +3130,4 @@ Optional parameters:
 Returns:
     None
 ```
+
