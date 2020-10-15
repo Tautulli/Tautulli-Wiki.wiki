@@ -30,13 +30,13 @@
 
 The exporter feature of Tautulli allows you to export metadata and media info from your Plex library. The exporter can be accessed from various locations:
 
-1. On any library page from the [Collections](../images/exporter_library_collections.png), [Playlists](../images/exporter_library_playlists.png), or [Export](../images/exporter_library_export.png) tabs. This will allow you to export all of your collections, playlists or all items for any library on your Plex server.
-1. On any user page from the [Playlists](../images/exporter_user_playlists.png) tab. This will allow you to export all of a user's playlists for any user on your Plex server.
-1. On any media info page from the [Export](../images/exporter_media_info.png) tab. This will allow you to export the metadata for any single media item on your Plex server.
+1. On any library page from the [Collections](./images/exporter_library_collections.png), [Playlists](./images/exporter_library_playlists.png), or [Export](./images/exporter_library_export.png) tabs. This will allow you to export all of your collections, playlists or all items for any library on your Plex server.
+1. On any user page from the [Playlists](./images/exporter_user_playlists.png) tab. This will allow you to export all of a user's playlists for any user on your Plex server.
+1. On any media info page from the [Export](./images/exporter_media_info.png) tab. This will allow you to export the metadata for any single media item on your Plex server.
 
-Clicking on the export button on any of those pages will open up the [export metadata modal](../images/exporter_modal.png) where you can customize your export. All the customization options are described in the sections below.
+Clicking on the export button on any of those pages will open up the [export metadata modal](./images/exporter_modal.png) where you can customize your export. All the customization options are described in the sections below.
 
-The [metadata exports table](../images/exporter_table.png) on the library, user, or media info page will list all your previous exports and allow you to view or download a copy of the exported files. The download will return the exported file if only a single data file is exported, otherwise the download will return a `zip` archive containing all the exported data files and images.
+The [metadata exports table](./images/exporter_table.png) on the library, user, or media info page will list all your previous exports and allow you to view or download a copy of the exported files. The download will return the exported file if only a single data file is exported, otherwise the download will return a `zip` archive containing all the exported data files and images.
 
 
 ## <a id="file-format">File Formats</a>
@@ -83,7 +83,7 @@ The exporter has several predefined export levels. The export levels are separat
 
 ### <a id="custom-field">Custom Fields</a>
 
-[Custom fields](../images/exporter_custom_fields.png) can be added *in addition* to any export level. All fields from the selected metadata or media info level *plus* the custom fields will be exported. Start typing in the custom field box to search for a specific field to add. Some fields will be disabled to indicate that it is already included in the selected export level. All the available fields are listed in the [Media Type Fields](#media-type-field) sections below.
+[Custom fields](./images/exporter_custom_fields.png) can be added *in addition* to any export level. All fields from the selected metadata or media info level *plus* the custom fields will be exported. Start typing in the custom field box to search for a specific field to add. Some fields will be disabled to indicate that it is already included in the selected export level. All the available fields are listed in the [Media Type Fields](#media-type-field) sections below.
 
 * **Note:** Custom fields for child media types are prefixed with the media type and separated with periods (`.`). The periods also delineate the tree structure in the `json` or `xml` file.
   * e.g. The `seasons.episodes.title` field will export the episode title for all seasons and all episodes for a TV show.
@@ -94,7 +94,7 @@ The exporter has several predefined export levels. The export levels are separat
 
 ## <a id="image-export">Image Exports</a>
 
-[Poster/cover images and background artwork](../images/exporter_images.png) can be exported along with the metadata. Images will be exported to a `.images` folder alongside the data file with the extension `.thumb.jpg` for posters/covers and `.art.jpg` for background artwork. When downloading an export from the [metadata exports table](../images/exporter_table.png), the images will be included in a `zip` archive with the data file.
+[Poster/cover images and background artwork](./images/exporter_images.png) can be exported along with the metadata. Images will be exported to a `.images` folder alongside the data file with the extension `.thumb.jpg` for posters/covers and `.art.jpg` for background artwork. When downloading an export from the [metadata exports table](./images/exporter_table.png), the images will be included in a `zip` archive with the data file.
 
 * **Warning:** Exporting images may take a long time!
 
