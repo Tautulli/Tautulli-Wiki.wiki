@@ -1,5 +1,3 @@
-## Exporter Guide
-
 ### Contents:
 
 * [Introduction](#introduction)
