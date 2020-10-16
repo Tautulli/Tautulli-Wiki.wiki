@@ -78,7 +78,7 @@ The exporter has several predefined export levels. The export levels are separat
 | **Level 0** | None / Custom | No media info will be exported. Specify custom media info fields to select which fields to export. |
 | **Level 1** | Basic Media Info| Only basic media info such as `media.bitrate`, `media.videoCodec`, `media.audioChannels`, etc. |
 | **Level 2** | Extended Media Info | Fields for the specific media file part such as `media.parts.size`, `media.parts.duration`, etc. |
-| **Level 3** | Advanced Media Info | Fields for specific streams inside a media file part such as `media.parts.videoStream.refFrames`, `media.parts.audioStream.samplingRate`, `media.parts.subtitleStream.language`, etc. |
+| **Level 3** | Advanced Media Info | Fields for specific streams inside a media file part such as <br>`media.parts.videoStream.refFrames`, `media.parts.audioStream.samplingRate`, `media.parts.subtitleStream.language`, etc. |
 | **Level 9** | All Media Info | All media info will be exported. |
 
 
