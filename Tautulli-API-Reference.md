@@ -1309,7 +1309,8 @@ Get the metadata for a media item.
 
 ```
 Required parameters:
-    rating_key (str):       Rating key of the item
+    rating_key (str):       Rating key of the item, OR
+    sync_id (str):          Sync ID of a synced item
 
 Optional parameters:
     None
