@@ -800,14 +800,27 @@ Returns:
          "recordsTotal": 10,
          "recordsFiltered": 3,
          "data":
-            [{"row_id": 2,
-              "timestamp": 1596484600,
+            [{"timestamp": 1602823644,
+              "art_level": 0,
+              "complete": 1,
+              "custom_fields": "",
+              "exists": true,
+              "export_id": 42,
+              "exported_items": 28,
+              "file_format": "json",
+              "file_size": 57793562,
+              "filename": null,
+              "individual_files": 1,
+              "media_info_level": 1,
+              "media_type": "collection",
+              "media_type_title": "Collection",
+              "metadata_level": 1,
+              "rating_key": null,
               "section_id": 1,
-              "rating_key": 270716,
-              "media_type": "movie",
-              "media_type_title": "Movie",
-              "filename": "Movie - Frozen II [270716].20200803125640.json",
-              "complete": 1
+              "thumb_level": 2,
+              "title": "Library - Movies - Collection [1]",
+              "total_items": 28,
+              "user_id": null
               },
              {...},
              {...}
@@ -2910,9 +2923,28 @@ Optional parameters:
 
 Returns:
     json:
-        {"pms_name": "Winterfell-Server",
-         "server_id": "ds48g4r354a8v9byrrtr697g3g79w",
-         "tautulli_version": "v2.5.6"
+        {"pms_identifier": "08u2phnlkdshf890bhdlksghnljsahgleikjfg9t",
+         "pms_ip": "10.10.10.1",
+         "pms_is_remote": 0,
+         "pms_name": "Winterfell-Server",
+         "pms_platform": "Windows",
+         "pms_plexpass": 1,
+         "pms_port": 32400,
+         "pms_ssl": 0,
+         "pms_url": "http://10.10.10.1:32400",
+         "pms_url_manual": 0,
+         "pms_version": "1.20.0.3133-fede5bdc7"
+         "server_id": "2ce060c87958445d8399a7a0c5663755",
+         "tautulli_install_type": "git",
+         "tautulli_branch": "master",
+         "tautulli_commit": "14b98a32e085d969f010f0249c3d2f660db50880",
+         "tautulli_platform": "Windows",
+         "tautulli_platform_device_name": "Winterfell-PC",
+         "tautulli_platform_linux_distro": "",
+         "tautulli_platform_release": "10",
+         "tautulli_platform_version": "10.0.18362",
+         "tautulli_python_version": "3.8.3"
+         "tautulli_version": "v2.5.6",
          }
 ```
 
