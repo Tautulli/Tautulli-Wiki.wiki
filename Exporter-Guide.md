@@ -43,17 +43,18 @@ The [metadata exports table](./images/exporter_table.png) on the library, user, 
 
 Metadata can be exported to various file formats. Notes about each file format is listed in the following table.
 
-| File Format | Notes |
+| File Format | Description |
 | :---: | --- |
-| `csv` | <ul><li>Each row in the `csv` file is unique so there may be multiple rows for the same media item.</li><li>e.g. Each `genres.tag` will be on it's own row so a single movie may have multiple rows.</li></ul> |
-| `json` | <ul><li>Standard `json` format.</li></ul> |
-| `xml` | <ul><li>The `xml` export is different than the [Plex XML data](https://support.plex.tv/articles/201998867-investigate-media-information-and-formats/).</li></ul> |
-| `m3u8` | <ul><li>Export level selections are not allowed for `m3u8` files.</li><li>Only exports a `m3u8` playlist file with the paths to all the media items without any additional metadata.</li></ul> |
+| `csv` | Export a comma-separated values file.<ul><li>**Note:** Each row in the `csv` file is unique so there may be multiple rows for the same media item (e.g. each `genres.tag` will be on it's own row so a single movie may have multiple rows).</li></ul> |
+| `json` | Export a `json` format file.</li></ul> |
+| `xml` | Export a `xml` format file.<ul><li>**Note:** The `xml` export is not the same as the [Plex XML data](https://support.plex.tv/articles/201998867-investigate-media-information-and-formats/).</li></ul> |
+| `m3u8` | Only export a `m3u8` playlist file with the paths to all the media items without any additional metadata.<ul><li>**Note:** All files will be added to the playlist if there are multiple parts/versions.</li><li>**Note:** Export level selections are not allowed.</li></ul> |
 
 
 ### <a id="individual-files">Export Individual Files</a>
 
-Enable this option to export one file for each item instead of a single file containing all items.
+Enable this option to export one file for each collection/playlist/library item instead of a single file containing all items.
+
 * **Note:** This option is only available when exporting collections, playlists or all items from the library or user page.
 
 
