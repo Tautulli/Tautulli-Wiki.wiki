@@ -313,6 +313,22 @@ Returns:
 Flush out all of the recently added items in the database.
 
 
+### delete_synced_item
+Delete a synced item from a device.
+
+```
+Required parameters:
+    client_id (str):        The client ID of the device to delete from
+    sync_id (str):          The sync ID of the synced item
+
+Optional parameters:
+    None
+
+Returns:
+    None
+```
+
+
 ### delete_temp_sessions
 Flush out all of the temporary sessions in the database.
 
