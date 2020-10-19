@@ -462,6 +462,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `grandparentThumb` |  |  |  | ✓ | ✓ |
 | `grandparentTitle` |  | ✓ | ✓ | ✓ | ✓ |
 | `guid` |  | ✓ | ✓ | ✓ | ✓ |
+| `hasIntroMarker` |  | ✓ | ✓ | ✓ | ✓ |
 | `index` |  | ✓ | ✓ | ✓ | ✓ |
 | `key` |  |  |  | ✓ | ✓ |
 | `lastViewedAt` |  |  |  | ✓ | ✓ |
@@ -491,6 +492,9 @@ The exporter has several predefined export levels. The export levels are separat
 | `directors.tag` |  |  | ✓ | ✓ | ✓ |
 | `fields.locked` |  |  | ✓ | ✓ | ✓ |
 | `fields.name` |  |  | ✓ | ✓ | ✓ |
+| `markers.end` |  |  | ✓ | ✓ | ✓ |
+| `markers.start` |  |  | ✓ | ✓ | ✓ |
+| `markers.type` |  |  | ✓ | ✓ | ✓ |
 | `writers.id` |  |  |  |  | ✓ |
 | `writers.tag` |  |  | ✓ | ✓ | ✓ |
 </details>
@@ -948,6 +952,7 @@ The exporter has several predefined export levels. The export levels are separat
 
 | Media Info Field | Level 0 | Level 1 | Level 2 | Level 3 | Level 9 |
 | :--- | :---: | :---: | :---: | :---: | :---: |
+| `locations` |  | ✓ | ✓ | ✓ | ✓ |
 | `media.aperture` |  | ✓ | ✓ | ✓ | ✓ |
 | `media.aspectRatio` |  | ✓ | ✓ | ✓ | ✓ |
 | `media.container` |  | ✓ | ✓ | ✓ | ✓ |
@@ -991,6 +996,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `grandparentThumb` |  |  |  | ✓ | ✓ |
 | `grandparentTitle` |  | ✓ | ✓ | ✓ | ✓ |
 | `guid` |  | ✓ | ✓ | ✓ | ✓ |
+| `hasIntroMarker` |  | ✓ | ✓ | ✓ | ✓ |
 | `index` |  | ✓ | ✓ | ✓ | ✓ |
 | `key` |  |  |  | ✓ | ✓ |
 | `lastViewedAt` |  |  |  | ✓ | ✓ |
@@ -1020,6 +1026,9 @@ The exporter has several predefined export levels. The export levels are separat
 | `directors.tag` |  |  | ✓ | ✓ | ✓ |
 | `fields.locked` |  |  | ✓ | ✓ | ✓ |
 | `fields.name` |  |  | ✓ | ✓ | ✓ |
+| `markers.end` |  |  | ✓ | ✓ | ✓ |
+| `markers.start` |  |  | ✓ | ✓ | ✓ |
+| `markers.type` |  |  | ✓ | ✓ | ✓ |
 | `writers.id` |  |  |  |  | ✓ |
 | `writers.tag` |  |  | ✓ | ✓ | ✓ |
 </details>
