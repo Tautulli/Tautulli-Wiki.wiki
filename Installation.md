@@ -275,7 +275,7 @@ You can install Tautulli on QNAP devices using the `.qpkg` by QNAP_Stephane:
 
 ## ReadyNAS
 
-You can install Tautulli on ReadyNAS devices using the [ReadyNAS app by Mhynlo](http://apps.readynas.com/pages/?page_id=9).
+You can install Tautulli on Western Digital devices using the [ReadyNAS app by Mhynlo](http://apps.readynas.com/pages/?page_id=9).
 
 
 ## Thecus NAS
