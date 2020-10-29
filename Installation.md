@@ -263,7 +263,7 @@ If your container doesn't immediately run, launch it from the Docker window and 
 
 ## Western Digital
 
-You can install Tautulli on ReadyNAS devices using the [WD package by Tfl](https://community.wd.com/t/package-tautulli-plexpy-adds-monitoring-analytics-and-notifications-for-your-plex-server/217773).
+You can install Tautulli on Western Digital devices using the [WD package by Tfl](https://community.wd.com/t/package-tautulli-plexpy-adds-monitoring-analytics-and-notifications-for-your-plex-server/217773).
 
 
 ## QNAP
@@ -275,7 +275,7 @@ You can install Tautulli on QNAP devices using the `.qpkg` by QNAP_Stephane:
 
 ## ReadyNAS
 
-You can install Tautulli on Western Digital devices using the [ReadyNAS app by Mhynlo](http://apps.readynas.com/pages/?page_id=9).
+You can install Tautulli on ReadyNAS devices using the [ReadyNAS app by Mhynlo](http://apps.readynas.com/pages/?page_id=9).
 
 
 ## Thecus NAS
