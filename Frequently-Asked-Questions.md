@@ -216,9 +216,7 @@ location /tautulli/ {
 Don't forget to clear your web browser's cache *every* time you update your web server configuration.
 
 #### <a id="general-q11">Q:</a> I need to move/reinstall Tautulli. Can I keep my history and statistics?
-**A:** Yes, all you need to do is download a copy your `tautulli.db` database file by clicking on the "Database File" link on the Settings > Help & Info page. Then after reinstalling, go to the Settings > Import & Backup page to import the old `tautulli.db`. This will work between any OS.
-
-Although not necessary to keep the history and statistics, you can copy the `config.ini` file while Tautulli is shut down. You will need to edit any file and folder paths within the configuration to point to their new location **before** starting Tautulli back up.
+**A:** Yes, all you need to do is download a copy your `tautulli.db` database file and `config.ini` configuration file by clicking on the "Database File" and "Configuration File" links on the Settings > Help & Info page. Then after reinstalling and completing the setup wizard, go to the Settings > Import & Backup page to import the old `tautulli.db` database and `config.ini` configuration files. This will work between any OS.
 
 **WARNING**: If you are re-installing Plex as well please follow [their guide to Move an Install to Another System](https://support.plex.tv/articles/201370363-move-an-install-to-another-system/). If you are starting from scratch again with Plex, or forgot to do this step, then you **MUST** run the script from [this FAQ entry](#move-media), or your Tautulli database will link to the wrong items!
 
