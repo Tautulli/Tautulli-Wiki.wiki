@@ -218,12 +218,12 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.videoProfile` |  | ✓ | ✓ | ✓ | ✓ |
 | `media.videoResolution` |  | ✓ | ✓ | ✓ | ✓ |
 | `media.width` |  | ✓ | ✓ | ✓ | ✓ |
-| `media.parts.accessible` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.accessible` |  |  |  |  | ✓ |
 | `media.parts.audioProfile` |  |  | ✓ | ✓ | ✓ |
 | `media.parts.container` |  |  | ✓ | ✓ | ✓ |
 | `media.parts.deepAnalysisVersion` |  |  | ✓ | ✓ | ✓ |
 | `media.parts.duration` |  |  | ✓ | ✓ | ✓ |
-| `media.parts.exists` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.exists` |  |  |  |  | ✓ |
 | `media.parts.file` |  |  | ✓ | ✓ | ✓ |
 | `media.parts.has64bitOffsets` |  |  |  |  | ✓ |
 | `media.parts.id` |  |  |  |  | ✓ |
@@ -243,9 +243,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.parts.audioStreams.bitrateMode` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.channels` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.codec` |  |  |  | ✓ | ✓ |
-| `media.parts.audioStreams.codecID` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.default` |  |  |  | ✓ | ✓ |
-| `media.parts.audioStreams.dialogNorm` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.displayTitle` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.duration` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.extendedDisplayTitle` |  |  |  | ✓ | ✓ |
@@ -257,11 +255,11 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.parts.audioStreams.requiredBandwidths` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.samplingRate` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.selected` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.streamIdentifier` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.streamType` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.title` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.type` |  |  |  |  | ✓ |
 | `media.parts.subtitleStreams.codec` |  |  |  | ✓ | ✓ |
-| `media.parts.subtitleStreams.codecID` |  |  |  |  | ✓ |
 | `media.parts.subtitleStreams.default` |  |  |  | ✓ | ✓ |
 | `media.parts.subtitleStreams.displayTitle` |  |  |  | ✓ | ✓ |
 | `media.parts.subtitleStreams.extendedDisplayTitle` |  |  |  | ✓ | ✓ |
@@ -277,6 +275,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.parts.subtitleStreams.selected` |  |  |  |  | ✓ |
 | `media.parts.subtitleStreams.streamType` |  |  |  |  | ✓ |
 | `media.parts.subtitleStreams.title` |  |  |  | ✓ | ✓ |
+| `media.parts.subtitleStreams.transient` |  |  |  |  | ✓ |
 | `media.parts.subtitleStreams.type` |  |  |  |  | ✓ |
 | `media.parts.videoStreams.DOVIBLCompatID` |  |  |  |  | ✓ |
 | `media.parts.videoStreams.DOVIBLPresent` |  |  |  |  | ✓ |
@@ -525,12 +524,12 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.videoProfile` |  | ✓ | ✓ | ✓ | ✓ |
 | `media.videoResolution` |  | ✓ | ✓ | ✓ | ✓ |
 | `media.width` |  | ✓ | ✓ | ✓ | ✓ |
-| `media.parts.accessible` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.accessible` |  |  |  |  | ✓ |
 | `media.parts.audioProfile` |  |  | ✓ | ✓ | ✓ |
 | `media.parts.container` |  |  | ✓ | ✓ | ✓ |
 | `media.parts.deepAnalysisVersion` |  |  | ✓ | ✓ | ✓ |
 | `media.parts.duration` |  |  | ✓ | ✓ | ✓ |
-| `media.parts.exists` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.exists` |  |  |  |  | ✓ |
 | `media.parts.file` |  |  | ✓ | ✓ | ✓ |
 | `media.parts.has64bitOffsets` |  |  |  |  | ✓ |
 | `media.parts.id` |  |  |  |  | ✓ |
@@ -550,9 +549,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.parts.audioStreams.bitrateMode` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.channels` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.codec` |  |  |  | ✓ | ✓ |
-| `media.parts.audioStreams.codecID` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.default` |  |  |  | ✓ | ✓ |
-| `media.parts.audioStreams.dialogNorm` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.displayTitle` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.duration` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.extendedDisplayTitle` |  |  |  | ✓ | ✓ |
@@ -564,11 +561,11 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.parts.audioStreams.requiredBandwidths` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.samplingRate` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.selected` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.streamIdentifier` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.streamType` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.title` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.type` |  |  |  |  | ✓ |
 | `media.parts.subtitleStreams.codec` |  |  |  | ✓ | ✓ |
-| `media.parts.subtitleStreams.codecID` |  |  |  |  | ✓ |
 | `media.parts.subtitleStreams.default` |  |  |  | ✓ | ✓ |
 | `media.parts.subtitleStreams.displayTitle` |  |  |  | ✓ | ✓ |
 | `media.parts.subtitleStreams.extendedDisplayTitle` |  |  |  | ✓ | ✓ |
@@ -584,6 +581,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.parts.subtitleStreams.selected` |  |  |  |  | ✓ |
 | `media.parts.subtitleStreams.streamType` |  |  |  |  | ✓ |
 | `media.parts.subtitleStreams.title` |  |  |  | ✓ | ✓ |
+| `media.parts.subtitleStreams.transient` |  |  |  |  | ✓ |
 | `media.parts.subtitleStreams.type` |  |  |  |  | ✓ |
 | `media.parts.videoStreams.DOVIBLCompatID` |  |  |  |  | ✓ |
 | `media.parts.videoStreams.DOVIBLPresent` |  |  |  |  | ✓ |
@@ -809,12 +807,12 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.duration` |  | ✓ | ✓ | ✓ | ✓ |
 | `media.id` |  |  |  |  | ✓ |
 | `media.title` |  |  |  |  | ✓ |
-| `media.parts.accessible` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.accessible` |  |  |  |  | ✓ |
 | `media.parts.audioProfile` |  |  | ✓ | ✓ | ✓ |
 | `media.parts.container` |  |  | ✓ | ✓ | ✓ |
 | `media.parts.deepAnalysisVersion` |  |  | ✓ | ✓ | ✓ |
 | `media.parts.duration` |  |  | ✓ | ✓ | ✓ |
-| `media.parts.exists` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.exists` |  |  |  |  | ✓ |
 | `media.parts.file` |  |  | ✓ | ✓ | ✓ |
 | `media.parts.hasThumbnail` |  |  | ✓ | ✓ | ✓ |
 | `media.parts.id` |  |  |  |  | ✓ |
@@ -831,7 +829,6 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.parts.audioStreams.bitrate` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.channels` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.codec` |  |  |  | ✓ | ✓ |
-| `media.parts.audioStreams.codecID` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.default` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.displayTitle` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.duration` |  |  |  |  | ✓ |
@@ -851,7 +848,6 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.parts.audioStreams.title` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.type` |  |  |  |  | ✓ |
 | `media.parts.lyricStreams.codec` |  |  |  | ✓ | ✓ |
-| `media.parts.lyricStreams.codecID` |  |  |  |  | ✓ |
 | `media.parts.lyricStreams.default` |  |  |  | ✓ | ✓ |
 | `media.parts.lyricStreams.displayTitle` |  |  |  | ✓ | ✓ |
 | `media.parts.lyricStreams.extendedDisplayTitle` |  |  |  | ✓ | ✓ |
@@ -963,9 +959,9 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.make` |  | ✓ | ✓ | ✓ | ✓ |
 | `media.model` |  | ✓ | ✓ | ✓ | ✓ |
 | `media.width` |  | ✓ | ✓ | ✓ | ✓ |
-| `media.parts.accessible` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.accessible` |  |  |  |  | ✓ |
 | `media.parts.container` |  |  | ✓ | ✓ | ✓ |
-| `media.parts.exists` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.exists` |  |  |  |  | ✓ |
 | `media.parts.file` |  |  | ✓ | ✓ | ✓ |
 | `media.parts.id` |  |  |  |  | ✓ |
 | `media.parts.key` |  |  |  |  | ✓ |
@@ -1059,12 +1055,12 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.videoProfile` |  | ✓ | ✓ | ✓ | ✓ |
 | `media.videoResolution` |  | ✓ | ✓ | ✓ | ✓ |
 | `media.width` |  | ✓ | ✓ | ✓ | ✓ |
-| `media.parts.accessible` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.accessible` |  |  |  |  | ✓ |
 | `media.parts.audioProfile` |  |  | ✓ | ✓ | ✓ |
 | `media.parts.container` |  |  | ✓ | ✓ | ✓ |
 | `media.parts.deepAnalysisVersion` |  |  | ✓ | ✓ | ✓ |
 | `media.parts.duration` |  |  | ✓ | ✓ | ✓ |
-| `media.parts.exists` |  |  | ✓ | ✓ | ✓ |
+| `media.parts.exists` |  |  |  |  | ✓ |
 | `media.parts.file` |  |  | ✓ | ✓ | ✓ |
 | `media.parts.has64bitOffsets` |  |  |  |  | ✓ |
 | `media.parts.id` |  |  |  |  | ✓ |
@@ -1084,9 +1080,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.parts.audioStreams.bitrateMode` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.channels` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.codec` |  |  |  | ✓ | ✓ |
-| `media.parts.audioStreams.codecID` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.default` |  |  |  | ✓ | ✓ |
-| `media.parts.audioStreams.dialogNorm` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.displayTitle` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.duration` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.extendedDisplayTitle` |  |  |  | ✓ | ✓ |
@@ -1098,11 +1092,11 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.parts.audioStreams.requiredBandwidths` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.samplingRate` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.selected` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.streamIdentifier` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.streamType` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.title` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.type` |  |  |  |  | ✓ |
 | `media.parts.subtitleStreams.codec` |  |  |  | ✓ | ✓ |
-| `media.parts.subtitleStreams.codecID` |  |  |  |  | ✓ |
 | `media.parts.subtitleStreams.default` |  |  |  | ✓ | ✓ |
 | `media.parts.subtitleStreams.displayTitle` |  |  |  | ✓ | ✓ |
 | `media.parts.subtitleStreams.extendedDisplayTitle` |  |  |  | ✓ | ✓ |
@@ -1118,6 +1112,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.parts.subtitleStreams.selected` |  |  |  |  | ✓ |
 | `media.parts.subtitleStreams.streamType` |  |  |  |  | ✓ |
 | `media.parts.subtitleStreams.title` |  |  |  | ✓ | ✓ |
+| `media.parts.subtitleStreams.transient` |  |  |  |  | ✓ |
 | `media.parts.subtitleStreams.type` |  |  |  |  | ✓ |
 | `media.parts.videoStreams.DOVIBLCompatID` |  |  |  |  | ✓ |
 | `media.parts.videoStreams.DOVIBLPresent` |  |  |  |  | ✓ |
