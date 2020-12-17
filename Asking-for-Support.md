@@ -12,7 +12,7 @@
 When you contact support saying something like "it doesn't work" leaves little to go on to figure out what is wrong for you. When contacting support try to include information such as the following:
 
 * What did you try to do? When you describe what you did to reach the state you are in we may notice something you did different from the instructions, or something that your unique setup requires in addition. Some examples of what to provide here:
-  * What command did you entered?
+  * What command did you enter?
   * What did you click on?
   * What settings did you change?
   * Provide a step-by-step list of what you tried.
