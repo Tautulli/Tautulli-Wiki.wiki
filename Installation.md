@@ -74,6 +74,16 @@ Tautulli will be installed to `/Applications/Tautulli`
 
 ## Linux
 
+Tautulli can be installed on most Linux distribution using a Snap.
+
+1. Select your Linux distribution at the bottom of the [Tautulli Snapcraft page](https://snapcraft.io/tautulli) to install `snapd`.
+    * If your Linux distribution is not listed, additional instructions can be found [here](https://snapcraft.io/docs/installing-snapd).
+2. Install Tautulli: `sudo snap install tautulli`
+3. Tautulli will be loaded in your browser or listening on http://localhost:8181/
+
+<details>
+<summary>Alternate installation instructions</summary>
+
 Tautulli will be installed to `/opt/Tautulli`.
 
 1. Open a terminal.
@@ -95,6 +105,7 @@ Tautulli will be installed to `/opt/Tautulli`.
 
 * Refer to the instructions in the service file to run Tautulli using a different user or move your Tautulli data to a different location:
   * https://github.com/Tautulli/Tautulli/blob/master/init-scripts/init.systemd
+</details>
 
 
 ## FreeBSD / FreeNAS
