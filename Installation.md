@@ -121,25 +121,21 @@ Tautulli will be installed to `/usr/local/share/Tautulli`.
 
 ## Docker
 
-### Using `docker create`
+### Using `docker run`
 
 <details>
 <summary>Instructions</summary>
 
-Create the container (substitute your `<values>`):
+Create and run the container (substitute your `<values>`):
 ```sh
-docker create \
+docker run -d \
   --name=tautulli \
+  --restart unless-stopped
   -v <path to data>:/config \
   -e PUID=<uid> -e PGID=<gid> \
   -e TZ=<timezone> \
   -p 8181:8181 \
   tautulli/tautulli
-```
-
-Start the container:
-```sh
-docker start tautulli
 ```
 
 To update the container it must be removed and recreated:
@@ -150,10 +146,8 @@ docker stop tautulli
 docker rm tautulli
 # Pull the latest update
 docker pull tautulli/tautulli
-# Recreate the Tautulli container with the same parameters as before
-docker create ...
-# Start the Tautulli container
-docker start tautulli
+# Run the Tautulli container with the same parameters as before
+docker run -d ...
 ```
 </details>
 
@@ -168,6 +162,7 @@ version: '3'
 services:
   tautulli:
     image: tautulli/tautulli
+    restart: unless-stopped
     volumes:
       - <path to data>:/config
     environment:
@@ -178,7 +173,7 @@ services:
       - 8181:8181
 ```
 
-Create and start the container (run from the same folder as your `docker-compose.yml` file):
+Create and start the container (run the command from the same folder as your `docker-compose.yml` file):
 ```sh
 docker-compose up -d
 ```
