@@ -121,20 +121,23 @@ Tautulli will be installed to `/usr/local/share/Tautulli`.
 
 ## Docker
 
-### Usage
+### Using `docker create`
 
-To create the container:
+<details>
+<summary>Instructions</summary>
+
+Create the container (substitute your `<values>`):
 ```sh
 docker create \
   --name=tautulli \
   -v <path to data>:/config \
-  -e PGID=<gid> -e PUID=<uid>  \
+  -e PUID=<uid> -e PGID=<gid> \
   -e TZ=<timezone> \
   -p 8181:8181 \
   tautulli/tautulli
 ```
 
-To start the container:
+Start the container:
 ```sh
 docker start tautulli
 ```
@@ -152,22 +155,59 @@ docker create ...
 # Start the Tautulli container
 docker start tautulli
 ```
+</details>
+
+### Using `docker-compose`
+
+<details>
+<summary>Instructions</summary>
+
+Create a `docker-compose.yml` file with the following contents (substitute your `<values>`):
+```yml
+version: '3'
+services:
+  tautulli:
+    image: tautulli/tautulli
+    volumes:
+      - <path to data>:/config
+    environment:
+      - PUID=<uid>
+      - PGID=<gid>
+      - TZ=<timezone>
+    ports:
+      - 8181:8181
+```
+
+Create and start the container (run from the same folder as your `docker-compose.yml` file):
+```sh
+docker-compose up -d
+```
+
+To update the container:
+```sh
+# Pull the latest update
+docker-compose pull
+# Update and restart the container
+docker-compose up -d
+```
+</details>
 
 ### Parameters
 
-Parameters are split into two halves separated by a colon. The left side represents the host and the right side the container.
+You *must* substitute the `<values>` with your own settings.
+
+Parameters are split into two halves separated by a colon. The left side represents the host and the right side the container. 
 
 **Example**: `-p external:internal` - This shows the port mapping from internal to external of the container.
 So `-p 8181:8181` would expose port `8181` from inside the container to be accessible from the host's IP on port `8181` (e.g. `http://<host_ip>:8181`). The internal port *must be* `8181`, but the external port may be changed (e.g. `-p 8080:8181`).
 
 | Parameter | Function | Required / Optional |
 | :---: | --- | :---: | 
-| `-p 8181` | Port for webui | Required |
-| `-v /config` | Contains Tautulli config and database | Required |
-| `-v /plex_logs` | Map this to [Plex log directory](https://support.plex.tv/articles/200250417-plex-media-server-log-files/) | Optional |
-| `-e PGID` | GroupID (see below) | Optional |
-| `-e PUID` | UserID (see below) | Optional |
-| `-e TZ` | Lookup `TZ` value [here](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones) (e.g. America/Toronto) | Required |
+| `-p 8181:8181` | Port for web UI | Required |
+| `-v <path to data>:/config` | Contains Tautulli config and database | Required |
+| `-e PUID=<uid>` | User ID (see below) | Optional |
+| `-e PGID=<gid>` | Group ID (see below) | Optional |
+| `-e TZ=<timezone>` | Lookup `TZ` value [here](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones) (e.g. America/Toronto) | Required |
 
 ### User / Group Identifiers:
 
@@ -176,8 +216,8 @@ When using data volumes (`-v` flags) permissions issues can arise between the ho
 In this instance `PUID=1001` and `PGID=1001`. To find yours use `id user` as below:
 
 ```
-  $ id <dockeruser>
-    uid=1001(dockeruser) gid=1001(dockergroup) groups=1001(dockergroup)
+$ id dockeruser
+uid=1001(dockeruser) gid=1001(dockergroup) groups=1001(dockergroup)
 ```
 
 
@@ -190,7 +230,7 @@ Once you have Docker on your Synology, add the [official image](https://hub.dock
 Depending on your preference, you can create a unique user on your system for Tautulli, or you can use the default admin user created during your first start-up. You will need the UID and GID of whatever user you have chosen. The steps to obtain these are as follows:
 
 1. SSH into your system using [PuTTy](https://www.putty.org/) (if on Windows) or through Terminal (if on Linux or Mac). Be sure to use the appropriate username when logging in.
-	- If you're having trouble with this, make sure that [SSH is enabled](http://richardsumilang.com/server/synology/diskstation/enable-ssh-access-to-synology-diskstation/) in your *Terminal and SNMP* settings in your Synology *Control Panel*
+	- If you're having trouble with this, make sure that [SSH is enabled](http://richardsumilang.com/server/synology/diskstation/enable-ssh-access-to-synology-diskstation/) in your *Terminal and SNMP* settings in your Synology *Control Panel*.
 2. Type `id`
 3. This will return a line with the `uid` of that user and their primary group `gid`.
     ```
@@ -202,18 +242,10 @@ Next, you will want to make sure that you have the prerequisite folders for Taut
 
 ```
 /root
- ├──/docker
- │   └──/tautulli
- │       └──/config
- └──/Plex
-     └── …
+ └──/docker
+     └──/tautulli
+         └──/config
 ```
-_Optional_: If you want to be able to view the Plex logs inside Tautulli you will need to add the folder containing those logs to the Tautulli container. You will likely not see the `Plex` folder under your shares. This is because (for some reason) the folder is hidden by default. To unhide the folder:
-
-1. Go to **Control Panel - Shared Folders**
-2. Edit the `Plex` share.
-3. Add your username as **R** permission
-4. Save the changes
 
 Obviously, the important folder here is `/root/docker/tautulli/config`. You should ensure that the permissions on this folder allows the user you picked earlier, and will set later, has _full_ rights to the folder. You can fix the permissions by right-clicking on your folders and going to `Properties` and then the `Permission` tab. Assign the appropriate user/group Full Control and if necessary Enable the option *Apply to this folder, sub-folders and files*.
 
@@ -226,32 +258,31 @@ Next, back in the Docker window, double click your `tautulli/tautulli:latest` im
     - If you wish, create a shortcut on the desktop
 - **Volume**:
     - Click *Add Folder* and add the following paths and corresponding Mount Paths.
-    - Plex logs are **optional**. Only enable read-only on the Plex logs mount.
 
 | File/Folder | Mount Path | ☐ Read-Only|
-| :------- | :---- | :---: |
+| :---- | :---- | :---: |
 | docker/tautulli/config | /config | ☐ |
-| Plex/Library/Application Support/Plex Media Server/Logs | /plex_logs | ☑ |
 
 - **Port Settings**:
     - Change the *Local Port* to `8181` to match the *Container Port*. For some reason the default vale of `Auto` almost never works.
+    - You may choose a different *Local Port* if port `8181` is already in use, but you cannot change the *Container Port*.
 
 | Local Port | Container Port | Type |
-| :------- | :---- | :--- |
-| 8181| 8181| TCP |
+| :---- | :---- | :---- |
+| 8181 | 8181 | TCP |
 
 - **Environment**:
     - Add the following *variables* and their respective *value*
 
 | variable | value |
-| :------- | :---- |
+| :---- | :---- |
 | PUID | `uid` from your ssh session, eg. `1001` |
 | PGID | `gid` from your ssh session, eg. `1001` |
 | TZ | Lookup `TZ` value [here](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones) (eg. `America/Los_Angeles`) |
 
 Finalize the container by applying the *advanced settings* and then following the remaining prompts.
 
-If your container doesn't immediately run, launch it from the Docker window and give it a few dozen seconds to start completely. Your *Tautulli* installation should now be accessible via port `8181` on your DiskStation's local IP address. You can find this under Control Panel -> Network -> Network Interface under `LAN1` or `LAN2`. For example if it shows `192.168.0.5`, then Tautulli can be found at `http://192.168.0.5:8181/`.
+If your container doesn't immediately run, launch it from the Docker window and give it a few dozen seconds to start completely. Your *Tautulli* installation should now be accessible via port `8181` (or your other *Local Port*) on your DiskStation's local IP address. You can find this under Control Panel -> Network -> Network Interface under `LAN1` or `LAN2`. For example if it shows `192.168.0.5`, then Tautulli can be found at `http://192.168.0.5:8181/`.
 
 ### How to update the container
 
