@@ -78,8 +78,8 @@ Tautulli can be installed on most Linux distribution using a Snap.
 
 1. Select your Linux distribution at the bottom of the [Tautulli Snapcraft page](https://snapcraft.io/tautulli) to install `snapd`.
     * If your Linux distribution is not listed, additional instructions can be found [here](https://snapcraft.io/docs/installing-snapd).
-2. Install Tautulli: `sudo snap install tautulli`
-3. Tautulli will be loaded in your browser or listening on http://localhost:8181/
+1. Install Tautulli: `sudo snap install tautulli`
+1. Tautulli will be loaded in your browser or listening on http://localhost:8181/
 
 <details>
 <summary>Alternate installation instructions</summary>
