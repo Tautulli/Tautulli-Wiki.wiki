@@ -98,7 +98,7 @@ Running Tautulli in the background on startup can be enabled by checking Tautull
       command="${tautulli_dir}/Tautulli.py"
       command_args="--daemon --pidfile ${tautulli_pid} --quiet --nolaunch ${tautulli_flags}"
       ```
-1. Start Tautulli with `service tautulli start`
+1. Start Tautulli with `service tautulli start`.
 
 #### Notes:
 
