@@ -39,10 +39,11 @@ Depending on how you have Python 2 or 3 installed on your system, Tautulli _may_
 
 1. Remove your existing service script and copy the new service script according to the [[Installation | Installation#linux]] instructions, or
     * Note: This will overwrite any previous modifications you made to the service script.
-2. Update your existing service script to include the correct `python3` interpreter with the steps below.
+1. Update your existing service script to include the correct `python3` interpreter with the steps below.
 
 #### Linux:
 
+1. Make sure Tautulli is shutdown.
 1. Get the path to your `python3` interpreter using `command -v python3`.
     * Note: You may need to replace `python3` with the correct value for your system (e.g. `python3.7`).
 1. Edit `/lib/systemd/system/tautulli.service`.
@@ -55,6 +56,7 @@ Depending on how you have Python 2 or 3 installed on your system, Tautulli _may_
 
 #### FreeBSD / FreeNAS
 
+1. Make sure Tautulli is shutdown.
 1. Install all the prerequisites from the [[Installation | Installation#freebsd--freenas]] instructions.
 1. Edit `/usr/local/etc/rc.d/tautulli`.
 1. Add `command_interpreter="python"` above the `command` line (line 41).
