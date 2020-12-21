@@ -86,6 +86,8 @@ Running Tautulli in the background on startup can be enabled by checking Tautull
 
 ### Modifying an existing Tautulli install
 
+* This will update an existing Tautulli service script that is using Python 2 to Python 3.
+
 #### Instructions:
 
 1. Make sure Tautulli is shutdown or run `service tautulli stop`.
