@@ -1,20 +1,23 @@
 ### Operating Systems:
 
 * [Windows / macOS](#windows--macos)
-* [Linux / FreeBSD / FreeNAS](#linux--freebsd--freenas)
+* [Linux](#linux)
+* [FreeBSD / FreeNAS](#freebsd--freenas)
 
 ----
 
 ## Windows / macOS
 
-### Important changes:
+### Important changes
 
 Running Tautulli in the background on startup can be enabled by checking Tautulli Settings > Web Interface > Launch at System Startup.
   * **Warning**: Make sure to remove any previous Tautulli shortcut from your startup folder or task in Windows Task Scheduler on Windows, or `.plist` files in your `LaunchAgents` folder on macOS, to prevent conflicts with the Tautulli setting! Refer to the deprecated instructions in the [[Install as a Daemon]] page.
 
-### Instructions for reinstalling Tautulli using the app installer:
+### Reinstalling Tautulli using the app installer (recommended)
 
 * Tautulli v2.5 and above can be installed on Windows or macOS (10.14 or newer) _without_ needing to install Python. You can download the new Windows `.exe` or macOS `.pkg` installer from the [GitHub Releases page](https://github.com/Tautulli/Tautulli/releases/latest).
+
+#### Instructions:
 
 1. Go to the Tautulli Settings > Help & Info page.
 1. Click on the "Database File" link to download a copy of your Tautulli database.
@@ -31,19 +34,35 @@ Running Tautulli in the background on startup can be enabled by checking Tautull
 * To update Tautulli using the app installer, just download and run the new installer when a new update is available.
 
 
-## Linux / FreeBSD / FreeNAS
+## Linux
 
-### Important changes:
+### Reinstalling Tautulli using the Snap package (recommended)
 
-Depending on how you have Python 2 or 3 installed on your system, Tautulli _may_ fail to start up as a daemon. To fix this, you can _either_:
+* Tautulli v2.6.3 and above can be installed on most Linux distributions using the Snap package _without_ needing to install Python.
 
-1. Remove your existing service script and copy the new service script according to the [[Installation | Installation#linux]] instructions, or
-    * Note: This will overwrite any previous modifications you made to the service script.
-1. Update your existing service script to include the correct `python3` interpreter with the steps below.
+#### Instructions:
 
-#### Linux:
+1. Go to the Tautulli Settings > Help & Info page.
+1. Click on the "Database File" link to download a copy of your Tautulli database.
+1. Click on the "Configuration File" link to download a copy of your Tautulli configuration.
+1. Shutdown Tautulli.
+1. Install Tautulli using `snap` by following the [[Installation | Installation#linux]] instructions.
+1. Start Tautulli and complete the setup wizard.
+1. Go to the Tautulli Settings > Import & Backup page and re-import the database file and configuration file that you saved in the steps above.
+1. Once you have the database imported and Tautulli successfully configured, you may uninstall the previous version of Tautulli by deleting the old folder.
 
-1. Make sure Tautulli is shutdown.
+#### Notes:
+
+* Python still needs to be installed if you are running Python script notifications.
+* Snap packages update automatically outside of Tautulli.
+
+### Modifying an existing Tautulli install (alternative)
+
+* This will update an existing Tautulli systemd service script that is using Python 2 to Python 3.
+
+#### Instructions:
+
+1. Make sure Tautulli is shutdown or run `sudo systemctl stop tautulli.service`.
 1. Get the path to your `python3` interpreter using `command -v python3`.
     * Note: You may need to replace `python3` with the correct value for your system (e.g. `python3.7`).
 1. Edit `/lib/systemd/system/tautulli.service`.
@@ -54,9 +73,22 @@ Depending on how you have Python 2 or 3 installed on your system, Tautulli _may_
       ```
 1. Start Tautulli with `sudo systemctl daemon-reload && sudo systemctl start tautulli.service`.
 
-#### FreeBSD / FreeNAS
+#### Notes:
 
-1. Make sure Tautulli is shutdown.
+* If Tautulli will not start with the error `ImportError: bad magic number in 'pkg_resources'`, run the `clean_pyc.sh` file inside the Tautulli `contrib` folder.
+  ```
+  cd /opt/Tautulli/contrib
+  ./clean_pyc.sh
+  ```
+
+
+## FreeBSD / FreeNAS
+
+### Modifying an existing Tautulli install
+
+#### Instructions:
+
+1. Make sure Tautulli is shutdown or run `service tautulli stop`.
 1. Install all the prerequisites from the [[Installation | Installation#freebsd--freenas]] instructions.
 1. Edit `/usr/local/etc/rc.d/tautulli`.
 1. Add `command_interpreter="python"` above the `command` line (line 41).
@@ -72,6 +104,6 @@ Depending on how you have Python 2 or 3 installed on your system, Tautulli _may_
 
 * If Tautulli will not start with the error `ImportError: bad magic number in 'pkg_resources'`, run the `clean_pyc.sh` file inside the Tautulli `contrib` folder.
   ```
-  cd /path/to/Tautulli/contrib
+  cd /usr/local/share/Tautulli/contrib
   ./clean_pyc.sh
   ```
