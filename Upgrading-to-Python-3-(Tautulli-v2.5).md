@@ -92,6 +92,9 @@ Running Tautulli in the background on startup can be enabled by checking Tautull
 
 1. Make sure Tautulli is shutdown or run `service tautulli stop`.
 1. Install all the prerequisites from the [[Installation | Installation#freebsd--freenas]] instructions.
+1. Remove the old symbolic link to Python 2 with `rm /usr/local/bin/python`.
+1. Create a new symbolic link to Python 3 with `ln -s /usr/local/bin/python3 /usr/local/bin/python`.
+1. Check the python version with `python -V` and it should say Python 3.7.x.
 1. Edit `/usr/local/etc/rc.d/tautulli`.
 1. Add `command_interpreter="python"` above the `command` line (line 41).
     * Example:
