@@ -173,6 +173,7 @@ version: '3'
 services:
   tautulli:
     image: tautulli/tautulli
+    container_name: tautulli
     restart: unless-stopped
     volumes:
       - <path to data>:/config
