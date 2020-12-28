@@ -143,7 +143,8 @@ docker run -d \
   --name=tautulli \
   --restart=unless-stopped
   -v <path to data>:/config \
-  -e PUID=<uid> -e PGID=<gid> \
+  -e PUID=<uid> \
+  -e PGID=<gid> \
   -e TZ=<timezone> \
   -p 8181:8181 \
   tautulli/tautulli
