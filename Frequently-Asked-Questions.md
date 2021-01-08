@@ -43,7 +43,6 @@
 * [I moved media in Plex, now Tautulli is linking to the wrong item/showing up twice!](#move-media)
 * [I'm seeing the same artist twice on the homepage!](#homepage-duplicate-artist)
 * [Why are items showing up as 127.0.0.1 for the IP address?](#plex-relay)
-* [My playback stop notifications are not working.](#stop-notification)
 * [Can I disable history logging for a specific user/library?](#disable-logging)
 
 ## Live TV
@@ -70,6 +69,7 @@
 * [Notifications are sending the wrong text/sending the default text.](#notifications-text-ignored)
 * [How do I override the Python version in a script?](#notifications-override-python)
 * [My recently added notifications are not sending and the logs say "Not notifying again".](#notifications-not-notifying-again)
+* [My playback stop notifications are not working.](#stop-notifications)
 
 ## Newsletters
 
