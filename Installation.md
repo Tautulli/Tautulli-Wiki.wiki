@@ -134,9 +134,6 @@ Tautulli will be installed to `/usr/local/share/Tautulli`.
 
 ### Using `docker run`
 
-<details>
-<summary>Instructions</summary>
-
 Create and run the container (substitute your `<values>`):
 ```sh
 docker run -d \
@@ -161,12 +158,8 @@ docker pull tautulli/tautulli
 # Run the Tautulli container with the same parameters as before
 docker run -d ...
 ```
-</details>
 
 ### Using `docker-compose`
-
-<details>
-<summary>Instructions</summary>
 
 Create a `docker-compose.yml` file with the following contents (substitute your `<values>`):
 ```yml
@@ -198,7 +191,6 @@ docker-compose pull
 # Update and restart the container
 docker-compose up -d
 ```
-</details>
 
 ### Parameters
 
