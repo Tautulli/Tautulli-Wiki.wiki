@@ -26,6 +26,7 @@
 * [Does Tautulli have to be installed on the same machine as my Plex Server?](#install-same-machine-plex)
 * [Recently added items are not showing up on the homepage.](#recently-added-homepage)
 * [My users list is not updating and I am seeing "Status code 404" in the logs.](#users-list-not-updating)
+* [My media info table is not loading.](#media-info-table-not-loading)
 
 ## Activity and History Logging
 
@@ -377,6 +378,13 @@ If after performing all of the above steps have not solved your issue please joi
 
 #### <a id="users-list-not-updating">Q:</a> My users list is not updating and I am seeing "Status code 404" in the logs.
 **A:** Your Plex Server Identifier in the Tautulli settings is mismatched with your Plex server. Please verify your server in the settings and make sure the identifier matches with the one shown by visiting `http://SERVER-IP:32400/identity`.
+
+#### <a id="media-info-table-not-loading">Q:</a> My media info table is not loading.
+**A:** Clear the media info table cache by going to the following URL, where `XX` is the ID number for the library.
+
+```
+http://localhost:8181/delete_media_info_cache?section_id=XX
+```
 
 ---
 
