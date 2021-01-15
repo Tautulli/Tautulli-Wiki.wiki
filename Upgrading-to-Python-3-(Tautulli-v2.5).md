@@ -25,7 +25,7 @@ Running Tautulli in the background on startup can be enabled by checking Tautull
 1. Shutdown Tautulli.
 1. Install Tautulli using the Windows `.exe` or macOS `.pkg` installer.
 1. Start Tautulli and complete the setup wizard.
-1. Go to the Tautulli Settings > Import & Backup page and re-import the database file and configuration file that you saved in the steps above.
+1. Go to the Tautulli Settings > Import & Backup page and re-import the database file (using the "Overwrite" method) and configuration file that you saved in the steps above.
 1. Once you have the database imported and Tautulli successfully configured, you may uninstall the previous version of Tautulli by deleting the old folder.
 
 #### Notes:
@@ -48,7 +48,7 @@ Running Tautulli in the background on startup can be enabled by checking Tautull
 1. Shutdown Tautulli.
 1. Install Tautulli using `snap` by following the [[Installation | Installation#linux]] instructions.
 1. Start Tautulli and complete the setup wizard.
-1. Go to the Tautulli Settings > Import & Backup page and re-import the database file and configuration file that you saved in the steps above.
+1. Go to the Tautulli Settings > Import & Backup page and re-import the database file (using the "Overwrite" method) and configuration file that you saved in the steps above.
 1. Once you have the database imported and Tautulli successfully configured, you may uninstall the previous version of Tautulli by deleting the old folder.
 
 #### Notes:
