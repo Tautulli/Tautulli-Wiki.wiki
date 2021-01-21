@@ -1,4 +1,4 @@
-### How to Use Custom Scripts
+## How to Use Custom Scripts
 
 1. Go to Settings > Notification Agents > Add new notification agent > Script. 
 	<p>
@@ -32,8 +32,22 @@
 
 1. Save. Voila, all done!
 
+## Environment Variables
 
-### List of User Created Scripts
+| Variable | Description |
+| --- | --- |
+| `PLEX_URL` | The URL used to connect to the Plex server (e.g. `http://127.0.0.1:32400`). |
+| `PLEX_TOKEN` | The admin's Plex token. |
+| `PLEX_USER_TOKEN` | The user's Plex token only available for notifications with a user context (i.e. Playback triggers). |
+| `TAUTULLI_URL` | The URL used to connect to the Tautulli server (e.g. `http://127.0.0.1:8181`). |
+| `TAUTULLI_PUBLIC_URL` | The Public Tautulli Domain only if set in the Tautulli settings. |
+| `TAUTULLI_APIKEY` | The Tautulli API key. |
+
+
+## List of User Created Scripts
+
+### Visit the [JBOPS GitHub Repository](https://github.com/blacktwin/JBOPS) for more up-to-date scripts created by @Blacktwin.
+
 
 #### Tautulli Scripts:
 
