@@ -133,6 +133,7 @@ The exporter has several predefined export levels. The export levels are separat
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | `addedAt` |  | ✓ | ✓ | ✓ | ✓ |
 | `art` |  |  |  | ✓ | ✓ |
+| `artBlurHash` |  |  |  |  | ✓ |
 | `artFile` | Refer to [Image Exports](#image-export) |  |  |  |  |
 | `audienceRating` |  | ✓ | ✓ | ✓ | ✓ |
 | `audienceRatingImage` |  | ✓ | ✓ | ✓ | ✓ |
@@ -155,6 +156,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `summary` |  | ✓ | ✓ | ✓ | ✓ |
 | `tagline` |  | ✓ | ✓ | ✓ | ✓ |
 | `thumb` |  |  |  | ✓ | ✓ |
+| `thumbBlurHash` |  |  |  |  | ✓ |
 | `thumbFile` | Refer to [Image Exports](#image-export) |  |  |  |  |
 | `title` |  | ✓ | ✓ | ✓ | ✓ |
 | `titleSort` |  | ✓ | ✓ | ✓ | ✓ |
@@ -162,6 +164,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `updatedAt` |  |  |  | ✓ | ✓ |
 | `userRating` |  | ✓ | ✓ | ✓ | ✓ |
 | `viewCount` |  |  |  | ✓ | ✓ |
+| `viewOffset` |  |  |  |  | ✓ |
 | `year` |  | ✓ | ✓ | ✓ | ✓ |
 | `chapters.end` |  |  |  | ✓ | ✓ |
 | `chapters.id` |  |  |  |  | ✓ |
@@ -209,8 +212,9 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.hdr` |  | ✓ | ✓ | ✓ | ✓ |
 | `media.height` |  | ✓ | ✓ | ✓ | ✓ |
 | `media.id` |  |  |  |  | ✓ |
+| `media.isOptimizedVersion` |  | ✓ | ✓ | ✓ | ✓ |
 | `media.optimizedForStreaming` |  |  |  |  | ✓ |
-| `media.optimizedVersion` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.proxyType` |  |  |  |  | ✓ |
 | `media.target` |  |  |  |  | ✓ |
 | `media.title` |  |  |  |  | ✓ |
 | `media.videoCodec` |  | ✓ | ✓ | ✓ | ✓ |
@@ -226,6 +230,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.parts.exists` |  |  |  |  | ✓ |
 | `media.parts.file` |  |  | ✓ | ✓ | ✓ |
 | `media.parts.has64bitOffsets` |  |  |  |  | ✓ |
+| `media.parts.hasThumbnail` |  |  |  |  | ✓ |
 | `media.parts.id` |  |  |  |  | ✓ |
 | `media.parts.indexes` |  |  | ✓ | ✓ | ✓ |
 | `media.parts.key` |  |  |  |  | ✓ |
@@ -249,6 +254,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.parts.audioStreams.extendedDisplayTitle` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.id` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.index` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.key` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.language` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.languageCode` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.profile` |  |  |  | ✓ | ✓ |
@@ -260,6 +266,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.parts.audioStreams.title` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.type` |  |  |  |  | ✓ |
 | `media.parts.subtitleStreams.codec` |  |  |  | ✓ | ✓ |
+| `media.parts.subtitleStreams.container` |  |  |  | ✓ | ✓ |
 | `media.parts.subtitleStreams.default` |  |  |  | ✓ | ✓ |
 | `media.parts.subtitleStreams.displayTitle` |  |  |  | ✓ | ✓ |
 | `media.parts.subtitleStreams.extendedDisplayTitle` |  |  |  | ✓ | ✓ |
@@ -285,6 +292,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.parts.videoStreams.DOVIProfile` |  |  |  |  | ✓ |
 | `media.parts.videoStreams.DOVIRPUPresent` |  |  |  |  | ✓ |
 | `media.parts.videoStreams.DOVIVersion` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.anamorphic` |  |  |  |  | ✓ |
 | `media.parts.videoStreams.bitDepth` |  |  |  | ✓ | ✓ |
 | `media.parts.videoStreams.bitrate` |  |  |  | ✓ | ✓ |
 | `media.parts.videoStreams.cabac` |  |  |  |  | ✓ |
@@ -292,6 +300,8 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.parts.videoStreams.chromaSubsampling` |  |  |  |  | ✓ |
 | `media.parts.videoStreams.codec` |  |  |  | ✓ | ✓ |
 | `media.parts.videoStreams.codecID` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.codedHeight` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.codedWidth` |  |  |  |  | ✓ |
 | `media.parts.videoStreams.colorPrimaries` |  |  |  |  | ✓ |
 | `media.parts.videoStreams.colorRange` |  |  |  |  | ✓ |
 | `media.parts.videoStreams.colorSpace` |  |  |  | ✓ | ✓ |
@@ -307,6 +317,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.parts.videoStreams.height` |  |  |  | ✓ | ✓ |
 | `media.parts.videoStreams.id` |  |  |  |  | ✓ |
 | `media.parts.videoStreams.index` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.key` |  |  |  |  | ✓ |
 | `media.parts.videoStreams.language` |  |  |  | ✓ | ✓ |
 | `media.parts.videoStreams.languageCode` |  |  |  | ✓ | ✓ |
 | `media.parts.videoStreams.level` |  |  |  | ✓ | ✓ |
@@ -334,6 +345,7 @@ The exporter has several predefined export levels. The export levels are separat
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | `addedAt` |  | ✓ | ✓ | ✓ | ✓ |
 | `art` |  |  |  | ✓ | ✓ |
+| `artBlurHash` |  |  |  |  | ✓ |
 | `artFile` | Refer to [Image Exports](#image-export) |  |  |  |  |
 | `banner` |  |  |  | ✓ | ✓ |
 | `childCount` |  | ✓ | ✓ | ✓ | ✓ |
@@ -355,6 +367,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `summary` |  | ✓ | ✓ | ✓ | ✓ |
 | `theme` |  |  |  | ✓ | ✓ |
 | `thumb` |  |  |  | ✓ | ✓ |
+| `thumbBlurHash` |  |  |  |  | ✓ |
 | `thumbFile` | Refer to [Image Exports](#image-export) |  |  |  |  |
 | `title` |  | ✓ | ✓ | ✓ | ✓ |
 | `titleSort` |  | ✓ | ✓ | ✓ | ✓ |
@@ -376,7 +389,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `roles.role` |  |  | ✓ | ✓ | ✓ |
 | `roles.tag` |  |  | ✓ | ✓ | ✓ |
 | `roles.thumb` |  |  |  |  | ✓ |
-| `seasons` |  | ✓<br>Includes [Seasons](#season) Level 1 | ✓<br>Includes [Seasons](#season) Level 2 | ✓<br>Includes [Seasons](#season) Level 3 | ✓<br>Includes [Seasons](#season) Level 9 |
+| `seasons` |  | ✓<br>Includes [Seasons](#show-season) Level 1 | ✓<br>Includes [Seasons](#show-season) Level 2 | ✓<br>Includes [Seasons](#show-season) Level 3 | ✓<br>Includes [Seasons](#show-season) Level 9 |
 </details>
 
 <details>
@@ -385,7 +398,7 @@ The exporter has several predefined export levels. The export levels are separat
 | Media Info Field | Level 0 | Level 1 | Level 2 | Level 3 | Level 9 |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | `locations` |  |  |  |  | ✓ |
-| `seasons` |  | ✓<br>Includes [Seasons](#season) Level 1 | ✓<br>Includes [Seasons](#season) Level 2 | ✓<br>Includes [Seasons](#season) Level 3 | ✓<br>Includes [Seasons](#season) Level 9 |
+| `seasons` |  | ✓<br>Includes [Seasons](#show-season) Level 1 | ✓<br>Includes [Seasons](#show-season) Level 2 | ✓<br>Includes [Seasons](#show-season) Level 3 | ✓<br>Includes [Seasons](#show-season) Level 9 |
 </details>
 
 
@@ -398,6 +411,7 @@ The exporter has several predefined export levels. The export levels are separat
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | `addedAt` |  | ✓ | ✓ | ✓ | ✓ |
 | `art` |  |  |  | ✓ | ✓ |
+| `artBlurHash` |  |  |  |  | ✓ |
 | `artFile` | Refer to [Image Exports](#image-export) |  |  |  |  |
 | `guid` |  | ✓ | ✓ | ✓ | ✓ |
 | `index` |  | ✓ | ✓ | ✓ | ✓ |
@@ -417,6 +431,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `ratingKey` |  | ✓ | ✓ | ✓ | ✓ |
 | `summary` |  | ✓ | ✓ | ✓ | ✓ |
 | `thumb` |  |  |  | ✓ | ✓ |
+| `thumbBlurHash` |  |  |  |  | ✓ |
 | `thumbFile` | Refer to [Image Exports](#image-export) |  |  |  |  |
 | `title` |  | ✓ | ✓ | ✓ | ✓ |
 | `titleSort` |  | ✓ | ✓ | ✓ | ✓ |
@@ -427,7 +442,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `viewedLeafCount` |  |  |  |  | ✓ |
 | `fields.locked` |  |  | ✓ | ✓ | ✓ |
 | `fields.name` |  |  | ✓ | ✓ | ✓ |
-| `episodes` |  | ✓<br>Includes [Episodes](#episode) Level 1 | ✓<br>Includes [Episodes](#episode) Level 2 | ✓<br>Includes [Episodes](#episode) Level 3 | ✓<br>Includes [Episodes](#episode) Level 9 |
+| `episodes` |  | ✓<br>Includes [Episodes](#season-episode) Level 1 | ✓<br>Includes [Episodes](#season-episode) Level 2 | ✓<br>Includes [Episodes](#season-episode) Level 3 | ✓<br>Includes [Episodes](#season-episode) Level 9 |
 </details>
 
 <details>
@@ -435,7 +450,7 @@ The exporter has several predefined export levels. The export levels are separat
 
 | Media Info Field | Level 0 | Level 1 | Level 2 | Level 3 | Level 9 |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| `episodes` |  | ✓<br>Includes [Episodes](#episode) Level 1 | ✓<br>Includes [Episodes](#episode) Level 2 | ✓<br>Includes [Episodes](#episode) Level 3 | ✓<br>Includes [Episodes](#episode) Level 9 |
+| `episodes` |  | ✓<br>Includes [Episodes](#season-episode) Level 1 | ✓<br>Includes [Episodes](#season-episode) Level 2 | ✓<br>Includes [Episodes](#season-episode) Level 3 | ✓<br>Includes [Episodes](#season-episode) Level 9 |
 </details>
 
 
@@ -448,6 +463,7 @@ The exporter has several predefined export levels. The export levels are separat
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | `addedAt` |  | ✓ | ✓ | ✓ | ✓ |
 | `art` |  |  |  | ✓ | ✓ |
+| `artBlurHash` |  |  |  |  | ✓ |
 | `artFile` |  |  |  |  | ✓ |
 | `chapterSource` |  |  |  | ✓ | ✓ |
 | `contentRating` |  | ✓ | ✓ | ✓ | ✓ |
@@ -479,6 +495,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `ratingKey` |  | ✓ | ✓ | ✓ | ✓ |
 | `summary` |  | ✓ | ✓ | ✓ | ✓ |
 | `thumb` |  |  |  | ✓ | ✓ |
+| `thumbBlurHash` |  |  |  |  | ✓ |
 | `thumbFile` |  |  |  |  | ✓ |
 | `title` |  | ✓ | ✓ | ✓ | ✓ |
 | `titleSort` |  | ✓ | ✓ | ✓ | ✓ |
@@ -486,7 +503,14 @@ The exporter has several predefined export levels. The export levels are separat
 | `updatedAt` |  |  |  | ✓ | ✓ |
 | `userRating` |  | ✓ | ✓ | ✓ | ✓ |
 | `viewCount` |  |  |  | ✓ | ✓ |
+| `viewOffset` |  |  |  |  | ✓ |
 | `year` |  | ✓ | ✓ | ✓ | ✓ |
+| `chapters.end` |  |  |  | ✓ | ✓ |
+| `chapters.id` |  |  |  |  | ✓ |
+| `chapters.index` |  |  |  | ✓ | ✓ |
+| `chapters.start` |  |  |  | ✓ | ✓ |
+| `chapters.tag` |  |  |  | ✓ | ✓ |
+| `chapters.thumb` |  |  |  | ✓ | ✓ |
 | `directors.id` |  |  |  |  | ✓ |
 | `directors.tag` |  |  | ✓ | ✓ | ✓ |
 | `fields.locked` |  |  | ✓ | ✓ | ✓ |
@@ -515,8 +539,9 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.hdr` |  | ✓ | ✓ | ✓ | ✓ |
 | `media.height` |  | ✓ | ✓ | ✓ | ✓ |
 | `media.id` |  |  |  |  | ✓ |
+| `media.isOptimizedVersion` |  | ✓ | ✓ | ✓ | ✓ |
 | `media.optimizedForStreaming` |  |  |  |  | ✓ |
-| `media.optimizedVersion` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.proxyType` |  |  |  |  | ✓ |
 | `media.target` |  |  |  |  | ✓ |
 | `media.title` |  |  |  |  | ✓ |
 | `media.videoCodec` |  | ✓ | ✓ | ✓ | ✓ |
@@ -532,6 +557,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.parts.exists` |  |  |  |  | ✓ |
 | `media.parts.file` |  |  | ✓ | ✓ | ✓ |
 | `media.parts.has64bitOffsets` |  |  |  |  | ✓ |
+| `media.parts.hasThumbnail` |  |  |  |  | ✓ |
 | `media.parts.id` |  |  |  |  | ✓ |
 | `media.parts.indexes` |  |  | ✓ | ✓ | ✓ |
 | `media.parts.key` |  |  |  |  | ✓ |
@@ -555,6 +581,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.parts.audioStreams.extendedDisplayTitle` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.id` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.index` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.key` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.language` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.languageCode` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.profile` |  |  |  | ✓ | ✓ |
@@ -566,6 +593,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.parts.audioStreams.title` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.type` |  |  |  |  | ✓ |
 | `media.parts.subtitleStreams.codec` |  |  |  | ✓ | ✓ |
+| `media.parts.subtitleStreams.container` |  |  |  | ✓ | ✓ |
 | `media.parts.subtitleStreams.default` |  |  |  | ✓ | ✓ |
 | `media.parts.subtitleStreams.displayTitle` |  |  |  | ✓ | ✓ |
 | `media.parts.subtitleStreams.extendedDisplayTitle` |  |  |  | ✓ | ✓ |
@@ -591,6 +619,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.parts.videoStreams.DOVIProfile` |  |  |  |  | ✓ |
 | `media.parts.videoStreams.DOVIRPUPresent` |  |  |  |  | ✓ |
 | `media.parts.videoStreams.DOVIVersion` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.anamorphic` |  |  |  |  | ✓ |
 | `media.parts.videoStreams.bitDepth` |  |  |  | ✓ | ✓ |
 | `media.parts.videoStreams.bitrate` |  |  |  | ✓ | ✓ |
 | `media.parts.videoStreams.cabac` |  |  |  |  | ✓ |
@@ -598,6 +627,8 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.parts.videoStreams.chromaSubsampling` |  |  |  |  | ✓ |
 | `media.parts.videoStreams.codec` |  |  |  | ✓ | ✓ |
 | `media.parts.videoStreams.codecID` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.codedHeight` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.codedWidth` |  |  |  |  | ✓ |
 | `media.parts.videoStreams.colorPrimaries` |  |  |  |  | ✓ |
 | `media.parts.videoStreams.colorRange` |  |  |  |  | ✓ |
 | `media.parts.videoStreams.colorSpace` |  |  |  | ✓ | ✓ |
@@ -613,6 +644,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.parts.videoStreams.height` |  |  |  | ✓ | ✓ |
 | `media.parts.videoStreams.id` |  |  |  |  | ✓ |
 | `media.parts.videoStreams.index` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.key` |  |  |  |  | ✓ |
 | `media.parts.videoStreams.language` |  |  |  | ✓ | ✓ |
 | `media.parts.videoStreams.languageCode` |  |  |  | ✓ | ✓ |
 | `media.parts.videoStreams.level` |  |  |  | ✓ | ✓ |
@@ -640,6 +672,7 @@ The exporter has several predefined export levels. The export levels are separat
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | `addedAt` |  | ✓ | ✓ | ✓ | ✓ |
 | `art` |  |  |  | ✓ | ✓ |
+| `artBlurHash` |  |  |  |  | ✓ |
 | `artFile` | Refer to [Image Exports](#image-export) |  |  |  |  |
 | `guid` |  | ✓ | ✓ | ✓ | ✓ |
 | `index` |  |  |  |  | ✓ |
@@ -652,6 +685,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `ratingKey` |  | ✓ | ✓ | ✓ | ✓ |
 | `summary` |  | ✓ | ✓ | ✓ | ✓ |
 | `thumb` |  |  |  | ✓ | ✓ |
+| `thumbBlurHash` |  |  |  |  | ✓ |
 | `thumbFile` | Refer to [Image Exports](#image-export) |  |  |  |  |
 | `title` |  | ✓ | ✓ | ✓ | ✓ |
 | `titleSort` |  | ✓ | ✓ | ✓ | ✓ |
@@ -669,9 +703,11 @@ The exporter has several predefined export levels. The export levels are separat
 | `genres.tag` |  |  | ✓ | ✓ | ✓ |
 | `moods.id` |  |  |  |  | ✓ |
 | `moods.tag` |  |  | ✓ | ✓ | ✓ |
+| `similar.id` |  |  |  |  | ✓ |
+| `similar.tag` |  |  | ✓ | ✓ | ✓ |
 | `styles.id` |  |  |  |  | ✓ |
 | `styles.tag` |  |  | ✓ | ✓ | ✓ |
-| `albums` |  | ✓<br>Includes [Albums](#album) Level 1 | ✓<br>Includes [Albums](#album) Level 2 | ✓<br>Includes [Albums](#album) Level 3 | ✓<br>Includes [Albums](#album) Level 9 |
+| `albums` |  | ✓<br>Includes [Albums](#artist-album) Level 1 | ✓<br>Includes [Albums](#artist-album) Level 2 | ✓<br>Includes [Albums](#artist-album) Level 3 | ✓<br>Includes [Albums](#artist-album) Level 9 |
 </details>
 
 <details>
@@ -680,7 +716,7 @@ The exporter has several predefined export levels. The export levels are separat
 | Media Info Field | Level 0 | Level 1 | Level 2 | Level 3 | Level 9 |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | `locations` |  |  |  |  | ✓ |
-| `albums` |  | ✓<br>Includes [Albums](#album) Level 1 | ✓<br>Includes [Albums](#album) Level 2 | ✓<br>Includes [Albums](#album) Level 3 | ✓<br>Includes [Albums](#album) Level 9 |
+| `albums` |  | ✓<br>Includes [Albums](#artist-album) Level 1 | ✓<br>Includes [Albums](#artist-album) Level 2 | ✓<br>Includes [Albums](#artist-album) Level 3 | ✓<br>Includes [Albums](#artist-album) Level 9 |
 </details>
 
 
@@ -693,6 +729,7 @@ The exporter has several predefined export levels. The export levels are separat
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | `addedAt` |  | ✓ | ✓ | ✓ | ✓ |
 | `art` |  |  |  | ✓ | ✓ |
+| `artBlurHash` |  |  |  |  | ✓ |
 | `artFile` | Refer to [Image Exports](#image-export) |  |  |  |  |
 | `guid` |  | ✓ | ✓ | ✓ | ✓ |
 | `index` |  | ✓ | ✓ | ✓ | ✓ |
@@ -711,8 +748,10 @@ The exporter has several predefined export levels. The export levels are separat
 | `parentTitle` |  | ✓ | ✓ | ✓ | ✓ |
 | `rating` |  | ✓ | ✓ | ✓ | ✓ |
 | `ratingKey` |  | ✓ | ✓ | ✓ | ✓ |
+| `studio` |  | ✓ | ✓ | ✓ | ✓ |
 | `summary` |  | ✓ | ✓ | ✓ | ✓ |
 | `thumb` |  |  |  | ✓ | ✓ |
+| `thumbBlurHash` |  |  |  |  | ✓ |
 | `thumbFile` | Refer to [Image Exports](#image-export) |  |  |  |  |
 | `title` |  | ✓ | ✓ | ✓ | ✓ |
 | `titleSort` |  | ✓ | ✓ | ✓ | ✓ |
@@ -721,6 +760,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `userRating` |  | ✓ | ✓ | ✓ | ✓ |
 | `viewCount` |  |  |  | ✓ | ✓ |
 | `viewedLeafCount` |  |  |  |  | ✓ |
+| `year` |  | ✓ | ✓ | ✓ | ✓ |
 | `collections.id` |  |  |  |  | ✓ |
 | `collections.tag` |  |  | ✓ | ✓ | ✓ |
 | `fields.locked` |  |  | ✓ | ✓ | ✓ |
@@ -733,7 +773,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `moods.tag` |  |  | ✓ | ✓ | ✓ |
 | `styles.id` |  |  |  |  | ✓ |
 | `styles.tag` |  |  | ✓ | ✓ | ✓ |
-| `tracks` |  | ✓<br>Includes [Tracks](#track) Level 1 | ✓<br>Includes [Tracks](#track) Level 2 | ✓<br>Includes [Tracks](#track) Level 3 | ✓<br>Includes [Tracks](#track) Level 9 |
+| `tracks` |  | ✓<br>Includes [Tracks](#album-track) Level 1 | ✓<br>Includes [Tracks](#album-track) Level 2 | ✓<br>Includes [Tracks](#album-track) Level 3 | ✓<br>Includes [Tracks](#album-track) Level 9 |
 </details>
 
 <details>
@@ -741,7 +781,7 @@ The exporter has several predefined export levels. The export levels are separat
 
 | Media Info Field | Level 0 | Level 1 | Level 2 | Level 3 | Level 9 |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| `tracks` |  | ✓<br>Includes [Tracks](#track) Level 1 | ✓<br>Includes [Tracks](#track) Level 2 | ✓<br>Includes [Tracks](#track) Level 3 | ✓<br>Includes [Tracks](#track) Level 9 |
+| `tracks` |  | ✓<br>Includes [Tracks](#album-track) Level 1 | ✓<br>Includes [Tracks](#album-track) Level 2 | ✓<br>Includes [Tracks](#album-track) Level 3 | ✓<br>Includes [Tracks](#album-track) Level 9 |
 </details>
 
 
@@ -754,6 +794,8 @@ The exporter has several predefined export levels. The export levels are separat
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | `addedAt` |  | ✓ | ✓ | ✓ | ✓ |
 | `art` |  |  |  | ✓ | ✓ |
+| `artBlurHash` |  |  |  |  | ✓ |
+| `chapterSource` |  |  |  |  | ✓ |
 | `duration` |  | ✓ | ✓ | ✓ | ✓ |
 | `durationHuman` |  | ✓ | ✓ | ✓ | ✓ |
 | `grandparentArt` |  |  |  | ✓ | ✓ |
@@ -780,12 +822,14 @@ The exporter has several predefined export levels. The export levels are separat
 | `ratingKey` |  | ✓ | ✓ | ✓ | ✓ |
 | `summary` |  | ✓ | ✓ | ✓ | ✓ |
 | `thumb` |  |  |  | ✓ | ✓ |
+| `thumbBlurHash` |  |  |  |  | ✓ |
 | `title` |  | ✓ | ✓ | ✓ | ✓ |
 | `titleSort` |  | ✓ | ✓ | ✓ | ✓ |
 | `type` |  | ✓ | ✓ | ✓ | ✓ |
 | `updatedAt` |  |  |  | ✓ | ✓ |
 | `userRating` |  | ✓ | ✓ | ✓ | ✓ |
 | `viewCount` |  |  |  | ✓ | ✓ |
+| `viewOffset` |  |  |  |  | ✓ |
 | `year` |  | ✓ | ✓ | ✓ | ✓ |
 | `fields.locked` |  |  | ✓ | ✓ | ✓ |
 | `fields.name` |  |  | ✓ | ✓ | ✓ |
@@ -826,7 +870,9 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.parts.audioStreams.albumPeak` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.albumRange` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.audioChannelLayout` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.bitDepth` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.bitrate` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.bitrateMode` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.channels` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.codec` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.default` |  |  |  | ✓ | ✓ |
@@ -837,9 +883,13 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.parts.audioStreams.gain` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.id` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.index` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.key` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.language` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.languageCode` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.loudness` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.lra` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.peak` |  |  |  | ✓ | ✓ |
+| `media.parts.audioStreams.profile` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.requiredBandwidths` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.samplingRate` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.selected` |  |  |  |  | ✓ |
@@ -855,8 +905,12 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.parts.lyricStreams.id` |  |  |  |  | ✓ |
 | `media.parts.lyricStreams.index` |  |  |  |  | ✓ |
 | `media.parts.lyricStreams.key` |  |  |  |  | ✓ |
+| `media.parts.lyricStreams.language` |  |  |  |  | ✓ |
+| `media.parts.lyricStreams.languageCode` |  |  |  |  | ✓ |
 | `media.parts.lyricStreams.minLines` |  |  |  | ✓ | ✓ |
 | `media.parts.lyricStreams.provider` |  |  |  | ✓ | ✓ |
+| `media.parts.lyricStreams.requiredBandwidths` |  |  |  |  | ✓ |
+| `media.parts.lyricStreams.selected` |  |  |  |  | ✓ |
 | `media.parts.lyricStreams.streamType` |  |  |  |  | ✓ |
 | `media.parts.lyricStreams.timed` |  |  |  | ✓ | ✓ |
 | `media.parts.lyricStreams.title` |  |  |  | ✓ | ✓ |
@@ -887,11 +941,12 @@ The exporter has several predefined export levels. The export levels are separat
 | `titleSort` |  | ✓ | ✓ | ✓ | ✓ |
 | `type` |  | ✓ | ✓ | ✓ | ✓ |
 | `updatedAt` |  |  |  | ✓ | ✓ |
+| `userRating` |  | ✓ | ✓ | ✓ | ✓ |
 | `fields.locked` |  |  | ✓ | ✓ | ✓ |
 | `fields.name` |  |  | ✓ | ✓ | ✓ |
-| `photoalbums` |  | ✓<br>Includes [Photo Albums](#photoalbum) Level 1 | ✓<br>Includes [Photo Albums](#photoalbum) Level 2 | ✓<br>Includes [Photo Albums](#photoalbum) Level 3 | ✓<br>Includes [Photo Albums](#photoalbum) Level 9 |
-| `photos` |  | ✓<br>Includes [Photos](#photo) Level 1 | ✓<br>Includes [Photos](#photo) Level 2 | ✓<br>Includes [Photos](#photo) Level 3 | ✓<br>Includes [Photos](#photo) Level 9 |
-| `clips` |  | ✓<br>Includes [Clips](#clip) Level 1 | ✓<br>Includes [Clips](#clip) Level 2 | ✓<br>Includes [Clips](#clip) Level 3 | ✓<br>Includes [Clips](#clip) Level 9 |
+| `photoalbums` |  | ✓<br>Includes [Photo Albums](#photoalbum-photoalbum) Level 1 | ✓<br>Includes [Photo Albums](#photoalbum-photoalbum) Level 2 | ✓<br>Includes [Photo Albums](#photoalbum-photoalbum) Level 3 | ✓<br>Includes [Photo Albums](#photoalbum-photoalbum) Level 9 |
+| `photos` |  | ✓<br>Includes [Photos](#photoalbum-photo) Level 1 | ✓<br>Includes [Photos](#photoalbum-photo) Level 2 | ✓<br>Includes [Photos](#photoalbum-photo) Level 3 | ✓<br>Includes [Photos](#photoalbum-photo) Level 9 |
+| `clips` |  | ✓<br>Includes [Clips](#photoalbum-clip) Level 1 | ✓<br>Includes [Clips](#photoalbum-clip) Level 2 | ✓<br>Includes [Clips](#photoalbum-clip) Level 3 | ✓<br>Includes [Clips](#photoalbum-clip) Level 9 |
 </details>
 
 <details>
@@ -899,9 +954,9 @@ The exporter has several predefined export levels. The export levels are separat
 
 | Media Info Field | Level 0 | Level 1 | Level 2 | Level 3 | Level 9 |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| `photoalbums` |  | ✓<br>Includes [Photo Albums](#photoalbum) Level 1 | ✓<br>Includes [Photo Albums](#photoalbum) Level 2 | ✓<br>Includes [Photo Albums](#photoalbum) Level 3 | ✓<br>Includes [Photo Albums](#photoalbum) Level 9 |
-| `photos` |  | ✓<br>Includes [Photos](#photo) Level 1 | ✓<br>Includes [Photos](#photo) Level 2 | ✓<br>Includes [Photos](#photo) Level 3 | ✓<br>Includes [Photos](#photo) Level 9 |
-| `clips` |  | ✓<br>Includes [Clips](#clip) Level 1 | ✓<br>Includes [Clips](#clip) Level 2 | ✓<br>Includes [Clips](#clip) Level 3 | ✓<br>Includes [Clips](#clip) Level 9 |
+| `photoalbums` |  | ✓<br>Includes [Photo Albums](#photoalbum-photoalbum) Level 1 | ✓<br>Includes [Photo Albums](#photoalbum-photoalbum) Level 2 | ✓<br>Includes [Photo Albums](#photoalbum-photoalbum) Level 3 | ✓<br>Includes [Photo Albums](#photoalbum-photoalbum) Level 9 |
+| `photos` |  | ✓<br>Includes [Photos](#photoalbum-photo) Level 1 | ✓<br>Includes [Photos](#photoalbum-photo) Level 2 | ✓<br>Includes [Photos](#photoalbum-photo) Level 3 | ✓<br>Includes [Photos](#photoalbum-photo) Level 9 |
+| `clips` |  | ✓<br>Includes [Clips](#photoalbum-clip) Level 1 | ✓<br>Includes [Clips](#photoalbum-clip) Level 2 | ✓<br>Includes [Clips](#photoalbum-clip) Level 3 | ✓<br>Includes [Clips](#photoalbum-clip) Level 9 |
 </details>
 
 
@@ -952,6 +1007,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.aperture` |  | ✓ | ✓ | ✓ | ✓ |
 | `media.aspectRatio` |  | ✓ | ✓ | ✓ | ✓ |
 | `media.container` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.exposure` |  | ✓ | ✓ | ✓ | ✓ |
 | `media.height` |  | ✓ | ✓ | ✓ | ✓ |
 | `media.id` |  |  |  |  | ✓ |
 | `media.iso` |  | ✓ | ✓ | ✓ | ✓ |
@@ -979,6 +1035,7 @@ The exporter has several predefined export levels. The export levels are separat
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | `addedAt` |  | ✓ | ✓ | ✓ | ✓ |
 | `art` |  |  |  | ✓ | ✓ |
+| `artBlurHash` |  |  |  |  | ✓ |
 | `artFile` |  |  |  |  | ✓ |
 | `chapterSource` |  |  |  | ✓ | ✓ |
 | `contentRating` |  | ✓ | ✓ | ✓ | ✓ |
@@ -1010,6 +1067,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `ratingKey` |  | ✓ | ✓ | ✓ | ✓ |
 | `summary` |  | ✓ | ✓ | ✓ | ✓ |
 | `thumb` |  |  |  | ✓ | ✓ |
+| `thumbBlurHash` |  |  |  |  | ✓ |
 | `thumbFile` |  |  |  |  | ✓ |
 | `title` |  | ✓ | ✓ | ✓ | ✓ |
 | `titleSort` |  | ✓ | ✓ | ✓ | ✓ |
@@ -1017,7 +1075,14 @@ The exporter has several predefined export levels. The export levels are separat
 | `updatedAt` |  |  |  | ✓ | ✓ |
 | `userRating` |  | ✓ | ✓ | ✓ | ✓ |
 | `viewCount` |  |  |  | ✓ | ✓ |
+| `viewOffset` |  |  |  |  | ✓ |
 | `year` |  | ✓ | ✓ | ✓ | ✓ |
+| `chapters.end` |  |  |  | ✓ | ✓ |
+| `chapters.id` |  |  |  |  | ✓ |
+| `chapters.index` |  |  |  | ✓ | ✓ |
+| `chapters.start` |  |  |  | ✓ | ✓ |
+| `chapters.tag` |  |  |  | ✓ | ✓ |
+| `chapters.thumb` |  |  |  | ✓ | ✓ |
 | `directors.id` |  |  |  |  | ✓ |
 | `directors.tag` |  |  | ✓ | ✓ | ✓ |
 | `fields.locked` |  |  | ✓ | ✓ | ✓ |
@@ -1046,8 +1111,9 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.hdr` |  | ✓ | ✓ | ✓ | ✓ |
 | `media.height` |  | ✓ | ✓ | ✓ | ✓ |
 | `media.id` |  |  |  |  | ✓ |
+| `media.isOptimizedVersion` |  | ✓ | ✓ | ✓ | ✓ |
 | `media.optimizedForStreaming` |  |  |  |  | ✓ |
-| `media.optimizedVersion` |  | ✓ | ✓ | ✓ | ✓ |
+| `media.proxyType` |  |  |  |  | ✓ |
 | `media.target` |  |  |  |  | ✓ |
 | `media.title` |  |  |  |  | ✓ |
 | `media.videoCodec` |  | ✓ | ✓ | ✓ | ✓ |
@@ -1063,6 +1129,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.parts.exists` |  |  |  |  | ✓ |
 | `media.parts.file` |  |  | ✓ | ✓ | ✓ |
 | `media.parts.has64bitOffsets` |  |  |  |  | ✓ |
+| `media.parts.hasThumbnail` |  |  |  |  | ✓ |
 | `media.parts.id` |  |  |  |  | ✓ |
 | `media.parts.indexes` |  |  | ✓ | ✓ | ✓ |
 | `media.parts.key` |  |  |  |  | ✓ |
@@ -1086,6 +1153,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.parts.audioStreams.extendedDisplayTitle` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.id` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.index` |  |  |  |  | ✓ |
+| `media.parts.audioStreams.key` |  |  |  |  | ✓ |
 | `media.parts.audioStreams.language` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.languageCode` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.profile` |  |  |  | ✓ | ✓ |
@@ -1097,6 +1165,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.parts.audioStreams.title` |  |  |  | ✓ | ✓ |
 | `media.parts.audioStreams.type` |  |  |  |  | ✓ |
 | `media.parts.subtitleStreams.codec` |  |  |  | ✓ | ✓ |
+| `media.parts.subtitleStreams.container` |  |  |  | ✓ | ✓ |
 | `media.parts.subtitleStreams.default` |  |  |  | ✓ | ✓ |
 | `media.parts.subtitleStreams.displayTitle` |  |  |  | ✓ | ✓ |
 | `media.parts.subtitleStreams.extendedDisplayTitle` |  |  |  | ✓ | ✓ |
@@ -1122,6 +1191,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.parts.videoStreams.DOVIProfile` |  |  |  |  | ✓ |
 | `media.parts.videoStreams.DOVIRPUPresent` |  |  |  |  | ✓ |
 | `media.parts.videoStreams.DOVIVersion` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.anamorphic` |  |  |  |  | ✓ |
 | `media.parts.videoStreams.bitDepth` |  |  |  | ✓ | ✓ |
 | `media.parts.videoStreams.bitrate` |  |  |  | ✓ | ✓ |
 | `media.parts.videoStreams.cabac` |  |  |  |  | ✓ |
@@ -1129,6 +1199,8 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.parts.videoStreams.chromaSubsampling` |  |  |  |  | ✓ |
 | `media.parts.videoStreams.codec` |  |  |  | ✓ | ✓ |
 | `media.parts.videoStreams.codecID` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.codedHeight` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.codedWidth` |  |  |  |  | ✓ |
 | `media.parts.videoStreams.colorPrimaries` |  |  |  |  | ✓ |
 | `media.parts.videoStreams.colorRange` |  |  |  |  | ✓ |
 | `media.parts.videoStreams.colorSpace` |  |  |  | ✓ | ✓ |
@@ -1144,6 +1216,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `media.parts.videoStreams.height` |  |  |  | ✓ | ✓ |
 | `media.parts.videoStreams.id` |  |  |  |  | ✓ |
 | `media.parts.videoStreams.index` |  |  |  |  | ✓ |
+| `media.parts.videoStreams.key` |  |  |  |  | ✓ |
 | `media.parts.videoStreams.language` |  |  |  | ✓ | ✓ |
 | `media.parts.videoStreams.languageCode` |  |  |  | ✓ | ✓ |
 | `media.parts.videoStreams.level` |  |  |  | ✓ | ✓ |
@@ -1171,6 +1244,7 @@ The exporter has several predefined export levels. The export levels are separat
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | `addedAt` |  | ✓ | ✓ | ✓ | ✓ |
 | `art` |  |  |  | ✓ | ✓ |
+| `artBlurHash` |  |  |  |  | ✓ |
 | `artFile` | Refer to [Image Exports](#image-export) |  |  |  |  |
 | `childCount` |  | ✓ | ✓ | ✓ | ✓ |
 | `collectionMode` |  | ✓ | ✓ | ✓ | ✓ |
@@ -1188,6 +1262,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `subtype` |  | ✓ | ✓ | ✓ | ✓ |
 | `summary` |  | ✓ | ✓ | ✓ | ✓ |
 | `thumb` |  |  |  | ✓ | ✓ |
+| `thumbBlurHash` |  |  |  |  | ✓ |
 | `thumbFile` | Refer to [Image Exports](#image-export) |  |  |  |  |
 | `title` |  | ✓ | ✓ | ✓ | ✓ |
 | `titleSort` |  | ✓ | ✓ | ✓ | ✓ |
@@ -1197,7 +1272,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `fields.name` |  |  | ✓ | ✓ | ✓ |
 | `labels.id` |  |  |  |  | ✓ |
 | `labels.tag` |  |  | ✓ | ✓ | ✓ |
-| `children` |  | ✓<br>Includes [Children](#children) Level 1 | ✓<br>Includes [Children](#children) Level 2 | ✓<br>Includes [Children](#children) Level 3 | ✓<br>Includes [Children](#children) Level 9 |
+| `items` |  | ✓<br>Includes [Items](#collection-item) Level 1 | ✓<br>Includes [Items](#collection-item) Level 2 | ✓<br>Includes [Items](#collection-item) Level 3 | ✓<br>Includes [Items](#collection-item) Level 9 |
 </details>
 
 <details>
@@ -1205,10 +1280,10 @@ The exporter has several predefined export levels. The export levels are separat
 
 | Media Info Field | Level 0 | Level 1 | Level 2 | Level 3 | Level 9 |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| `children` |  | ✓<br>Includes [Children](#children) Level 1 | ✓<br>Includes [Children](#children) Level 2 | ✓<br>Includes [Children](#children) Level 3 | ✓<br>Includes [Children](#children) Level 9 |
+| `items` |  | ✓<br>Includes [Items](#collection-item) Level 1 | ✓<br>Includes [Items](#collection-item) Level 2 | ✓<br>Includes [Items](#collection-item) Level 3 | ✓<br>Includes [Items](#collection-item) Level 9 |
 </details>
 
-* <a id="children">**Note:**</a> `children` can be [Movies](#movie) or [Shows](#show) depending on the collection.
+* <a id="collection-item">**Note:**</a> Collection `items` can be [Movies](#movie) or [Shows](#show) depending on the collection.
 
 
 ### <a id="playlist">Playlists</a>
@@ -1232,7 +1307,7 @@ The exporter has several predefined export levels. The export levels are separat
 | `title` |  | ✓ | ✓ | ✓ | ✓ |
 | `type` |  | ✓ | ✓ | ✓ | ✓ |
 | `updatedAt` |  |  |  | ✓ | ✓ |
-| `items` |  | ✓<br>Includes [Items](#item) Level 1 | ✓<br>Includes [Items](#item) Level 2 | ✓<br>Includes [Items](#item) Level 3 | ✓<br>Includes [Items](#item) Level 9 |
+| `items` |  | ✓<br>Includes [Items](#playlist-item) Level 1 | ✓<br>Includes [Items](#playlist-item) Level 2 | ✓<br>Includes [Items](#playlist-item) Level 3 | ✓<br>Includes [Items](#playlist-item) Level 9 |
 </details>
 
 <details>
@@ -1240,7 +1315,7 @@ The exporter has several predefined export levels. The export levels are separat
 
 | Media Info Field | Level 0 | Level 1 | Level 2 | Level 3 | Level 9 |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| `items` |  | ✓<br>Includes [Items](#item) Level 1 | ✓<br>Includes [Items](#item) Level 2 | ✓<br>Includes [Items](#item) Level 3 | ✓<br>Includes [Items](#item) Level 9 |
+| `items` |  | ✓<br>Includes [Items](#playlist-item) Level 1 | ✓<br>Includes [Items](#playlist-item) Level 2 | ✓<br>Includes [Items](#playlist-item) Level 3 | ✓<br>Includes [Items](#playlist-item) Level 9 |
 </details>
 
-* <a id="item">**Note:**</a> `items` can be [Movies](#movie), [Episodes](#episode), [Tracks](#track), or [Photos](#photo) depending on the playlist.
+* <a id="playlist-item">**Note:**</a> Playlist `items` can be [Movies](#movie), [Episodes](#episode), [Tracks](#track), or [Photos](#photo) depending on the playlist.
