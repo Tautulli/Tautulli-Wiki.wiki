@@ -201,6 +201,8 @@ There only currently known workaround is that Zapier also allows posting to Face
 
 ### <a id="plexmobileapp">Plex Android / iOS App</a>
 
+**Note:** Plex Pass is required to send notifications to the Plex mobile apps.
+
 1. Open the Plex Android or iOS app, go to Settings > Notifications and enable the following notifications matching the triggers in the Tautulli notification agent:
     1. **New Content Added to Library** - Tautulli trigger: Recently Added
         * Note: Make sure to *uncheck* all libraries for the server connected to Tautulli.
