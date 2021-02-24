@@ -89,8 +89,8 @@ The exporter has several predefined export levels. The export levels are separat
 * **Note:** Custom fields for child media types are prefixed with the media type and separated with periods (`.`). The periods also delineate the tree structure in the `json` or `xml` file.
   * e.g. The `seasons.episodes.title` field will export the episode title for all seasons and all episodes for a TV show.
 
-* **Note:** For [Collections](#collection) and [Playlists](#playlist), the `children` and `items` prefix can be different media types depending on the context. Refer to the [Media Type Fields](#media-type-field) sections below for all the possible media types.
-  * e.g. The `children.title` field will be the movie title in a movie collection or TV show titles in a TV show collection.
+* **Note:** For [Collections](#collection) and [Playlists](#playlist), the `items` prefix can be different media types depending on the context. Refer to the [Media Type Fields](#media-type-field) sections below for all the possible media types.
+  * e.g. The `items.title` field will be the movie title in a movie collection or TV show titles in a TV show collection.
 
 
 ## <a id="image-export">Image Exports</a>
