@@ -100,7 +100,7 @@ The exporter has several predefined export levels. The export levels are separat
 * **Warning:** Exporting images may take a long time!
 
 * **Note:** Images will only be exported by the selected image export level for the following supported media types:
-  * Movies, shows, seasons, artists, albums, collections and collection children, playlist items
+  * Movies, shows, seasons, artists, albums, collections and collection items, playlist items
 * **Note:** Additional images for _any_ media type can be exported by adding `thumbFile` for posters/covers and `artFile` for background artwork to the custom metadata fields. Adding the custom field will export _all_ images of that type regardless of the selected image export level.
   * e.g. Adding `episodes.thumbFile` to the custom metadata fields will export all episode thumbnails even though it is not included in the supported image export media types.
 
